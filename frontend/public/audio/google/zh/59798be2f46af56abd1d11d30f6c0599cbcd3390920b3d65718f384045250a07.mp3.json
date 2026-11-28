@@ -1,0 +1,16 @@
+{
+  "key": "59798be2f46af56abd1d11d30f6c0599cbcd3390920b3d65718f384045250a07",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我会说英语",
+  "wordIds": [
+    331
+  ],
+  "audioPath": "/audio/google/zh/59798be2f46af56abd1d11d30f6c0599cbcd3390920b3d65718f384045250a07.mp3",
+  "sha256": "9401fc7d1a2f1aae9ad60aa4a87c169393d978b682380d3718cc4dfe585d9e49",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:10.945Z"
+}

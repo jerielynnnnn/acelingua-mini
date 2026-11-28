@@ -1,0 +1,16 @@
+{
+  "key": "d8d8cd7674f0bc34e00f4181e5dd5acb340ea4c3dfe92b1457ad7e0930997e17",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Milch",
+  "wordIds": [
+    809
+  ],
+  "audioPath": "/audio/google/de/d8d8cd7674f0bc34e00f4181e5dd5acb340ea4c3dfe92b1457ad7e0930997e17.mp3",
+  "sha256": "865541c8f0bcf173d4522421738cebc0829653bc1311cac58a62ea58cbf6f9a2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:20.297Z"
+}

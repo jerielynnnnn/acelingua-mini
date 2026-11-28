@@ -1,0 +1,16 @@
+{
+  "key": "d7f362d179e6744cd15b29036a9c552d2db293c4f9bf4e9bd6cf1c64f184ae85",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Repita, por favor",
+  "wordIds": [
+    1194
+  ],
+  "audioPath": "/audio/google/es/d7f362d179e6744cd15b29036a9c552d2db293c4f9bf4e9bd6cf1c64f184ae85.mp3",
+  "sha256": "6ed51ca51245792b680c6d83ee2d40e7a8e33fe530fd7d5132f913dd4c81b406",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:45.729Z"
+}

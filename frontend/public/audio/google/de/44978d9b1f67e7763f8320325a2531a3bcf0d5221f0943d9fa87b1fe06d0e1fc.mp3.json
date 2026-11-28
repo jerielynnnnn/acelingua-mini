@@ -1,0 +1,16 @@
+{
+  "key": "44978d9b1f67e7763f8320325a2531a3bcf0d5221f0943d9fa87b1fe06d0e1fc",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Reis",
+  "wordIds": [
+    811
+  ],
+  "audioPath": "/audio/google/de/44978d9b1f67e7763f8320325a2531a3bcf0d5221f0943d9fa87b1fe06d0e1fc.mp3",
+  "sha256": "087702265efa775ccdb8c39c3f95f1db7768a60dc82b016af744406e8027367a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:21.235Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "42e17036807b612fefab1707d20151f0f3d54d0665d876441e0f91ccfdc53ee5",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "หนังสือ",
+  "wordIds": [
+    536
+  ],
+  "audioPath": "/audio/google/th/42e17036807b612fefab1707d20151f0f3d54d0665d876441e0f91ccfdc53ee5.mp3",
+  "sha256": "b9897633cff3d48783a378855c2f96a8c31ee97424f8cf137cac3f9f5a318e0d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:39.003Z"
+}

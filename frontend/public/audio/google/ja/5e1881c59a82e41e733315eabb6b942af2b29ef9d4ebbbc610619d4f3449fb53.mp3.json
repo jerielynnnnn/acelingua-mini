@@ -1,0 +1,16 @@
+{
+  "key": "5e1881c59a82e41e733315eabb6b942af2b29ef9d4ebbbc610619d4f3449fb53",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "駅",
+  "wordIds": [
+    111
+  ],
+  "audioPath": "/audio/google/ja/5e1881c59a82e41e733315eabb6b942af2b29ef9d4ebbbc610619d4f3449fb53.mp3",
+  "sha256": "c647766c1d5628cd8b2ef19bde8338544756267275eef3bde733e389242a98b0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:35.302Z"
+}

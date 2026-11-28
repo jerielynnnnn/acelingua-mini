@@ -1,0 +1,16 @@
+{
+  "key": "feaf65c5d00ac9af0d39072f614623a06b3a246c9c06522d4404fe2e6a4275c5",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ปลา",
+  "wordIds": [
+    513
+  ],
+  "audioPath": "/audio/google/th/feaf65c5d00ac9af0d39072f614623a06b3a246c9c06522d4404fe2e6a4275c5.mp3",
+  "sha256": "1a9118ba01fb2c14454ad192386f68f7d5d863541bc32a3a12424c3f3da047b8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:28.764Z"
+}

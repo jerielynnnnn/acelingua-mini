@@ -1,0 +1,16 @@
+{
+  "key": "7a2bd6f593803993f2d36f04599057d18ac6bf3c807e9e637f8121dd2e4ad056",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "탁자",
+  "wordIds": [
+    241
+  ],
+  "audioPath": "/audio/google/ko/7a2bd6f593803993f2d36f04599057d18ac6bf3c807e9e637f8121dd2e4ad056.mp3",
+  "sha256": "825095c88021d5496b82bc58906989efab06c3eaf1ba367465061e35f3c091c6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:50.694Z"
+}

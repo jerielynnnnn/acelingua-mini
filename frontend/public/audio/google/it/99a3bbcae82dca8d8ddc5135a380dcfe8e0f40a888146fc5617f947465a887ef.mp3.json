@@ -1,0 +1,16 @@
+{
+  "key": "99a3bbcae82dca8d8ddc5135a380dcfe8e0f40a888146fc5617f947465a887ef",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Scontrino",
+  "wordIds": [
+    1032
+  ],
+  "audioPath": "/audio/google/it/99a3bbcae82dca8d8ddc5135a380dcfe8e0f40a888146fc5617f947465a887ef.mp3",
+  "sha256": "1a579349d3ebb6beb79c0abc23ebc689422297105f8407e022f3c8ae01658b33",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:46.717Z"
+}

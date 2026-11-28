@@ -1,0 +1,16 @@
+{
+  "key": "f11fc6b742b3fa91ecc0943fbb82056b8064a2da0fdc8ea8abff54ba6b0e79df",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "電車",
+  "wordIds": [
+    117
+  ],
+  "audioPath": "/audio/google/ja/f11fc6b742b3fa91ecc0943fbb82056b8064a2da0fdc8ea8abff54ba6b0e79df.mp3",
+  "sha256": "c18097c23203f622cabb6f02c93acaeb955beb2333610b5240ae659f18d6ce98",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.156Z"
+}

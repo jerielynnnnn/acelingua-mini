@@ -1,0 +1,16 @@
+{
+  "key": "bf905dd99b572dbe35002e4f22951fcee6293bd23a6a7ed18cbe972c36d9db3b",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Venerdì",
+  "wordIds": [
+    980
+  ],
+  "audioPath": "/audio/google/it/bf905dd99b572dbe35002e4f22951fcee6293bd23a6a7ed18cbe972c36d9db3b.mp3",
+  "sha256": "e06e41a920bae9ca244247bfcbfe74ad19ee2666555c78334caebd317a8db3ce",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:24.207Z"
+}

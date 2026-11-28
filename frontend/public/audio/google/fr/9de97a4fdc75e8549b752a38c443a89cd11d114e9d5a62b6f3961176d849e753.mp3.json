@@ -1,0 +1,16 @@
+{
+  "key": "9de97a4fdc75e8549b752a38c443a89cd11d114e9d5a62b6f3961176d849e753",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Marron",
+  "wordIds": [
+    675
+  ],
+  "audioPath": "/audio/google/fr/9de97a4fdc75e8549b752a38c443a89cd11d114e9d5a62b6f3961176d849e753.mp3",
+  "sha256": "b01ff0b7f2f20d78277e00fd1aad74514915c92e0002955b57ec9f05caeeb11f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:32.132Z"
+}

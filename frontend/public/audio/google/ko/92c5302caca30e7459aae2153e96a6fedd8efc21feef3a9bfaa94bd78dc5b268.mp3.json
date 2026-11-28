@@ -1,0 +1,16 @@
+{
+  "key": "92c5302caca30e7459aae2153e96a6fedd8efc21feef3a9bfaa94bd78dc5b268",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "남동생",
+  "wordIds": [
+    201
+  ],
+  "audioPath": "/audio/google/ko/92c5302caca30e7459aae2153e96a6fedd8efc21feef3a9bfaa94bd78dc5b268.mp3",
+  "sha256": "9464aa722469e77086257fd376548769dc366d399b5cb4f1100762bc284f03da",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:45.440Z"
+}

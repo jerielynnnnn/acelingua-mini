@@ -1,0 +1,16 @@
+{
+  "key": "e01d181f3955918e4d5af8b4440a7f75edc6fca887602ada6c91f85ec6a2138b",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "A presto",
+  "wordIds": [
+    911
+  ],
+  "audioPath": "/audio/google/it/e01d181f3955918e4d5af8b4440a7f75edc6fca887602ada6c91f85ec6a2138b.mp3",
+  "sha256": "e93bf1b602ab05dc7b0d60ad511ac8a2126eb8f66116c00fc5f35578f2c5159d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:59.536Z"
+}

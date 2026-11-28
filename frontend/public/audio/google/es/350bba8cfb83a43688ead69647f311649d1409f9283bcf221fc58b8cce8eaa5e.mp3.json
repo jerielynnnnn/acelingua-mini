@@ -1,0 +1,16 @@
+{
+  "key": "350bba8cfb83a43688ead69647f311649d1409f9283bcf221fc58b8cce8eaa5e",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Banco",
+  "wordIds": [
+    1158
+  ],
+  "audioPath": "/audio/google/es/350bba8cfb83a43688ead69647f311649d1409f9283bcf221fc58b8cce8eaa5e.mp3",
+  "sha256": "b546e07f67900b3a6d2779f38960d58b714bb575c2008214fb6f411ef7ec9ad7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:31.340Z"
+}

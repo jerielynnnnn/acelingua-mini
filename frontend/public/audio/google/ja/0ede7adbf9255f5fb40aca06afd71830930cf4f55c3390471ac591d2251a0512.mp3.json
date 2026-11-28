@@ -1,0 +1,16 @@
+{
+  "key": "0ede7adbf9255f5fb40aca06afd71830930cf4f55c3390471ac591d2251a0512",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "タクシー",
+  "wordIds": [
+    118
+  ],
+  "audioPath": "/audio/google/ja/0ede7adbf9255f5fb40aca06afd71830930cf4f55c3390471ac591d2251a0512.mp3",
+  "sha256": "19f66dc701ea77bee5fd7e8334863e5645083052fe3273ce09173687d9aebc99",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.498Z"
+}

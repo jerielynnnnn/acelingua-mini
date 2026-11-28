@@ -1,0 +1,16 @@
+{
+  "key": "5205cb14da1c740e55566ffb99c1e24159982740864ebc6f4eb59d99d240e52c",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Qui ?",
+  "wordIds": [
+    739
+  ],
+  "audioPath": "/audio/google/fr/5205cb14da1c740e55566ffb99c1e24159982740864ebc6f4eb59d99d240e52c.mp3",
+  "sha256": "4f013e3f0fce66f494ae986ea46ed5a93f4510018b91b5bf0c5d142c81e04179",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:00.054Z"
+}

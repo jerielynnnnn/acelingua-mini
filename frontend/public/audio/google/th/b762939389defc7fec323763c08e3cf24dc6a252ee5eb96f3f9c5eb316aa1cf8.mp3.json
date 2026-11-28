@@ -1,0 +1,16 @@
+{
+  "key": "b762939389defc7fec323763c08e3cf24dc6a252ee5eb96f3f9c5eb316aa1cf8",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สี่",
+  "wordIds": [
+    489
+  ],
+  "audioPath": "/audio/google/th/b762939389defc7fec323763c08e3cf24dc6a252ee5eb96f3f9c5eb316aa1cf8.mp3",
+  "sha256": "ae1e4ee8f4766ba4cbf9e9f924026767f1a87baadef24671ff447c2701b6c051",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:17.849Z"
+}

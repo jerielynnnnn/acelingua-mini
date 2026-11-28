@@ -1,0 +1,16 @@
+{
+  "key": "dca7462b4e1c2d5bc4f0747b8e030131ccc684a1240f129993b77630d0730352",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Leche",
+  "wordIds": [
+    1109
+  ],
+  "audioPath": "/audio/google/es/dca7462b4e1c2d5bc4f0747b8e030131ccc684a1240f129993b77630d0730352.mp3",
+  "sha256": "65c8be768deaff6c8e62b8c5dc30aa5467394f1300c5a9e7e699aaaaa4a2b31f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:09.265Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "6dd340323e97379d42e953ca4701abc2b9fcc35a599da27fa65c48b173d5b672",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "公共汽车站",
+  "wordIds": [
+    425
+  ],
+  "audioPath": "/audio/google/zh/6dd340323e97379d42e953ca4701abc2b9fcc35a599da27fa65c48b173d5b672.mp3",
+  "sha256": "6566be9a9967708d7235ea50d48ba165bd870e89ad5cbf7d40a36fed09a0f72a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:52.322Z"
+}

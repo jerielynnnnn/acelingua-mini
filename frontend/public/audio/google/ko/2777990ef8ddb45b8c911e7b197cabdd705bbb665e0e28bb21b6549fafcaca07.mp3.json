@@ -1,0 +1,16 @@
+{
+  "key": "2777990ef8ddb45b8c911e7b197cabdd705bbb665e0e28bb21b6549fafcaca07",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "우유",
+  "wordIds": [
+    209
+  ],
+  "audioPath": "/audio/google/ko/2777990ef8ddb45b8c911e7b197cabdd705bbb665e0e28bb21b6549fafcaca07.mp3",
+  "sha256": "e3e1a4fbfda9709c965a55ad81ec8ee8924a2818652dc3e620ba41aa8b38e44f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:46.245Z"
+}

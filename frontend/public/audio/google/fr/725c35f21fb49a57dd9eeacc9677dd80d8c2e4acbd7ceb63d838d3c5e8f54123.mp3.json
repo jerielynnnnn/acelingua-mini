@@ -1,0 +1,16 @@
+{
+  "key": "725c35f21fb49a57dd9eeacc9677dd80d8c2e4acbd7ceb63d838d3c5e8f54123",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Comment ?",
+  "wordIds": [
+    741
+  ],
+  "audioPath": "/audio/google/fr/725c35f21fb49a57dd9eeacc9677dd80d8c2e4acbd7ceb63d838d3c5e8f54123.mp3",
+  "sha256": "73aada04bfd2d55ba4be313135dc3e94cc3281da91382dea4bd2f80ff0365c5d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:00.931Z"
+}

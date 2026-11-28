@@ -1,0 +1,16 @@
+{
+  "key": "e626d8db3fb5045549c47ee0193c8bfa7997df90c2ada14cec9a6fce30a09759",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sette",
+  "wordIds": [
+    942
+  ],
+  "audioPath": "/audio/google/it/e626d8db3fb5045549c47ee0193c8bfa7997df90c2ada14cec9a6fce30a09759.mp3",
+  "sha256": "c300680d165566a41023d9caceb33acb457be78107046bf28dcd466b14935979",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:07.180Z"
+}

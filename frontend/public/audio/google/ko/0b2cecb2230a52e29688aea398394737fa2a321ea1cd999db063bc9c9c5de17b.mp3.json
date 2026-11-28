@@ -1,0 +1,16 @@
+{
+  "key": "0b2cecb2230a52e29688aea398394737fa2a321ea1cd999db063bc9c9c5de17b",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "채소",
+  "wordIds": [
+    215
+  ],
+  "audioPath": "/audio/google/ko/0b2cecb2230a52e29688aea398394737fa2a321ea1cd999db063bc9c9c5de17b.mp3",
+  "sha256": "cbade0ad5f9d04beaf151bb38731fd727766de1a4d521a5e3d70d4eaa01220db",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:47.095Z"
+}

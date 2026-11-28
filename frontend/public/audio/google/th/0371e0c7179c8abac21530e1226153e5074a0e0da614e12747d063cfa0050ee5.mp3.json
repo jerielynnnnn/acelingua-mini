@@ -1,0 +1,16 @@
+{
+  "key": "0371e0c7179c8abac21530e1226153e5074a0e0da614e12747d063cfa0050ee5",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ถูก",
+  "wordIds": [
+    581
+  ],
+  "audioPath": "/audio/google/th/0371e0c7179c8abac21530e1226153e5074a0e0da614e12747d063cfa0050ee5.mp3",
+  "sha256": "60c1ef879530b29e6b8415a8dbb028fdb851fe9b04873c67d7112df0d03e326e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:59.515Z"
+}

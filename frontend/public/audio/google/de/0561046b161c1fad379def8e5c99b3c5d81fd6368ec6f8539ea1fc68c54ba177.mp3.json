@@ -1,0 +1,16 @@
+{
+  "key": "0561046b161c1fad379def8e5c99b3c5d81fd6368ec6f8539ea1fc68c54ba177",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Fisch",
+  "wordIds": [
+    813
+  ],
+  "audioPath": "/audio/google/de/0561046b161c1fad379def8e5c99b3c5d81fd6368ec6f8539ea1fc68c54ba177.mp3",
+  "sha256": "45aa323d6bc09ab9318df1efd942bb395b56bdcb574b15e633647abe45b10c91",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:22.227Z"
+}

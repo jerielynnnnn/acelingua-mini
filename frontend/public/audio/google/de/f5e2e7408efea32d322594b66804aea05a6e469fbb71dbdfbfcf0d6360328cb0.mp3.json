@@ -1,0 +1,16 @@
+{
+  "key": "f5e2e7408efea32d322594b66804aea05a6e469fbb71dbdfbfcf0d6360328cb0",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Samstag",
+  "wordIds": [
+    831
+  ],
+  "audioPath": "/audio/google/de/f5e2e7408efea32d322594b66804aea05a6e469fbb71dbdfbfcf0d6360328cb0.mp3",
+  "sha256": "2b3be1fcf44e938d0a0b795abc5345252b6d50b5b045e1a24d9adfe9af79abaf",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:30.227Z"
+}

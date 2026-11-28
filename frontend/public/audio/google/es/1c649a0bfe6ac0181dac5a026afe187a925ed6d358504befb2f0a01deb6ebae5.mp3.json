@@ -1,0 +1,16 @@
+{
+  "key": "1c649a0bfe6ac0181dac5a026afe187a925ed6d358504befb2f0a01deb6ebae5",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Silla",
+  "wordIds": [
+    1142
+  ],
+  "audioPath": "/audio/google/es/1c649a0bfe6ac0181dac5a026afe187a925ed6d358504befb2f0a01deb6ebae5.mp3",
+  "sha256": "9bef3c5af67565a36e45277c9f5b6aa1b9643eefa77293d085eceab042656c8b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:24.021Z"
+}

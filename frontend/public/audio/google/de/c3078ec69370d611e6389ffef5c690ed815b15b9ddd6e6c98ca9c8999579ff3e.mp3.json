@@ -1,0 +1,16 @@
+{
+  "key": "c3078ec69370d611e6389ffef5c690ed815b15b9ddd6e6c98ca9c8999579ff3e",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Zwei",
+  "wordIds": [
+    787
+  ],
+  "audioPath": "/audio/google/de/c3078ec69370d611e6389ffef5c690ed815b15b9ddd6e6c98ca9c8999579ff3e.mp3",
+  "sha256": "4cff84874930440d3bb3e1054446fb119f52d5aaf1e0ef353f975ff68b678426",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:10.361Z"
+}

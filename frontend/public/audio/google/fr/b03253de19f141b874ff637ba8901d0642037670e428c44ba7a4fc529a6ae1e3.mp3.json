@@ -1,0 +1,16 @@
+{
+  "key": "b03253de19f141b874ff637ba8901d0642037670e428c44ba7a4fc529a6ae1e3",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Grande sœur",
+  "wordIds": [
+    648
+  ],
+  "audioPath": "/audio/google/fr/b03253de19f141b874ff637ba8901d0642037670e428c44ba7a4fc529a6ae1e3.mp3",
+  "sha256": "12dae6c569d666a770e0f15c2e25c8684666f7e8e8e285b3ddc67611f941c215",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:20.026Z"
+}

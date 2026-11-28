@@ -1,0 +1,16 @@
+{
+  "key": "d24900537f326b48c9a26df25ebfc8fc9e881fb149c72231c7af6c39fb72b4da",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "今天",
+  "wordIds": [
+    383
+  ],
+  "audioPath": "/audio/google/zh/d24900537f326b48c9a26df25ebfc8fc9e881fb149c72231c7af6c39fb72b4da.mp3",
+  "sha256": "d164e0e26caba3d7ef1c9080775401d5c41f16dfdd9680f4a3dbaa7cf6c35b5e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:33.344Z"
+}

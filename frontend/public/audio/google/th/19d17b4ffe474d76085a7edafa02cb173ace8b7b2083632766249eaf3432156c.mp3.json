@@ -1,0 +1,16 @@
+{
+  "key": "19d17b4ffe474d76085a7edafa02cb173ace8b7b2083632766249eaf3432156c",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ขออนุญาต",
+  "wordIds": [
+    468
+  ],
+  "audioPath": "/audio/google/th/19d17b4ffe474d76085a7edafa02cb173ace8b7b2083632766249eaf3432156c.mp3",
+  "sha256": "5be64a70b2d002d5011612a44b2f5f2e8a843cb8d39fece99d9ea38efb6edefe",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:08.911Z"
+}

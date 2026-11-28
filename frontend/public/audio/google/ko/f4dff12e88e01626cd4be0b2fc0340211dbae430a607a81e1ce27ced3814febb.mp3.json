@@ -1,0 +1,16 @@
+{
+  "key": "f4dff12e88e01626cd4be0b2fc0340211dbae430a607a81e1ce27ced3814febb",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "병원",
+  "wordIds": [
+    257
+  ],
+  "audioPath": "/audio/google/ko/f4dff12e88e01626cd4be0b2fc0340211dbae430a607a81e1ce27ced3814febb.mp3",
+  "sha256": "b348b2c1006a8949523ef7f3b028b4399a76cb869a017d4ce384f3e4af01306b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:52.953Z"
+}

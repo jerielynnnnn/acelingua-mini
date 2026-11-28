@@ -1,0 +1,16 @@
+{
+  "key": "8b63a704aefa4751599c2bf54a75c70c2f4c8aab125662151f3d4e57241ddf00",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "부탁합니다",
+  "wordIds": [
+    167
+  ],
+  "audioPath": "/audio/google/ko/8b63a704aefa4751599c2bf54a75c70c2f4c8aab125662151f3d4e57241ddf00.mp3",
+  "sha256": "b4d4b1cdd40769b064538e999b1c0da980e211711c7b2bb366e7afbeb95c851b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:41.014Z"
+}

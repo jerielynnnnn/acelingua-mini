@@ -1,0 +1,16 @@
+{
+  "key": "826c6fc84d9157ab32a7e2f2002c4f63c10ed067fca6ac7e95e31d4eadb78459",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "来る",
+  "wordIds": [
+    103
+  ],
+  "audioPath": "/audio/google/ja/826c6fc84d9157ab32a7e2f2002c4f63c10ed067fca6ac7e95e31d4eadb78459.mp3",
+  "sha256": "e68160bb9fe052d5f6e6dae621a6411439f73cc207e6358091eba1879a86839d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:34.276Z"
+}

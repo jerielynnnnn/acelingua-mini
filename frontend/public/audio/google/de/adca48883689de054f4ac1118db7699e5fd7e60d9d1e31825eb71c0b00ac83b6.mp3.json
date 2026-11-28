@@ -1,0 +1,16 @@
+{
+  "key": "adca48883689de054f4ac1118db7699e5fd7e60d9d1e31825eb71c0b00ac83b6",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Vater",
+  "wordIds": [
+    797
+  ],
+  "audioPath": "/audio/google/de/adca48883689de054f4ac1118db7699e5fd7e60d9d1e31825eb71c0b00ac83b6.mp3",
+  "sha256": "106f20a1d705e3a362706a0391ee594f28730e1181392c6e388685f1e32bbacc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:14.865Z"
+}

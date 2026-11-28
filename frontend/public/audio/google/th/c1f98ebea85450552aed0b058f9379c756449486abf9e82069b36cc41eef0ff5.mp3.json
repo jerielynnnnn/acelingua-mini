@@ -1,0 +1,16 @@
+{
+  "key": "c1f98ebea85450552aed0b058f9379c756449486abf9e82069b36cc41eef0ff5",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "พี่ชาย",
+  "wordIds": [
+    499
+  ],
+  "audioPath": "/audio/google/th/c1f98ebea85450552aed0b058f9379c756449486abf9e82069b36cc41eef0ff5.mp3",
+  "sha256": "9697027ab730b1fccf658aa08aa83e86087c8d8a56b9761ea44132dc1b67daeb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:22.395Z"
+}

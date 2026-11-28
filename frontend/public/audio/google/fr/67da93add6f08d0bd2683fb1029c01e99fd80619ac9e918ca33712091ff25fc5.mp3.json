@@ -1,0 +1,16 @@
+{
+  "key": "67da93add6f08d0bd2683fb1029c01e99fd80619ac9e918ca33712091ff25fc5",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Lait",
+  "wordIds": [
+    659
+  ],
+  "audioPath": "/audio/google/fr/67da93add6f08d0bd2683fb1029c01e99fd80619ac9e918ca33712091ff25fc5.mp3",
+  "sha256": "0d0722c0a97646ba0b33f7ac60e178815a3b3aaa03af115fccae85b814584851",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:24.974Z"
+}

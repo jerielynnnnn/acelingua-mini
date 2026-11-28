@@ -1,0 +1,16 @@
+{
+  "key": "d1860470e94d971ce3767614bdcb591630449d360cd02edfeaa4f114952bce0e",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "칠",
+  "wordIds": [
+    192
+  ],
+  "audioPath": "/audio/google/ko/d1860470e94d971ce3767614bdcb591630449d360cd02edfeaa4f114952bce0e.mp3",
+  "sha256": "9490374c403b97284592d2a188945f525f223cf52a380285f80f70edc08aec88",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:44.241Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "91842c0aac981a23b0f2b9db6a15cdaeebd5911033167cc7323ef68b0516dcbb",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "십",
+  "wordIds": [
+    195
+  ],
+  "audioPath": "/audio/google/ko/91842c0aac981a23b0f2b9db6a15cdaeebd5911033167cc7323ef68b0516dcbb.mp3",
+  "sha256": "31c836cc5ced68a7a91a5bbbb5d20601d4d029257961720f98ad6acbd4a6b2c7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:44.604Z"
+}

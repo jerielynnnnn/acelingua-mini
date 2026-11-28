@@ -1,0 +1,16 @@
+{
+  "key": "c44601a66d3cfc552ef1640f435dab8930b700a8058e747d8c4eb6a7ef9eb0d1",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Il mio bagaglio",
+  "wordIds": [
+    1052
+  ],
+  "audioPath": "/audio/google/it/c44601a66d3cfc552ef1640f435dab8930b700a8058e747d8c4eb6a7ef9eb0d1.mp3",
+  "sha256": "38be38e4ddc5c18865a2e2ad204b6a27237a9e8c2811d94f0ebf01dccbddce73",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:52.635Z"
+}

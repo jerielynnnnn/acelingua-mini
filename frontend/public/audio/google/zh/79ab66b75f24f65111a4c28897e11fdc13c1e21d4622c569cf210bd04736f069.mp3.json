@@ -1,0 +1,16 @@
+{
+  "key": "79ab66b75f24f65111a4c28897e11fdc13c1e21d4622c569cf210bd04736f069",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "可以刷卡吗",
+  "wordIds": [
+    428
+  ],
+  "audioPath": "/audio/google/zh/79ab66b75f24f65111a4c28897e11fdc13c1e21d4622c569cf210bd04736f069.mp3",
+  "sha256": "1e1f13ba2634f485e0193eeb5744c0aac23981b5de968583ef648c5a17c705df",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:53.226Z"
+}

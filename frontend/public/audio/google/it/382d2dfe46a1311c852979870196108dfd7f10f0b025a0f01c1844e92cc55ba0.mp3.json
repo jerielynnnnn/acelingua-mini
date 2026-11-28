@@ -1,0 +1,16 @@
+{
+  "key": "382d2dfe46a1311c852979870196108dfd7f10f0b025a0f01c1844e92cc55ba0",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Acqua",
+  "wordIds": [
+    956
+  ],
+  "audioPath": "/audio/google/it/382d2dfe46a1311c852979870196108dfd7f10f0b025a0f01c1844e92cc55ba0.mp3",
+  "sha256": "15bc54caccd452dcfd38e2148ba062753489b4345f4fc7af28ac93907ed000e5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:13.432Z"
+}

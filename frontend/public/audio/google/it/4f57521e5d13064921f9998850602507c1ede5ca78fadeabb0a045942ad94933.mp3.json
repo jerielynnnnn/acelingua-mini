@@ -1,0 +1,16 @@
+{
+  "key": "4f57521e5d13064921f9998850602507c1ede5ca78fadeabb0a045942ad94933",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Telefono",
+  "wordIds": [
+    990
+  ],
+  "audioPath": "/audio/google/it/4f57521e5d13064921f9998850602507c1ede5ca78fadeabb0a045942ad94933.mp3",
+  "sha256": "9275ca0e8bc9431dc4e28b02ae720d6ae745de314a4d248f94e963e78474d881",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:28.700Z"
+}

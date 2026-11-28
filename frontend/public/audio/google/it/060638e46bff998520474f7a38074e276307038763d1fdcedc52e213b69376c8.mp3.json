@@ -1,0 +1,16 @@
+{
+  "key": "060638e46bff998520474f7a38074e276307038763d1fdcedc52e213b69376c8",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Nove",
+  "wordIds": [
+    944
+  ],
+  "audioPath": "/audio/google/it/060638e46bff998520474f7a38074e276307038763d1fdcedc52e213b69376c8.mp3",
+  "sha256": "59503046c6e7e50cf1bf565c728bd0df272b8dc3d4b1a8e63390626e21fcab90",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:07.971Z"
+}

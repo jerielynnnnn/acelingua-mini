@@ -1,0 +1,16 @@
+{
+  "key": "68a0c6910a7ccff61eba36e86a41e1418460d13089089fe47f0280baf1e006b5",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Come?",
+  "wordIds": [
+    1041
+  ],
+  "audioPath": "/audio/google/it/68a0c6910a7ccff61eba36e86a41e1418460d13089089fe47f0280baf1e006b5.mp3",
+  "sha256": "7115ff145fd7721b83533a86546e7fd0ad981954773ddcb9167fcc88660076ab",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:49.922Z"
+}

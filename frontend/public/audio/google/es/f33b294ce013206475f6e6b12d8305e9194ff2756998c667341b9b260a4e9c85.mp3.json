@@ -1,0 +1,16 @@
+{
+  "key": "f33b294ce013206475f6e6b12d8305e9194ff2756998c667341b9b260a4e9c85",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Hospital",
+  "wordIds": [
+    1157
+  ],
+  "audioPath": "/audio/google/es/f33b294ce013206475f6e6b12d8305e9194ff2756998c667341b9b260a4e9c85.mp3",
+  "sha256": "69de53f44c7edbc2ff1d38aeb5eeca89a5e16c454b85092c7e463ef174337818",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:30.872Z"
+}

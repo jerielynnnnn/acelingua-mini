@@ -1,0 +1,16 @@
+{
+  "key": "cc08859d82f405b7771dd3f795d11a1db3f5dd73d9e335392ca56563064598ab",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Riso",
+  "wordIds": [
+    961
+  ],
+  "audioPath": "/audio/google/it/cc08859d82f405b7771dd3f795d11a1db3f5dd73d9e335392ca56563064598ab.mp3",
+  "sha256": "7ba5cabf322bd342e6ec99de46276e9783754a25e9fc192793e9de2af6ac9b32",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:15.653Z"
+}

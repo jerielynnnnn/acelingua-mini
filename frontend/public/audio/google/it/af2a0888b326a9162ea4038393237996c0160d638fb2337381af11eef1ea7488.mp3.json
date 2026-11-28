@@ -1,0 +1,16 @@
+{
+  "key": "af2a0888b326a9162ea4038393237996c0160d638fb2337381af11eef1ea7488",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Caffè",
+  "wordIds": [
+    958
+  ],
+  "audioPath": "/audio/google/it/af2a0888b326a9162ea4038393237996c0160d638fb2337381af11eef1ea7488.mp3",
+  "sha256": "19c28aa905262f196c2c7dea41960d8c10d6b477345618c6f927f074ed2d5c3e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:14.282Z"
+}

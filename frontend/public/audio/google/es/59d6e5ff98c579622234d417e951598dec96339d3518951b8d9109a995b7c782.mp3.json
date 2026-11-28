@@ -1,0 +1,16 @@
+{
+  "key": "59d6e5ff98c579622234d417e951598dec96339d3518951b8d9109a995b7c782",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Recibo",
+  "wordIds": [
+    1182
+  ],
+  "audioPath": "/audio/google/es/59d6e5ff98c579622234d417e951598dec96339d3518951b8d9109a995b7c782.mp3",
+  "sha256": "2a382249da1a8d14ab2ac2246c9e274245756c4afc29a0d72c89dab02529dece",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:41.592Z"
+}

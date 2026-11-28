@@ -1,0 +1,16 @@
+{
+  "key": "7d5d9be6f217cc6ac8b9933acd527bd9182ee3f05453ffacbe06d8131edc40f6",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Rosso",
+  "wordIds": [
+    966
+  ],
+  "audioPath": "/audio/google/it/7d5d9be6f217cc6ac8b9933acd527bd9182ee3f05453ffacbe06d8131edc40f6.mp3",
+  "sha256": "133725deae57c57f31c740cf89993aa2548d88f80027114865ce5c4eeef5c30d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:17.979Z"
+}

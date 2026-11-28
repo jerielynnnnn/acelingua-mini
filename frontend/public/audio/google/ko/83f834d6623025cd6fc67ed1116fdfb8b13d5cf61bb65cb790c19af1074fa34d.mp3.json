@@ -1,0 +1,16 @@
+{
+  "key": "83f834d6623025cd6fc67ed1116fdfb8b13d5cf61bb65cb790c19af1074fa34d",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "오늘",
+  "wordIds": [
+    233
+  ],
+  "audioPath": "/audio/google/ko/83f834d6623025cd6fc67ed1116fdfb8b13d5cf61bb65cb790c19af1074fa34d.mp3",
+  "sha256": "bac32993df989bbc5ba470e6d847150159a44211109a609545b653b586f64ee2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:49.630Z"
+}

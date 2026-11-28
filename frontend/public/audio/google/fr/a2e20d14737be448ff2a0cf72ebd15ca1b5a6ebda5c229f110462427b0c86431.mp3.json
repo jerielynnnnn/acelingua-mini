@@ -1,0 +1,16 @@
+{
+  "key": "a2e20d14737be448ff2a0cf72ebd15ca1b5a6ebda5c229f110462427b0c86431",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Rose",
+  "wordIds": [
+    673
+  ],
+  "audioPath": "/audio/google/fr/a2e20d14737be448ff2a0cf72ebd15ca1b5a6ebda5c229f110462427b0c86431.mp3",
+  "sha256": "431e108ec471c095548e1c86f3d017f7f55574498a1eaff67a5d25e94ac47854",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:31.236Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "9e0b449c91ca838fa0dd1d130fad0d0be264bb2c62036d46ec133e4fdbc0ae34",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "車",
+  "wordIds": [
+    120
+  ],
+  "audioPath": "/audio/google/ja/9e0b449c91ca838fa0dd1d130fad0d0be264bb2c62036d46ec133e4fdbc0ae34.mp3",
+  "sha256": "f3f27b413e872d347e34ef834a94a5c19d2a94ed0c399a831fae5cfc8d61049a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.562Z"
+}

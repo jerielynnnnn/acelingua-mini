@@ -1,0 +1,16 @@
+{
+  "key": "113a1c6277dbe80b78b79825a0e5a3d6710bccf933c03110055a6d988ec61b84",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Todo recto",
+  "wordIds": [
+    1164
+  ],
+  "audioPath": "/audio/google/es/113a1c6277dbe80b78b79825a0e5a3d6710bccf933c03110055a6d988ec61b84.mp3",
+  "sha256": "0421637d6fbfe2f5c7b8b3244f90d8fc288346e93af7441bc23e494f388f875e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:33.958Z"
+}

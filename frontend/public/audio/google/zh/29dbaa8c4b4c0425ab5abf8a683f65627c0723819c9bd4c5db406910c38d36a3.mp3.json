@@ -1,0 +1,16 @@
+{
+  "key": "29dbaa8c4b4c0425ab5abf8a683f65627c0723819c9bd4c5db406910c38d36a3",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "鸡蛋",
+  "wordIds": [
+    362
+  ],
+  "audioPath": "/audio/google/zh/29dbaa8c4b4c0425ab5abf8a683f65627c0723819c9bd4c5db406910c38d36a3.mp3",
+  "sha256": "1b8b181df71c3d9f904e30aeae2e52afd34b63191af2d48ec74874dc9d5b0ff5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:23.920Z"
+}

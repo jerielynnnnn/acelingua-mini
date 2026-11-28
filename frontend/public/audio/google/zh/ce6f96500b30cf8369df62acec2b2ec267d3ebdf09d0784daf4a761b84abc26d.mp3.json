@@ -1,0 +1,16 @@
+{
+  "key": "ce6f96500b30cf8369df62acec2b2ec267d3ebdf09d0784daf4a761b84abc26d",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "便宜",
+  "wordIds": [
+    431
+  ],
+  "audioPath": "/audio/google/zh/ce6f96500b30cf8369df62acec2b2ec267d3ebdf09d0784daf4a761b84abc26d.mp3",
+  "sha256": "ae70912a7376d13e92c66ba97a03305b640e2de93ad83368e9817aa74e6b70d4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:54.477Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "371f57a5879546f0fb7b102e5029e803562311bd87ed6821aa44db637472639d",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "收据",
+  "wordIds": [
+    432
+  ],
+  "audioPath": "/audio/google/zh/371f57a5879546f0fb7b102e5029e803562311bd87ed6821aa44db637472639d.mp3",
+  "sha256": "4ac8e19d213a22d17c23f87db3870b8622e5f61b2cc9a443c74d1bb8e5d78eac",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:54.982Z"
+}

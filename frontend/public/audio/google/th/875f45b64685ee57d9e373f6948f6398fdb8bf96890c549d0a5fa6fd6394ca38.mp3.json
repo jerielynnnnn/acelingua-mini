@@ -1,0 +1,16 @@
+{
+  "key": "875f45b64685ee57d9e373f6948f6398fdb8bf96890c549d0a5fa6fd6394ca38",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ทางออกอยู่ที่ไหน",
+  "wordIds": [
+    604
+  ],
+  "audioPath": "/audio/google/th/875f45b64685ee57d9e373f6948f6398fdb8bf96890c549d0a5fa6fd6394ca38.mp3",
+  "sha256": "0178d1887e4c59d39afa3313eb561f07efca1cfc736750901076028e746595e9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:09.216Z"
+}

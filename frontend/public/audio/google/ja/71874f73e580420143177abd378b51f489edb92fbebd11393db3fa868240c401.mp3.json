@@ -1,0 +1,16 @@
+{
+  "key": "71874f73e580420143177abd378b51f489edb92fbebd11393db3fa868240c401",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "バス",
+  "wordIds": [
+    116
+  ],
+  "audioPath": "/audio/google/ja/71874f73e580420143177abd378b51f489edb92fbebd11393db3fa868240c401.mp3",
+  "sha256": "6652a7e6e8b409b362bfc217ad8904df9a2e64e871b00aa668e6e6c4a6a9058f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.114Z"
+}

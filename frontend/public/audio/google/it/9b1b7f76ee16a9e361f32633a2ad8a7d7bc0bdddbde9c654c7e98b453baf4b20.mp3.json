@@ -1,0 +1,16 @@
+{
+  "key": "9b1b7f76ee16a9e361f32633a2ad8a7d7bc0bdddbde9c654c7e98b453baf4b20",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Automobile",
+  "wordIds": [
+    1020
+  ],
+  "audioPath": "/audio/google/it/9b1b7f76ee16a9e361f32633a2ad8a7d7bc0bdddbde9c654c7e98b453baf4b20.mp3",
+  "sha256": "0a9887140cdf04d018c9f71420da5b9b614b8676938327b7401579deea1acc98",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:42.231Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "4b019c07c79807b8e53fb2f328b8974f89c418b9125f13c6245f52ccde3f4540",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sono uno studente",
+  "wordIds": [
+    928
+  ],
+  "audioPath": "/audio/google/it/4b019c07c79807b8e53fb2f328b8974f89c418b9125f13c6245f52ccde3f4540.mp3",
+  "sha256": "45b77a67c460bf1ffe3b06fe405e75f9ebbb64b1970a35128cc023cbc359c6f1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:02.227Z"
+}

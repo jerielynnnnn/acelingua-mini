@@ -1,0 +1,16 @@
+{
+  "key": "5723786025c2d16e97f2b8b98fafa00bf78610d3b9106e3fb43d269a23e65d9a",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Manger",
+  "wordIds": [
+    696
+  ],
+  "audioPath": "/audio/google/fr/5723786025c2d16e97f2b8b98fafa00bf78610d3b9106e3fb43d269a23e65d9a.mp3",
+  "sha256": "88c5c05b7efb462459c32472842bbfaf5e48162511c8a87bbb2dacedcf7f5d48",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:41.586Z"
+}

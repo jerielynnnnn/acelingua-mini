@@ -1,0 +1,16 @@
+{
+  "key": "582bdab2f226d105fabeb4f833e8e83312867cf9687f873b31afcab6a7fd1436",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Person",
+  "wordIds": [
+    804
+  ],
+  "audioPath": "/audio/google/de/582bdab2f226d105fabeb4f833e8e83312867cf9687f873b31afcab6a7fd1436.mp3",
+  "sha256": "10a770608900ca072cb5e70821cb599203278a6ac75856d170f362d0f2e8077f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:18.170Z"
+}

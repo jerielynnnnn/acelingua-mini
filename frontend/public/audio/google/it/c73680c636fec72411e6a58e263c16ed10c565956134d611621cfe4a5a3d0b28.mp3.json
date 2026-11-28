@@ -1,0 +1,16 @@
+{
+  "key": "c73680c636fec72411e6a58e263c16ed10c565956134d611621cfe4a5a3d0b28",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Mi chiamo…",
+  "wordIds": [
+    926
+  ],
+  "audioPath": "/audio/google/it/c73680c636fec72411e6a58e263c16ed10c565956134d611621cfe4a5a3d0b28.mp3",
+  "sha256": "013e3279e913f1aa5c63b8856c8322511c894e8115d9258bd504e481c6e7cfc7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:01.774Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "77f579a45f4259d2bb4d2ef5c14136babe57f878b7c889e9335b7d23383ac5c2",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ไข่",
+  "wordIds": [
+    512
+  ],
+  "audioPath": "/audio/google/th/77f579a45f4259d2bb4d2ef5c14136babe57f878b7c889e9335b7d23383ac5c2.mp3",
+  "sha256": "3f70ec1e9a54bc32eeeb900c89c95eb568c0d69c5b47393f92bda949e33e8a49",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:28.191Z"
+}

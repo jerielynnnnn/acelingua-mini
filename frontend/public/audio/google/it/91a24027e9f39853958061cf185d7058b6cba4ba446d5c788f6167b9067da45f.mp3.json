@@ -1,0 +1,16 @@
+{
+  "key": "91a24027e9f39853958061cf185d7058b6cba4ba446d5c788f6167b9067da45f",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Destra",
+  "wordIds": [
+    1013
+  ],
+  "audioPath": "/audio/google/it/91a24027e9f39853958061cf185d7058b6cba4ba446d5c788f6167b9067da45f.mp3",
+  "sha256": "7746478bc1db7d1a2b2814dcf436e6cb745786a55da7d8a62caa71373c7c2cde",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:39.058Z"
+}

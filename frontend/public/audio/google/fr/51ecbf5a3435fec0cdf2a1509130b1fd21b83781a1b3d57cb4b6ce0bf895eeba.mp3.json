@@ -1,0 +1,16 @@
+{
+  "key": "51ecbf5a3435fec0cdf2a1509130b1fd21b83781a1b3d57cb4b6ce0bf895eeba",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Pourquoi ?",
+  "wordIds": [
+    740
+  ],
+  "audioPath": "/audio/google/fr/51ecbf5a3435fec0cdf2a1509130b1fd21b83781a1b3d57cb4b6ce0bf895eeba.mp3",
+  "sha256": "cf759a648c949dd030055994a38cef8b412bed732355960cd270bf02d150ec63",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:00.532Z"
+}

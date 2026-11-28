@@ -1,0 +1,16 @@
+{
+  "key": "246d4297ea7540965bb4ff67dff5f6a94e8a320b5f9417ab860663c9952a3709",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Libro",
+  "wordIds": [
+    1136
+  ],
+  "audioPath": "/audio/google/es/246d4297ea7540965bb4ff67dff5f6a94e8a320b5f9417ab860663c9952a3709.mp3",
+  "sha256": "8a1f7757771edad07b32c806409e844737b1cf187f00e6806a6a20af36558681",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:21.364Z"
+}

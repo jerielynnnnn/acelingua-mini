@@ -1,0 +1,16 @@
+{
+  "key": "15e2035c977b50d958b7a05ab33b3c8ec73a8916f9e0dba190bb3976686a3538",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "아버지",
+  "wordIds": [
+    197
+  ],
+  "audioPath": "/audio/google/ko/15e2035c977b50d958b7a05ab33b3c8ec73a8916f9e0dba190bb3976686a3538.mp3",
+  "sha256": "90612018064d93ab5285070fa7fd6ff5679652b083ccb03bb47f7c78a54c8226",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:44.653Z"
+}

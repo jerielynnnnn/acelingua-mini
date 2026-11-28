@@ -1,0 +1,16 @@
+{
+  "key": "7017b5e3cb06c35e61f1d94c0ff1425e2638951114e82a6942d27595ad4b2fe9",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Lunedì",
+  "wordIds": [
+    976
+  ],
+  "audioPath": "/audio/google/it/7017b5e3cb06c35e61f1d94c0ff1425e2638951114e82a6942d27595ad4b2fe9.mp3",
+  "sha256": "1b4ce94273ea9bed4b6d5287b59b73fb2cfb11f53fdc299cb690349af3828e01",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:22.403Z"
+}

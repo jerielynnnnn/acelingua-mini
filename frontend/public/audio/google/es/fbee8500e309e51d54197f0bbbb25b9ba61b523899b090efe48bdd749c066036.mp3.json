@@ -1,0 +1,16 @@
+{
+  "key": "fbee8500e309e51d54197f0bbbb25b9ba61b523899b090efe48bdd749c066036",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Soy estudiante",
+  "wordIds": [
+    1078
+  ],
+  "audioPath": "/audio/google/es/fbee8500e309e51d54197f0bbbb25b9ba61b523899b090efe48bdd749c066036.mp3",
+  "sha256": "eb8e30e91995dd83d3ce103b21a8c4e027224ca03b89c015f2bd794dd71cad4b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:56.570Z"
+}

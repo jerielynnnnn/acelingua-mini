@@ -1,0 +1,16 @@
+{
+  "key": "4cdbccf28486d4461d821246b8877a11ed28bbbb0d0dd450206100bd5ad8e418",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "魚",
+  "wordIds": [
+    63
+  ],
+  "audioPath": "/audio/google/ja/4cdbccf28486d4461d821246b8877a11ed28bbbb0d0dd450206100bd5ad8e418.mp3",
+  "sha256": "ad809db40d44def36d7df02f00a877806521ef93969e0abc2551a047849abaf5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.853Z"
+}

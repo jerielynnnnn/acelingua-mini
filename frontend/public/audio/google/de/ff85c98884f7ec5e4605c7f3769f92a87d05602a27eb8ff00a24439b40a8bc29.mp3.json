@@ -1,0 +1,16 @@
+{
+  "key": "ff85c98884f7ec5e4605c7f3769f92a87d05602a27eb8ff00a24439b40a8bc29",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Bahnhof",
+  "wordIds": [
+    861
+  ],
+  "audioPath": "/audio/google/de/ff85c98884f7ec5e4605c7f3769f92a87d05602a27eb8ff00a24439b40a8bc29.mp3",
+  "sha256": "9e77d7feb957d7c8fe42a96cccb6c829adb0d48dc06301ba31df472c226f8b72",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:43.237Z"
+}

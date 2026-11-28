@@ -1,0 +1,16 @@
+{
+  "key": "ffb68f684ae5ae4f85a30b6ef77966447080ec62ee8681d5c008370dc7cb0059",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Niño",
+  "wordIds": [
+    1103
+  ],
+  "audioPath": "/audio/google/es/ffb68f684ae5ae4f85a30b6ef77966447080ec62ee8681d5c008370dc7cb0059.mp3",
+  "sha256": "ad37c0bea41895dd2fa20c75f6086b0bd0859263def4615d427fd1346b4a1654",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:06.516Z"
+}

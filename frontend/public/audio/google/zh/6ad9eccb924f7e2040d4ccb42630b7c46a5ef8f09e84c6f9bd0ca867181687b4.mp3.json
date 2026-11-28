@@ -1,0 +1,16 @@
+{
+  "key": "6ad9eccb924f7e2040d4ccb42630b7c46a5ef8f09e84c6f9bd0ca867181687b4",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "待会儿见",
+  "wordIds": [
+    312
+  ],
+  "audioPath": "/audio/google/zh/6ad9eccb924f7e2040d4ccb42630b7c46a5ef8f09e84c6f9bd0ca867181687b4.mp3",
+  "sha256": "c37b9598b5001db20ae9b3f0dab436e869e90ea7ae6975a6a9fd99b1dc6e7adb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:06.922Z"
+}

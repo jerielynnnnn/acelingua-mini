@@ -1,0 +1,16 @@
+{
+  "key": "9192328deba3435eaabfd111a48177e176b5094809da51355967498ab701b9b9",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "営業中",
+  "wordIds": [
+    134
+  ],
+  "audioPath": "/audio/google/ja/9192328deba3435eaabfd111a48177e176b5094809da51355967498ab701b9b9.mp3",
+  "sha256": "4b79a1407b7897acbdf7805fad53037e440c06cb01e61cd8dfa79b056dcb6f8f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:38.209Z"
+}

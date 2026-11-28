@@ -1,0 +1,16 @@
+{
+  "key": "47834a7915e1a4c46507340dbd9c5a93d5b52ad0a53beb16cdb8c5398d08bdbd",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "출구가 어디예요",
+  "wordIds": [
+    304
+  ],
+  "audioPath": "/audio/google/ko/47834a7915e1a4c46507340dbd9c5a93d5b52ad0a53beb16cdb8c5398d08bdbd.mp3",
+  "sha256": "f2919c9164264885f97377ee43005fa4bfcddbee1adce12cf7a52f33544a0f86",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:05.494Z"
+}

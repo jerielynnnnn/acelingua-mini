@@ -1,0 +1,16 @@
+{
+  "key": "4c591e3857edd7b2dc14220a61e2c7453b25c93f5e88f1617263f0c1ebab117f",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ปากกา",
+  "wordIds": [
+    537
+  ],
+  "audioPath": "/audio/google/th/4c591e3857edd7b2dc14220a61e2c7453b25c93f5e88f1617263f0c1ebab117f.mp3",
+  "sha256": "cca3e445217625d4db8d3ca7e5692373cd43121d2100a226578500954bc6e4b0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:39.504Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "e5f0fe7ff35da1667cee89c71d98bd60fa6330261b4f773eea52add7f5c3e488",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "母",
+  "wordIds": [
+    46
+  ],
+  "audioPath": "/audio/google/ja/e5f0fe7ff35da1667cee89c71d98bd60fa6330261b4f773eea52add7f5c3e488.mp3",
+  "sha256": "a42c5eff5f561145ca771716aee201ab9bd2f0f4a927b5941e7287b453b6518f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:26.395Z"
+}

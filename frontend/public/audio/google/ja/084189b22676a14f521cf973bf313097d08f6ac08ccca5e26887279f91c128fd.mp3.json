@@ -1,0 +1,16 @@
+{
+  "key": "084189b22676a14f521cf973bf313097d08f6ac08ccca5e26887279f91c128fd",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "私のパスポート",
+  "wordIds": [
+    151
+  ],
+  "audioPath": "/audio/google/ja/084189b22676a14f521cf973bf313097d08f6ac08ccca5e26887279f91c128fd.mp3",
+  "sha256": "7776805e0a2b26490ff8b5362958945f3c6d3071548bcac331e630f0fc362816",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:39.990Z"
+}

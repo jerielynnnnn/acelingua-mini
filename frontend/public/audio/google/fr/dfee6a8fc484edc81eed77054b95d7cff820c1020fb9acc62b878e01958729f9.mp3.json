@@ -1,0 +1,16 @@
+{
+  "key": "dfee6a8fc484edc81eed77054b95d7cff820c1020fb9acc62b878e01958729f9",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Mercredi",
+  "wordIds": [
+    678
+  ],
+  "audioPath": "/audio/google/fr/dfee6a8fc484edc81eed77054b95d7cff820c1020fb9acc62b878e01958729f9.mp3",
+  "sha256": "231f3bc4468f76d36a6143f81ff1c5a64a1993e89183de2f756eea217d152c59",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:33.491Z"
+}

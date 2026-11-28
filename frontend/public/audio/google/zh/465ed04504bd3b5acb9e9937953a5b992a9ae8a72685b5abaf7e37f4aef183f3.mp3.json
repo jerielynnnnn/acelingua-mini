@@ -1,0 +1,16 @@
+{
+  "key": "465ed04504bd3b5acb9e9937953a5b992a9ae8a72685b5abaf7e37f4aef183f3",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "洗手间",
+  "wordIds": [
+    410
+  ],
+  "audioPath": "/audio/google/zh/465ed04504bd3b5acb9e9937953a5b992a9ae8a72685b5abaf7e37f4aef183f3.mp3",
+  "sha256": "c0ab1fd54446b602d88b6de9eeee4a3571f98d53c21c7055382e7e2457d44ea1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:45.585Z"
+}

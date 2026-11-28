@@ -1,0 +1,16 @@
+{
+  "key": "e0383e97aba7a2bc77aa49659e74a363cefc7113efc94ff8338495004b554a8a",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "多少钱",
+  "wordIds": [
+    426
+  ],
+  "audioPath": "/audio/google/zh/e0383e97aba7a2bc77aa49659e74a363cefc7113efc94ff8338495004b554a8a.mp3",
+  "sha256": "9a36ac3df6525ec2fae41e6efe17f84746e8e8c74c4dc4a105c0aec68c992ea7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:52.724Z"
+}

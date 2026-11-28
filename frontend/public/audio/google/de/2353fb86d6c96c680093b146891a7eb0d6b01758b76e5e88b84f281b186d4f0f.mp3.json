@@ -1,0 +1,16 @@
+{
+  "key": "2353fb86d6c96c680093b146891a7eb0d6b01758b76e5e88b84f281b186d4f0f",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Telefon",
+  "wordIds": [
+    840
+  ],
+  "audioPath": "/audio/google/de/2353fb86d6c96c680093b146891a7eb0d6b01758b76e5e88b84f281b186d4f0f.mp3",
+  "sha256": "15d43e47328af748e57e38ec5809bbf9808e77b9db19570f92dc8a42233d6f6a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:33.835Z"
+}

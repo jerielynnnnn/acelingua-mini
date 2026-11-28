@@ -1,0 +1,16 @@
+{
+  "key": "5174515aa48d951ab019ac4a8bc221311454aff35fbbac4588abb07c924e6d9f",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "구",
+  "wordIds": [
+    194
+  ],
+  "audioPath": "/audio/google/ko/5174515aa48d951ab019ac4a8bc221311454aff35fbbac4588abb07c924e6d9f.mp3",
+  "sha256": "3ce8004af9e9f3355d9c1965fcfcf50c0afb38c17551c1b2a251e777357a3c79",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:44.201Z"
+}

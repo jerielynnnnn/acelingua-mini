@@ -1,0 +1,16 @@
+{
+  "key": "fb6e6c679c19687fe3c964f697654f073cf0d3b35201782efb03070b703bf3c6",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สมุด",
+  "wordIds": [
+    538
+  ],
+  "audioPath": "/audio/google/th/fb6e6c679c19687fe3c964f697654f073cf0d3b35201782efb03070b703bf3c6.mp3",
+  "sha256": "f5fb592bb474eb868ffc9c544939eaa63a8cd6b9b2e517e3b16144359762447c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:39.939Z"
+}

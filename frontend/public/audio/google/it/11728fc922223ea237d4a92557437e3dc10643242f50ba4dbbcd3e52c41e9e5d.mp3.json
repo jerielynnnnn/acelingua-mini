@@ -1,0 +1,16 @@
+{
+  "key": "11728fc922223ea237d4a92557437e3dc10643242f50ba4dbbcd3e52c41e9e5d",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Ospedale",
+  "wordIds": [
+    1007
+  ],
+  "audioPath": "/audio/google/it/11728fc922223ea237d4a92557437e3dc10643242f50ba4dbbcd3e52c41e9e5d.mp3",
+  "sha256": "3ecaa2ba8751ec40cfc66c9677ca2590ceb04b239f1a98d1429219fd7221b098",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:36.381Z"
+}

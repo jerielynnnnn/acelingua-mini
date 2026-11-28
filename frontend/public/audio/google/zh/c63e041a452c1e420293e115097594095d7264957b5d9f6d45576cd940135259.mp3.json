@@ -1,0 +1,16 @@
+{
+  "key": "c63e041a452c1e420293e115097594095d7264957b5d9f6d45576cd940135259",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "咖啡",
+  "wordIds": [
+    358
+  ],
+  "audioPath": "/audio/google/zh/c63e041a452c1e420293e115097594095d7264957b5d9f6d45576cd940135259.mp3",
+  "sha256": "b63458ade0010da757d3aa0bf65352bf95a3d4e6f4e123d0488440a782fce7b3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:22.104Z"
+}

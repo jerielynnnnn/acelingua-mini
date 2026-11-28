@@ -1,0 +1,16 @@
+{
+  "key": "9bb89dc74719fdd013b23a8aebc151507b324646b4c8690f953a222a8224d9da",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "ノート",
+  "wordIds": [
+    88
+  ],
+  "audioPath": "/audio/google/ja/9bb89dc74719fdd013b23a8aebc151507b324646b4c8690f953a222a8224d9da.mp3",
+  "sha256": "304ce754da791e4ce68f19d93ff931c4c0aca04301ad53f1a805b5f3f1eec545",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:31.979Z"
+}

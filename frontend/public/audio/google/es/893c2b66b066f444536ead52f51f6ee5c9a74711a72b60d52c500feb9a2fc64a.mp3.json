@@ -1,0 +1,16 @@
+{
+  "key": "893c2b66b066f444536ead52f51f6ee5c9a74711a72b60d52c500feb9a2fc64a",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Ver",
+  "wordIds": [
+    1154
+  ],
+  "audioPath": "/audio/google/es/893c2b66b066f444536ead52f51f6ee5c9a74711a72b60d52c500feb9a2fc64a.mp3",
+  "sha256": "5394626366acb0306ac0e2c75bbfe5a1df0d575181951254f69b280aa5065181",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:29.533Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "d54421f7a60055006483ec976177885d37c14005bf4d3d89f0f2b0045918784c",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Famiglia",
+  "wordIds": [
+    955
+  ],
+  "audioPath": "/audio/google/it/d54421f7a60055006483ec976177885d37c14005bf4d3d89f0f2b0045918784c.mp3",
+  "sha256": "0da54456470dc79a9bfb1a304c8da72ee9eafa3da7a4d8c27eabe9e7970ec8b7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:12.939Z"
+}

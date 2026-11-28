@@ -1,0 +1,16 @@
+{
+  "key": "5f4a404bafbafc8641dc164574df902e167de9d703305b86140512993e92db18",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "子供",
+  "wordIds": [
+    53
+  ],
+  "audioPath": "/audio/google/ja/5f4a404bafbafc8641dc164574df902e167de9d703305b86140512993e92db18.mp3",
+  "sha256": "f771a6322a8f406d2cf95c3e4d1828afcf6b7728f1833ad30afa819f0107b03f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:27.599Z"
+}

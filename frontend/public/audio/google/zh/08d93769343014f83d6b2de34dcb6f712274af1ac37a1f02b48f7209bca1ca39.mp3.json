@@ -1,0 +1,16 @@
+{
+  "key": "08d93769343014f83d6b2de34dcb6f712274af1ac37a1f02b48f7209bca1ca39",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "飞机",
+  "wordIds": [
+    421
+  ],
+  "audioPath": "/audio/google/zh/08d93769343014f83d6b2de34dcb6f712274af1ac37a1f02b48f7209bca1ca39.mp3",
+  "sha256": "081a4245adaebc98c78ef208617bffd87e19a1fab1ee8267269a08c8899a1b29",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:50.468Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "bcb3b9538c416cd9c9bca2b09ec9da7e54c02e603fb1ec8f849795b4bd2e88de",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "姐姐",
+  "wordIds": [
+    348
+  ],
+  "audioPath": "/audio/google/zh/bcb3b9538c416cd9c9bca2b09ec9da7e54c02e603fb1ec8f849795b4bd2e88de.mp3",
+  "sha256": "cf118c6f348cb69173826b641f2e50f4fb9900d872e6e6c42276977885f66d26",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:17.673Z"
+}

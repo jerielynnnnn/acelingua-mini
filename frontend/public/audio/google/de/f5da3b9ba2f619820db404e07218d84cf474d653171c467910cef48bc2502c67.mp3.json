@@ -1,0 +1,16 @@
+{
+  "key": "f5da3b9ba2f619820db404e07218d84cf474d653171c467910cef48bc2502c67",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Älterer Bruder",
+  "wordIds": [
+    799
+  ],
+  "audioPath": "/audio/google/de/f5da3b9ba2f619820db404e07218d84cf474d653171c467910cef48bc2502c67.mp3",
+  "sha256": "c3f7945b6b568648202be9a9854537d8adaf034e41f4b2cd6cc169ff84375f5d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:15.812Z"
+}

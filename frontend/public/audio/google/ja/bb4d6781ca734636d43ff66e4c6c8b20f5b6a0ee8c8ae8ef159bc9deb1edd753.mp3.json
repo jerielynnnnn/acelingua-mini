@@ -1,0 +1,16 @@
+{
+  "key": "bb4d6781ca734636d43ff66e4c6c8b20f5b6a0ee8c8ae8ef159bc9deb1edd753",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "茶色",
+  "wordIds": [
+    75
+  ],
+  "audioPath": "/audio/google/ja/bb4d6781ca734636d43ff66e4c6c8b20f5b6a0ee8c8ae8ef159bc9deb1edd753.mp3",
+  "sha256": "eb13524b04ebaf6262aa13933ee55093b4448e598f0ed077b84557611c528f29",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:30.462Z"
+}

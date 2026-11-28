@@ -1,0 +1,16 @@
+{
+  "key": "d9117b80a9db61305e1d513c21634460ad5b77f63cf17b6da72dacaeea34b587",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Pesce",
+  "wordIds": [
+    963
+  ],
+  "audioPath": "/audio/google/it/d9117b80a9db61305e1d513c21634460ad5b77f63cf17b6da72dacaeea34b587.mp3",
+  "sha256": "bebe664e134907bd5388d3c5fa4f786cd376e7ce6de7760b86551300ac14e979",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:16.627Z"
+}

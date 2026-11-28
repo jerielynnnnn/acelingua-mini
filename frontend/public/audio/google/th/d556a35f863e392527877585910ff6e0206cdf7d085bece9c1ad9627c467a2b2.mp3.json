@@ -1,0 +1,16 @@
+{
+  "key": "d556a35f863e392527877585910ff6e0206cdf7d085bece9c1ad9627c467a2b2",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "แพง",
+  "wordIds": [
+    580
+  ],
+  "audioPath": "/audio/google/th/d556a35f863e392527877585910ff6e0206cdf7d085bece9c1ad9627c467a2b2.mp3",
+  "sha256": "96e50730e9e82c1d137723437afaf3bf5a0abfa862d2cd71a9e57b641baebfbf",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:58.867Z"
+}

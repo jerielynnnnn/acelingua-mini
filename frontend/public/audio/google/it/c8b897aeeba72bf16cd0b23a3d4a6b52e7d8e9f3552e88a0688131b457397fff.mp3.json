@@ -1,0 +1,16 @@
+{
+  "key": "c8b897aeeba72bf16cd0b23a3d4a6b52e7d8e9f3552e88a0688131b457397fff",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Mela",
+  "wordIds": [
+    964
+  ],
+  "audioPath": "/audio/google/it/c8b897aeeba72bf16cd0b23a3d4a6b52e7d8e9f3552e88a0688131b457397fff.mp3",
+  "sha256": "3c54446f902137a3c922396da41783878da27d82722ad0f92707f825904bc159",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:16.987Z"
+}

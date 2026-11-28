@@ -1,0 +1,16 @@
+{
+  "key": "ab801c7f3167fa3d2be9112354f8e05587bc9238e4177bdfe1b68b8606a90b3c",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Hable despacio, por favor",
+  "wordIds": [
+    1195
+  ],
+  "audioPath": "/audio/google/es/ab801c7f3167fa3d2be9112354f8e05587bc9238e4177bdfe1b68b8606a90b3c.mp3",
+  "sha256": "53db782c9b94905972ad334dcd9095177b7f3188d1ffe7c79a248449bc997004",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:46.176Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "fb6a23826cd8904ad03a287faaf03769b6ecfbaca240db21471805b126a9cf94",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "苹果",
+  "wordIds": [
+    364
+  ],
+  "audioPath": "/audio/google/zh/fb6a23826cd8904ad03a287faaf03769b6ecfbaca240db21471805b126a9cf94.mp3",
+  "sha256": "f3052538f2cf7b0556d721820d2d6a14590caedb821c8179e965f5ca42990209",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:24.832Z"
+}

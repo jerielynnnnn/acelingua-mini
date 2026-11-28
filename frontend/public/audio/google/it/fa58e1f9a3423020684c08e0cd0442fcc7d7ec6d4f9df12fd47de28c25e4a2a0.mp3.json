@@ -1,0 +1,16 @@
+{
+  "key": "fa58e1f9a3423020684c08e0cd0442fcc7d7ec6d4f9df12fd47de28c25e4a2a0",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Costoso",
+  "wordIds": [
+    1030
+  ],
+  "audioPath": "/audio/google/it/fa58e1f9a3423020684c08e0cd0442fcc7d7ec6d4f9df12fd47de28c25e4a2a0.mp3",
+  "sha256": "fe89de73ad7a8bcfd583e939bdec2ce9ea1b9ae22d10b49c95a181c30debd7a5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:45.764Z"
+}

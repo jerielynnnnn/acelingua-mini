@@ -1,0 +1,16 @@
+{
+  "key": "fb9b73e298eb990447364d1507d20b1edd71484dc0819f06f50ea6e631652b4f",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "¿Qué tal?",
+  "wordIds": [
+    1058
+  ],
+  "audioPath": "/audio/google/es/fb9b73e298eb990447364d1507d20b1edd71484dc0819f06f50ea6e631652b4f.mp3",
+  "sha256": "6b90974208fcb8992e05baab5c2c1cdd7f667a4ce44c27306b9a99fc5a677b06",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:53.420Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b33f5e67873e06b4bbf93c0636d52e8e45dd3b0309ad7c0d2db174af077970f5",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Trois",
+  "wordIds": [
+    638
+  ],
+  "audioPath": "/audio/google/fr/b33f5e67873e06b4bbf93c0636d52e8e45dd3b0309ad7c0d2db174af077970f5.mp3",
+  "sha256": "d00ddc29f8b3455efcc5a0b663615006a54e83c2acd54febf5b180ef16973e53",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:15.478Z"
+}

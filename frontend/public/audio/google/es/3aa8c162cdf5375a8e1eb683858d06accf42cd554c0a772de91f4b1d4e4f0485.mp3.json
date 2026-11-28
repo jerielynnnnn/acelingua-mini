@@ -1,0 +1,16 @@
+{
+  "key": "3aa8c162cdf5375a8e1eb683858d06accf42cd554c0a772de91f4b1d4e4f0485",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Cerca",
+  "wordIds": [
+    1165
+  ],
+  "audioPath": "/audio/google/es/3aa8c162cdf5375a8e1eb683858d06accf42cd554c0a772de91f4b1d4e4f0485.mp3",
+  "sha256": "f29adec24ca1135944b21d2bf773aae993f9db07292bf1d362c5ef35d44aea35",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:34.323Z"
+}

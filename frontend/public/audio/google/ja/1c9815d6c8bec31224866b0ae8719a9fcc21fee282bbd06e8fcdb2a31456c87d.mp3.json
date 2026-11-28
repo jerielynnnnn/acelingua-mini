@@ -1,0 +1,16 @@
+{
+  "key": "1c9815d6c8bec31224866b0ae8719a9fcc21fee282bbd06e8fcdb2a31456c87d",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "トイレ",
+  "wordIds": [
+    110
+  ],
+  "audioPath": "/audio/google/ja/1c9815d6c8bec31224866b0ae8719a9fcc21fee282bbd06e8fcdb2a31456c87d.mp3",
+  "sha256": "715e179008f772e74d56b0af11c087c0f1b7dba9d2c73c4fb40e990c55ff0e43",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:35.295Z"
+}

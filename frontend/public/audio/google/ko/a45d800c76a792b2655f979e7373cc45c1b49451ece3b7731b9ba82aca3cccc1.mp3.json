@@ -1,0 +1,16 @@
+{
+  "key": "a45d800c76a792b2655f979e7373cc45c1b49451ece3b7731b9ba82aca3cccc1",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "분홍색",
+  "wordIds": [
+    223
+  ],
+  "audioPath": "/audio/google/ko/a45d800c76a792b2655f979e7373cc45c1b49451ece3b7731b9ba82aca3cccc1.mp3",
+  "sha256": "1d1b5c189f56947f24b29e06e01eefd4ce1a13ee27f775c4820dd21f359207f7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:48.310Z"
+}

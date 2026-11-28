@@ -1,0 +1,16 @@
+{
+  "key": "a7b9d667a0b6d01d557770be02c2935236f0888b6a976876753a62ac2c40f174",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Bushaltestelle",
+  "wordIds": [
+    875
+  ],
+  "audioPath": "/audio/google/de/a7b9d667a0b6d01d557770be02c2935236f0888b6a976876753a62ac2c40f174.mp3",
+  "sha256": "d18c22578fbd56ad7c4ac4e553e3a293f76a9567568dcd30a78649671a23b7cd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:49.572Z"
+}

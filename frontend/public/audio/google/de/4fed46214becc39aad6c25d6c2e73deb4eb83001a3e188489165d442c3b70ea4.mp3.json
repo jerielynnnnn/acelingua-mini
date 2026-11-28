@@ -1,0 +1,16 @@
+{
+  "key": "4fed46214becc39aad6c25d6c2e73deb4eb83001a3e188489165d442c3b70ea4",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Quittung",
+  "wordIds": [
+    882
+  ],
+  "audioPath": "/audio/google/de/4fed46214becc39aad6c25d6c2e73deb4eb83001a3e188489165d442c3b70ea4.mp3",
+  "sha256": "99802a47a468788ec6347bb29889eed277c2734799d2e35bae300b616a2144d2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:52.269Z"
+}

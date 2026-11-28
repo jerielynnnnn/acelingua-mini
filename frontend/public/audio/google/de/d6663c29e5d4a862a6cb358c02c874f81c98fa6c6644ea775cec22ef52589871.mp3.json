@@ -1,0 +1,16 @@
+{
+  "key": "d6663c29e5d4a862a6cb358c02c874f81c98fa6c6644ea775cec22ef52589871",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Bitte sprechen Sie langsam",
+  "wordIds": [
+    895
+  ],
+  "audioPath": "/audio/google/de/d6663c29e5d4a862a6cb358c02c874f81c98fa6c6644ea775cec22ef52589871.mp3",
+  "sha256": "10ac373d8639842668486b5dfc1cdcb96245d4c3267e16599fdd0dff6ebaa01e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:56.831Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "fdd624b6f0a4d1d83bd20265152309a24225d514b4ec2282e7d38fc4988b0e0a",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Miércoles",
+  "wordIds": [
+    1128
+  ],
+  "audioPath": "/audio/google/es/fdd624b6f0a4d1d83bd20265152309a24225d514b4ec2282e7d38fc4988b0e0a.mp3",
+  "sha256": "4426ff5534415f2c22cdf7f4b7395014954329e90d11a46ad419d6f581daaa70",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:17.782Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b60c3aa7c8adbe2fa0e17b771c6fa094126b92256ef53aa3b283dbe94d55ed64",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Cahier",
+  "wordIds": [
+    688
+  ],
+  "audioPath": "/audio/google/fr/b60c3aa7c8adbe2fa0e17b771c6fa094126b92256ef53aa3b283dbe94d55ed64.mp3",
+  "sha256": "37d53664da93d5f41b8f3a102a8dd727649000d60b34364a44ef3006045dddad",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:38.088Z"
+}

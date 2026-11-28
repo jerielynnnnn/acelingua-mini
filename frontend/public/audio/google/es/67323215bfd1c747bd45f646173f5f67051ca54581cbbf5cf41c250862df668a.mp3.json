@@ -1,0 +1,16 @@
+{
+  "key": "67323215bfd1c747bd45f646173f5f67051ca54581cbbf5cf41c250862df668a",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Madre",
+  "wordIds": [
+    1096
+  ],
+  "audioPath": "/audio/google/es/67323215bfd1c747bd45f646173f5f67051ca54581cbbf5cf41c250862df668a.mp3",
+  "sha256": "735b1ea1445bc319eb12ab29b2b10778c3ce8fdd98a3ee77ab886702b1a07499",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:03.452Z"
+}

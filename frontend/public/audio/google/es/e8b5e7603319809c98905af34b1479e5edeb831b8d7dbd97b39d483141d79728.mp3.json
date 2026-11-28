@@ -1,0 +1,16 @@
+{
+  "key": "e8b5e7603319809c98905af34b1479e5edeb831b8d7dbd97b39d483141d79728",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Mañana",
+  "wordIds": [
+    1134
+  ],
+  "audioPath": "/audio/google/es/e8b5e7603319809c98905af34b1479e5edeb831b8d7dbd97b39d483141d79728.mp3",
+  "sha256": "c474f68d232daf1469246ce11a015202e12f2dd002ab3869c581f1209cc890c8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:20.532Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "c892fd3949a532700211dd9a6563789b484ff0facd7c4406fe6cf2252ed45388",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Viola",
+  "wordIds": [
+    974
+  ],
+  "audioPath": "/audio/google/it/c892fd3949a532700211dd9a6563789b484ff0facd7c4406fe6cf2252ed45388.mp3",
+  "sha256": "7f518f47f781b201ac4e247b8415d1cf0f62454732b2b81adcbd7adebe0ff601",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:21.451Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "40768c0089e8062088adf3901eb61ff3ba8b258517526f1dccda666230810c77",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "どこですか",
+  "wordIds": [
+    137
+  ],
+  "audioPath": "/audio/google/ja/40768c0089e8062088adf3901eb61ff3ba8b258517526f1dccda666230810c77.mp3",
+  "sha256": "45eade85632d5d5b7f96d834e375b1004fff3d686e0c77ebd8fd72933e2ffda3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:38.668Z"
+}

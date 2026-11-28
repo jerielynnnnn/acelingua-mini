@@ -1,0 +1,16 @@
+{
+  "key": "c678e2304d070913d3a0e86abc3c777636551fe943bfa8f0fca8e02e77a38cb8",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "가족",
+  "wordIds": [
+    205
+  ],
+  "audioPath": "/audio/google/ko/c678e2304d070913d3a0e86abc3c777636551fe943bfa8f0fca8e02e77a38cb8.mp3",
+  "sha256": "d7546bb27508661162f54cce08dd473215e45ce387b1a1742f5a2ca8b4b0f647",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:45.804Z"
+}

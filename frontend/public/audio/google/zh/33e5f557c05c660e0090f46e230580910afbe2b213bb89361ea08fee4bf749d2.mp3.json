@@ -1,0 +1,16 @@
+{
+  "key": "33e5f557c05c660e0090f46e230580910afbe2b213bb89361ea08fee4bf749d2",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "出口在哪里",
+  "wordIds": [
+    454
+  ],
+  "audioPath": "/audio/google/zh/33e5f557c05c660e0090f46e230580910afbe2b213bb89361ea08fee4bf749d2.mp3",
+  "sha256": "df976178e6f2987efd880ef3f2924462db8426c7322f45df578d9fe76c5457aa",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:02.679Z"
+}

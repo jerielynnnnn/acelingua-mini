@@ -1,0 +1,16 @@
+{
+  "key": "9e5c7f8d9c67540a5f07e20237edfbb1594710cdca295a747521ac47d8a4fa5b",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ช่วยหน่อยได้ไหม",
+  "wordIds": [
+    605
+  ],
+  "audioPath": "/audio/google/th/9e5c7f8d9c67540a5f07e20237edfbb1594710cdca295a747521ac47d8a4fa5b.mp3",
+  "sha256": "acab51451490fa93a9503f2cb7de9862bfa6a631e9354a897e7d6921beaf5739",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:09.738Z"
+}

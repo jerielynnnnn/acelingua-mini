@@ -1,0 +1,16 @@
+{
+  "key": "8b956d3056903db11f46f059856ddc1ea793c6519e6b87f9164abb1b6584cf42",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "明日",
+  "wordIds": [
+    84
+  ],
+  "audioPath": "/audio/google/ja/8b956d3056903db11f46f059856ddc1ea793c6519e6b87f9164abb1b6584cf42.mp3",
+  "sha256": "94f559732cf0543ac26f5e4b8163726970d8ea066c3fdda01f7f4e51135e2e21",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:31.584Z"
+}

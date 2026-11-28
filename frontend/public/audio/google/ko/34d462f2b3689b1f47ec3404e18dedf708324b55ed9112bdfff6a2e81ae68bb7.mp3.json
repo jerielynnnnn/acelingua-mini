@@ -1,0 +1,16 @@
+{
+  "key": "34d462f2b3689b1f47ec3404e18dedf708324b55ed9112bdfff6a2e81ae68bb7",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "화장실",
+  "wordIds": [
+    260
+  ],
+  "audioPath": "/audio/google/ko/34d462f2b3689b1f47ec3404e18dedf708324b55ed9112bdfff6a2e81ae68bb7.mp3",
+  "sha256": "0d8cbe378fe8b636b3ebebbee0a8709e1769f30ec6748e89f59085e38455c61c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:53.310Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "f1c2dc682205d8717cbdf2d9f25b623c26a860061a3176e045bac104407bb458",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "行く",
+  "wordIds": [
+    102
+  ],
+  "audioPath": "/audio/google/ja/f1c2dc682205d8717cbdf2d9f25b623c26a860061a3176e045bac104407bb458.mp3",
+  "sha256": "b770474b6cf3980bbaf847977a840be37ab2316d556d71fb3a6bf14e58849411",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:33.858Z"
+}

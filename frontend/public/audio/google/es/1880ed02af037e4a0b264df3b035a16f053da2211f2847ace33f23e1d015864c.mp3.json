@@ -1,0 +1,16 @@
+{
+  "key": "1880ed02af037e4a0b264df3b035a16f053da2211f2847ace33f23e1d015864c",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Puerta",
+  "wordIds": [
+    1144
+  ],
+  "audioPath": "/audio/google/es/1880ed02af037e4a0b264df3b035a16f053da2211f2847ace33f23e1d015864c.mp3",
+  "sha256": "8f47256b88cb2a4249c52d13f6598db4dd108db9e554b48ecd5682953b4cd2af",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:24.939Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "ca11e5c3a188fdf11919ccc6f482ad76ac2583c18058fbce17fac7b023ff5828",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Günstig",
+  "wordIds": [
+    881
+  ],
+  "audioPath": "/audio/google/de/ca11e5c3a188fdf11919ccc6f482ad76ac2583c18058fbce17fac7b023ff5828.mp3",
+  "sha256": "c7f1d977fb15e43645d882e67e867c29aa743366bd533e0fab57698c988b7ffb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:51.847Z"
+}

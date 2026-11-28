@@ -1,0 +1,16 @@
+{
+  "key": "86e20591547ff7b13799009f6a570212dedba20d2f8a7a1d20bc0b8e09de0be0",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กาแฟ",
+  "wordIds": [
+    508
+  ],
+  "audioPath": "/audio/google/th/86e20591547ff7b13799009f6a570212dedba20d2f8a7a1d20bc0b8e09de0be0.mp3",
+  "sha256": "bf3420728eeb5a22dc220440d16d512062688034cd39dde36245ecab76579769",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:26.517Z"
+}

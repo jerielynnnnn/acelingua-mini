@@ -1,0 +1,16 @@
+{
+  "key": "31c97d8e61e6b7d6414923acf9359b9458857a96d1297dbc9cecee93ad7cdaac",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "โทรศัพท์",
+  "wordIds": [
+    540
+  ],
+  "audioPath": "/audio/google/th/31c97d8e61e6b7d6414923acf9359b9458857a96d1297dbc9cecee93ad7cdaac.mp3",
+  "sha256": "715c30765c498f33d28458c27b789c87182d9d69b9eb03482337cb5cfeab330f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:40.855Z"
+}

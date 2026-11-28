@@ -1,0 +1,16 @@
+{
+  "key": "ed598a92de560215ef2538ba6fca8c2b1afd058a85197bc599d649cd08686b4d",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "水",
+  "wordIds": [
+    356
+  ],
+  "audioPath": "/audio/google/zh/ed598a92de560215ef2538ba6fca8c2b1afd058a85197bc599d649cd08686b4d.mp3",
+  "sha256": "26fb79440d787d94e9db245327a5cc23e010559a58180ee61d95fc7da3def3ee",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:21.126Z"
+}

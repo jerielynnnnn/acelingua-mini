@@ -1,0 +1,16 @@
+{
+  "key": "74cd2efaf545518932a95238fd0871bc87108d9ff2bf48a7df2b6ccac9eef3a5",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "バス停",
+  "wordIds": [
+    125
+  ],
+  "audioPath": "/audio/google/ja/74cd2efaf545518932a95238fd0871bc87108d9ff2bf48a7df2b6ccac9eef3a5.mp3",
+  "sha256": "b3f28c8c5bda883f0d3e4fbea7d34fc9f786c38c9105e2ec23ba1adb38cd4371",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:37.298Z"
+}

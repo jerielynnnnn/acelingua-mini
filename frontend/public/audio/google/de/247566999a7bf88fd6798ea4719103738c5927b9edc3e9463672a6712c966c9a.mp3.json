@@ -1,0 +1,16 @@
+{
+  "key": "247566999a7bf88fd6798ea4719103738c5927b9edc3e9463672a6712c966c9a",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Vier",
+  "wordIds": [
+    789
+  ],
+  "audioPath": "/audio/google/de/247566999a7bf88fd6798ea4719103738c5927b9edc3e9463672a6712c966c9a.mp3",
+  "sha256": "e03b42c08054d1dbb2e1aa25f97ccb9e23ba1487aa7c0a1e37e4a22dc478c413",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:11.287Z"
+}

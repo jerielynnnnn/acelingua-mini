@@ -1,0 +1,16 @@
+{
+  "key": "6aefc20ad9e4f1800ea37e1b2619657d43476856f716f262848782922415e2dd",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Acht",
+  "wordIds": [
+    793
+  ],
+  "audioPath": "/audio/google/de/6aefc20ad9e4f1800ea37e1b2619657d43476856f716f262848782922415e2dd.mp3",
+  "sha256": "39b2afea3d81c1956adeeb647b0eb55da5181e707656f99876875614e673b032",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:13.053Z"
+}

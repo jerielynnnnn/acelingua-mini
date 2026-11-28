@@ -1,0 +1,16 @@
+{
+  "key": "7459c645a630e51f8b45bbdc33756c7c27c1626139287ea8e74e7825cc7ab540",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กิน",
+  "wordIds": [
+    546
+  ],
+  "audioPath": "/audio/google/th/7459c645a630e51f8b45bbdc33756c7c27c1626139287ea8e74e7825cc7ab540.mp3",
+  "sha256": "f1d27d4aa6d23be607aa906f47d734c91310f7bf9c45b484272fd19b69b56b09",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:43.611Z"
+}

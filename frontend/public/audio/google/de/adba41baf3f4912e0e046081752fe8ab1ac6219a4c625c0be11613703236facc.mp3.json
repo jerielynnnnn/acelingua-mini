@@ -1,0 +1,16 @@
+{
+  "key": "adba41baf3f4912e0e046081752fe8ab1ac6219a4c625c0be11613703236facc",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Braun",
+  "wordIds": [
+    825
+  ],
+  "audioPath": "/audio/google/de/adba41baf3f4912e0e046081752fe8ab1ac6219a4c625c0be11613703236facc.mp3",
+  "sha256": "626e3f9b6f58809a3b150f71de73ed8526ae303d1b662b809c76d7ffd073ab9c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:27.486Z"
+}

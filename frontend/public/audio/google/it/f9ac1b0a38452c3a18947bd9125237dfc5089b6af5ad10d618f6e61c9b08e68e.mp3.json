@@ -1,0 +1,16 @@
+{
+  "key": "f9ac1b0a38452c3a18947bd9125237dfc5089b6af5ad10d618f6e61c9b08e68e",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Parli lentamente, per favore",
+  "wordIds": [
+    1045
+  ],
+  "audioPath": "/audio/google/it/f9ac1b0a38452c3a18947bd9125237dfc5089b6af5ad10d618f6e61c9b08e68e.mp3",
+  "sha256": "a3fda55b0a6da7b95600f7cd83e0b858098d400e7e72fa53a55c5bb097548fbd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:51.299Z"
+}

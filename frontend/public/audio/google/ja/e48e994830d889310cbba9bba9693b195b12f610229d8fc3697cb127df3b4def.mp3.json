@@ -1,0 +1,16 @@
+{
+  "key": "e48e994830d889310cbba9bba9693b195b12f610229d8fc3697cb127df3b4def",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "私の荷物",
+  "wordIds": [
+    152
+  ],
+  "audioPath": "/audio/google/ja/e48e994830d889310cbba9bba9693b195b12f610229d8fc3697cb127df3b4def.mp3",
+  "sha256": "206b575f4c6ded97b9b5beb4c0993948f4974ee7bf5c651e174a04cad469431c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:40.007Z"
+}

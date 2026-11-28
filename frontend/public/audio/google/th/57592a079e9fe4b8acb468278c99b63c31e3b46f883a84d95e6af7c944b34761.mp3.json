@@ -1,0 +1,16 @@
+{
+  "key": "57592a079e9fe4b8acb468278c99b63c31e3b46f883a84d95e6af7c944b34761",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ขนมปัง",
+  "wordIds": [
+    510
+  ],
+  "audioPath": "/audio/google/th/57592a079e9fe4b8acb468278c99b63c31e3b46f883a84d95e6af7c944b34761.mp3",
+  "sha256": "472621907cea017505cef0cae5e98154bb428797f2ece8cb1efcfa1cc00048d8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:27.457Z"
+}

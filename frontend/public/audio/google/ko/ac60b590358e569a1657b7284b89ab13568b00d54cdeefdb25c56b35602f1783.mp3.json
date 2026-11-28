@@ -1,0 +1,16 @@
+{
+  "key": "ac60b590358e569a1657b7284b89ab13568b00d54cdeefdb25c56b35602f1783",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "호텔이 어디예요",
+  "wordIds": [
+    299
+  ],
+  "audioPath": "/audio/google/ko/ac60b590358e569a1657b7284b89ab13568b00d54cdeefdb25c56b35602f1783.mp3",
+  "sha256": "e85d11593d640e848cbed6a091d75e0b2397f9164fcaeb8c7fdcfa0b110924a9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:04.205Z"
+}

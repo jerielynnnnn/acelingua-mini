@@ -1,0 +1,16 @@
+{
+  "key": "e7878c3a285927e8f40324d61f10e8d083f16e856aded649b2d647ea07a3114f",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "商店",
+  "wordIds": [
+    433
+  ],
+  "audioPath": "/audio/google/zh/e7878c3a285927e8f40324d61f10e8d083f16e856aded649b2d647ea07a3114f.mp3",
+  "sha256": "19c429cf43975a7a3290e790e10328819f1da16951214cc8017f6b83c2797ea5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:55.497Z"
+}

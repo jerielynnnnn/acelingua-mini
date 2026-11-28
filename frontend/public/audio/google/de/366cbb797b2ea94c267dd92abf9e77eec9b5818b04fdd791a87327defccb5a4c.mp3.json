@@ -1,0 +1,16 @@
+{
+  "key": "366cbb797b2ea94c267dd92abf9e77eec9b5818b04fdd791a87327defccb5a4c",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Gern geschehen",
+  "wordIds": [
+    770
+  ],
+  "audioPath": "/audio/google/de/366cbb797b2ea94c267dd92abf9e77eec9b5818b04fdd791a87327defccb5a4c.mp3",
+  "sha256": "f48533948f824c64dd277c353dc91839ff141f0273f2ace34abfb2f0b471f96a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:05.983Z"
+}

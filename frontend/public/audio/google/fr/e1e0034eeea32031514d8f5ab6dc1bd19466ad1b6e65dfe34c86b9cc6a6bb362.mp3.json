@@ -1,0 +1,16 @@
+{
+  "key": "e1e0034eeea32031514d8f5ab6dc1bd19466ad1b6e65dfe34c86b9cc6a6bb362",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Enfant",
+  "wordIds": [
+    653
+  ],
+  "audioPath": "/audio/google/fr/e1e0034eeea32031514d8f5ab6dc1bd19466ad1b6e65dfe34c86b9cc6a6bb362.mp3",
+  "sha256": "700a0fadd70cfe50306cc4fce4c74c6b8687b7cfc01a7f02a1b13706a948277a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:22.266Z"
+}

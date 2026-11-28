@@ -1,0 +1,16 @@
+{
+  "key": "dcf9b71643c566eca46ee103ef36fc740b8cc97b54655f4df366dee4abb053a9",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "วันนี้",
+  "wordIds": [
+    533
+  ],
+  "audioPath": "/audio/google/th/dcf9b71643c566eca46ee103ef36fc740b8cc97b54655f4df366dee4abb053a9.mp3",
+  "sha256": "912628ccc3b9c67acad5ca8778ba86cb1a1646a621c8db9bcb7d8fcf8190b7c3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:37.660Z"
+}

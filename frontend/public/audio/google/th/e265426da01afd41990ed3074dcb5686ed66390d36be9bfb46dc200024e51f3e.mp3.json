@@ -1,0 +1,16 @@
+{
+  "key": "e265426da01afd41990ed3074dcb5686ed66390d36be9bfb46dc200024e51f3e",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "จักรยาน",
+  "wordIds": [
+    569
+  ],
+  "audioPath": "/audio/google/th/e265426da01afd41990ed3074dcb5686ed66390d36be9bfb46dc200024e51f3e.mp3",
+  "sha256": "34014e77453c6af9585065a428cdba3aa8e86350164b138fa6059f036eb9aabe",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:53.974Z"
+}

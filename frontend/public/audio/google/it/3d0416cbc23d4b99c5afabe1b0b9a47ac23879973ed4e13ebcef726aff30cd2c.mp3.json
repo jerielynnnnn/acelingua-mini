@@ -1,0 +1,16 @@
+{
+  "key": "3d0416cbc23d4b99c5afabe1b0b9a47ac23879973ed4e13ebcef726aff30cd2c",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Porta",
+  "wordIds": [
+    994
+  ],
+  "audioPath": "/audio/google/it/3d0416cbc23d4b99c5afabe1b0b9a47ac23879973ed4e13ebcef726aff30cd2c.mp3",
+  "sha256": "3296beebb49e9f9b9034cd0376085f5ecb6be8d80f856ba9a14c0a1d059a2213",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:30.464Z"
+}

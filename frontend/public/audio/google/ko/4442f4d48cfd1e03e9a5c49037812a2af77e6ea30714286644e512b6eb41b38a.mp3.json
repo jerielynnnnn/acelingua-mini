@@ -1,0 +1,16 @@
+{
+  "key": "4442f4d48cfd1e03e9a5c49037812a2af77e6ea30714286644e512b6eb41b38a",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "카드 돼요",
+  "wordIds": [
+    278
+  ],
+  "audioPath": "/audio/google/ko/4442f4d48cfd1e03e9a5c49037812a2af77e6ea30714286644e512b6eb41b38a.mp3",
+  "sha256": "668d8654b3674a537cfc3217f32787a5d9bf268215b19e4e868afc2126bd8934",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:56.457Z"
+}

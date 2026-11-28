@@ -1,0 +1,16 @@
+{
+  "key": "588920aa0c2b6489aa34abeb4a8470b0f537e31c7503a0d75fa1e989ea79e975",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "No hay problema",
+  "wordIds": [
+    1071
+  ],
+  "audioPath": "/audio/google/es/588920aa0c2b6489aa34abeb4a8470b0f537e31c7503a0d75fa1e989ea79e975.mp3",
+  "sha256": "2397b288e357abd9403dde38f871ef799b5e13c7946b23df771b8dcecfff963a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:55.217Z"
+}

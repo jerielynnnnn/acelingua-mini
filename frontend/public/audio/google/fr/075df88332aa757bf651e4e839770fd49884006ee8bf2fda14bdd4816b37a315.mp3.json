@@ -1,0 +1,16 @@
+{
+  "key": "075df88332aa757bf651e4e839770fd49884006ee8bf2fda14bdd4816b37a315",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Reçu",
+  "wordIds": [
+    732
+  ],
+  "audioPath": "/audio/google/fr/075df88332aa757bf651e4e839770fd49884006ee8bf2fda14bdd4816b37a315.mp3",
+  "sha256": "0d6cc5268881bd63b1220ef6904a8f75644d85c31e43b2da24ff8eebed9a7310",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:57.466Z"
+}

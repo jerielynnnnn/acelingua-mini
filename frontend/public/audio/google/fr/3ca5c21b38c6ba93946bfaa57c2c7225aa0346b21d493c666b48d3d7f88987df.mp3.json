@@ -1,0 +1,16 @@
+{
+  "key": "3ca5c21b38c6ba93946bfaa57c2c7225aa0346b21d493c666b48d3d7f88987df",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Boire",
+  "wordIds": [
+    697
+  ],
+  "audioPath": "/audio/google/fr/3ca5c21b38c6ba93946bfaa57c2c7225aa0346b21d493c666b48d3d7f88987df.mp3",
+  "sha256": "16a1f8d0bd3e9d39fa2ee4404d0d8bd42bc0b543fae29f2b3f5d234313baa011",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:42.020Z"
+}

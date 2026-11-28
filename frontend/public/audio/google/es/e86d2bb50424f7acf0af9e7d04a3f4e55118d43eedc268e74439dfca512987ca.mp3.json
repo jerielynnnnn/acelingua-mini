@@ -1,0 +1,16 @@
+{
+  "key": "e86d2bb50424f7acf0af9e7d04a3f4e55118d43eedc268e74439dfca512987ca",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Comer",
+  "wordIds": [
+    1146
+  ],
+  "audioPath": "/audio/google/es/e86d2bb50424f7acf0af9e7d04a3f4e55118d43eedc268e74439dfca512987ca.mp3",
+  "sha256": "f065eae20b985c3f923665b98429ab291b71e8669182e328c6a47f1fb4ecf808",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:25.877Z"
+}

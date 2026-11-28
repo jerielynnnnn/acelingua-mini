@@ -1,0 +1,16 @@
+{
+  "key": "3354cf55ea0e428db7823872ef1225f6053463a24390a166e0ce64a6468739d2",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "หก",
+  "wordIds": [
+    491
+  ],
+  "audioPath": "/audio/google/th/3354cf55ea0e428db7823872ef1225f6053463a24390a166e0ce64a6468739d2.mp3",
+  "sha256": "30c8d1f0d8035c047a68ed563d326de8a8c85dca0521cbb4826b58bd86320500",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:18.851Z"
+}

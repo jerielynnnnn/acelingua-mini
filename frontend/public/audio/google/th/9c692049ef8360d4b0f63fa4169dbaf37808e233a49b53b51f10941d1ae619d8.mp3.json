@@ -1,0 +1,16 @@
+{
+  "key": "9c692049ef8360d4b0f63fa4169dbaf37808e233a49b53b51f10941d1ae619d8",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "อยู่ที่ไหน",
+  "wordIds": [
+    587
+  ],
+  "audioPath": "/audio/google/th/9c692049ef8360d4b0f63fa4169dbaf37808e233a49b53b51f10941d1ae619d8.mp3",
+  "sha256": "f31a56981696040c42d622d63714dad86c4fa4cc5a84d92cef09f126379a5f0e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:01.976Z"
+}

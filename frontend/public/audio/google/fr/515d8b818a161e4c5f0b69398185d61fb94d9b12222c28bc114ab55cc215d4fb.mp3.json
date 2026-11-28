@@ -1,0 +1,16 @@
+{
+  "key": "515d8b818a161e4c5f0b69398185d61fb94d9b12222c28bc114ab55cc215d4fb",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Eau",
+  "wordIds": [
+    656
+  ],
+  "audioPath": "/audio/google/fr/515d8b818a161e4c5f0b69398185d61fb94d9b12222c28bc114ab55cc215d4fb.mp3",
+  "sha256": "a504a38c1b79bd257062e397213755fa39f38c5f5b65efb15ecd149d66a124f4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:23.573Z"
+}

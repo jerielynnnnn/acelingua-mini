@@ -1,0 +1,16 @@
+{
+  "key": "0063f8decf625ab700b49c7fcb1c3331f9b13b063b6a89f759e98a925d8e0bb7",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Hasta pronto",
+  "wordIds": [
+    1061
+  ],
+  "audioPath": "/audio/google/es/0063f8decf625ab700b49c7fcb1c3331f9b13b063b6a89f759e98a925d8e0bb7.mp3",
+  "sha256": "8b766541a30dfd3fcb730c040bedbd69bf481fda14b81e604d01dea2f352acec",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:53.923Z"
+}

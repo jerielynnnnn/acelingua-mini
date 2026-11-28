@@ -1,0 +1,16 @@
+{
+  "key": "0f289d36929c17c1feb6e2f60cb68872185be59f753cbcb6c4291ec128b7f878",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "緑",
+  "wordIds": [
+    69
+  ],
+  "audioPath": "/audio/google/ja/0f289d36929c17c1feb6e2f60cb68872185be59f753cbcb6c4291ec128b7f878.mp3",
+  "sha256": "52638002d12632e41b178641f43ede7387d7848358e5467e23109f3e6dd5ec6d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:29.649Z"
+}

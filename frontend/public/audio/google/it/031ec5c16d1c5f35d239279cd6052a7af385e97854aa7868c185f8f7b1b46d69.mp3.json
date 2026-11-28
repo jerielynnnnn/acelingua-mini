@@ -1,0 +1,16 @@
+{
+  "key": "031ec5c16d1c5f35d239279cd6052a7af385e97854aa7868c185f8f7b1b46d69",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Otto",
+  "wordIds": [
+    943
+  ],
+  "audioPath": "/audio/google/it/031ec5c16d1c5f35d239279cd6052a7af385e97854aa7868c185f8f7b1b46d69.mp3",
+  "sha256": "60a14fdecf9d44d5b467b1ca1b5a949e36d1eb5f9a3870f5055030092ce8737b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:07.521Z"
+}

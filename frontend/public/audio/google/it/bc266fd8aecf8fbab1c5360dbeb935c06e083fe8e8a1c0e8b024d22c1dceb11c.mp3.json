@@ -1,0 +1,16 @@
+{
+  "key": "bc266fd8aecf8fbab1c5360dbeb935c06e083fe8e8a1c0e8b024d22c1dceb11c",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Borsa",
+  "wordIds": [
+    989
+  ],
+  "audioPath": "/audio/google/it/bc266fd8aecf8fbab1c5360dbeb935c06e083fe8e8a1c0e8b024d22c1dceb11c.mp3",
+  "sha256": "d831d3d862020dd3433e5716fb6d3a42a52d39cb3b47135b5e06c8fcd1644567",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:28.247Z"
+}

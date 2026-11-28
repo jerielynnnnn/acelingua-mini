@@ -1,0 +1,16 @@
+{
+  "key": "cf0920c21fd4789734e4ddd05b60746c1b0f52b1dbc87ee24b8dd9ce0204e003",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "机场",
+  "wordIds": [
+    424
+  ],
+  "audioPath": "/audio/google/zh/cf0920c21fd4789734e4ddd05b60746c1b0f52b1dbc87ee24b8dd9ce0204e003.mp3",
+  "sha256": "f40e367f12665ecc718ab641f65ecf6966b40da0095be155124b9cdddfbe15f5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:51.876Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "c9bc59b3640ac54f401253bd7c88b205c126938eaefc4b65613dcaac3179a327",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "물",
+  "wordIds": [
+    206
+  ],
+  "audioPath": "/audio/google/ko/c9bc59b3640ac54f401253bd7c88b205c126938eaefc4b65613dcaac3179a327.mp3",
+  "sha256": "13108af6038a38d38473322f185ff8732cd36f81d294b4f58f62be8d3d509b3d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:45.779Z"
+}

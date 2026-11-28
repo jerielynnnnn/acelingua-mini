@@ -1,0 +1,16 @@
+{
+  "key": "a6c3d1e40f1c6e069a41982195d6dfb515afaa60dde77343dee966678d75c679",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Morado",
+  "wordIds": [
+    1124
+  ],
+  "audioPath": "/audio/google/es/a6c3d1e40f1c6e069a41982195d6dfb515afaa60dde77343dee966678d75c679.mp3",
+  "sha256": "56ed1472d84b041cd8a96985325192501129382048e15eb6eed7307411a48a80",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:15.943Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "58173cfea438c44037ba58b8fff77be30a97895a367053d62df263448d35afcd",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Zug",
+  "wordIds": [
+    867
+  ],
+  "audioPath": "/audio/google/de/58173cfea438c44037ba58b8fff77be30a97895a367053d62df263448d35afcd.mp3",
+  "sha256": "01fcd6e02e9c7c514f53ca3a1fc52329631966498adbea757c54fb2c3de15495",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:46.021Z"
+}

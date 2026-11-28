@@ -1,0 +1,16 @@
+{
+  "key": "1a5b169a0f38aadd39f33896862fabbb45f0cc2a8fbc71d5d13acf204eac2772",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Llave",
+  "wordIds": [
+    1143
+  ],
+  "audioPath": "/audio/google/es/1a5b169a0f38aadd39f33896862fabbb45f0cc2a8fbc71d5d13acf204eac2772.mp3",
+  "sha256": "68eb2f35ac02ab8358a07351146c7bcea7cf2304b404c247713a75e4927f2367",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:24.472Z"
+}

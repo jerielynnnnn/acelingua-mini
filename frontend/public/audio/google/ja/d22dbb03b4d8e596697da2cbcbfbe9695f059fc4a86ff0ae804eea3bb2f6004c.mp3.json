@@ -1,0 +1,16 @@
+{
+  "key": "d22dbb03b4d8e596697da2cbcbfbe9695f059fc4a86ff0ae804eea3bb2f6004c",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "牛乳",
+  "wordIds": [
+    59
+  ],
+  "audioPath": "/audio/google/ja/d22dbb03b4d8e596697da2cbcbfbe9695f059fc4a86ff0ae804eea3bb2f6004c.mp3",
+  "sha256": "6064754f92c29a7bbf2dfe8027f2b8063c035d67eac821e2ba276fe742c35f9d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.458Z"
+}

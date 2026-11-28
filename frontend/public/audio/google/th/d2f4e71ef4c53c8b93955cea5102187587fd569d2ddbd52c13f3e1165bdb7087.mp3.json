@@ -1,0 +1,16 @@
+{
+  "key": "d2f4e71ef4c53c8b93955cea5102187587fd569d2ddbd52c13f3e1165bdb7087",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เด็ก",
+  "wordIds": [
+    503
+  ],
+  "audioPath": "/audio/google/th/d2f4e71ef4c53c8b93955cea5102187587fd569d2ddbd52c13f3e1165bdb7087.mp3",
+  "sha256": "9446a6b341494f781b6fde5443937f2be0ac1cb170f73e77dd0e1a66436c4946",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:24.207Z"
+}

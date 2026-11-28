@@ -1,0 +1,16 @@
+{
+  "key": "0abb3e9ea100bf862af3bcad4593b33f9694b7f4af860451ba1da8a95834cfbf",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ใกล้",
+  "wordIds": [
+    565
+  ],
+  "audioPath": "/audio/google/th/0abb3e9ea100bf862af3bcad4593b33f9694b7f4af860451ba1da8a95834cfbf.mp3",
+  "sha256": "31623937ce1dc2b42f7533b76501332df3c78d38ef0d9ea980e05babda180dd5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:52.131Z"
+}

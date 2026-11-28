@@ -1,0 +1,16 @@
+{
+  "key": "aa9b63636976d9bf3f4494d555cb3e4e6dfd2cb2c028fcb884ace985adb555d3",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "ご飯",
+  "wordIds": [
+    61
+  ],
+  "audioPath": "/audio/google/ja/aa9b63636976d9bf3f4494d555cb3e4e6dfd2cb2c028fcb884ace985adb555d3.mp3",
+  "sha256": "71caf6f6109f6cddfe00fb96fa1fcc15c5238a8296165ad6bddb0fe887e71981",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.443Z"
+}

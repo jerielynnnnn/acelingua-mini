@@ -1,0 +1,16 @@
+{
+  "key": "fc0aa3fa1a34f2e3b2114f53493d3d238e3865894aa211f636fbbc356c53488b",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "École",
+  "wordIds": [
+    706
+  ],
+  "audioPath": "/audio/google/fr/fc0aa3fa1a34f2e3b2114f53493d3d238e3865894aa211f636fbbc356c53488b.mp3",
+  "sha256": "2ec7ac1b0366f7f54ed5d3735c4f1c44683d41123ce54312b0824a1a9963ef74",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:46.117Z"
+}

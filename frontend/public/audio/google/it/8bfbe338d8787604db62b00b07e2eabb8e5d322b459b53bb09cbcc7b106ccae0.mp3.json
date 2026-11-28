@@ -1,0 +1,16 @@
+{
+  "key": "8bfbe338d8787604db62b00b07e2eabb8e5d322b459b53bb09cbcc7b106ccae0",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sabato",
+  "wordIds": [
+    981
+  ],
+  "audioPath": "/audio/google/it/8bfbe338d8787604db62b00b07e2eabb8e5d322b459b53bb09cbcc7b106ccae0.mp3",
+  "sha256": "5b6fbab5d82f15a96bf50b04d360b7f7b38acdb0e160b14b7708ef47c99d1b51",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:24.668Z"
+}

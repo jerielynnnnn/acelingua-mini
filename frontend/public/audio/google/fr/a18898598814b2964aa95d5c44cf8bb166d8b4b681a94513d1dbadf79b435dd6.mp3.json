@@ -1,0 +1,16 @@
+{
+  "key": "a18898598814b2964aa95d5c44cf8bb166d8b4b681a94513d1dbadf79b435dd6",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Chaise",
+  "wordIds": [
+    692
+  ],
+  "audioPath": "/audio/google/fr/a18898598814b2964aa95d5c44cf8bb166d8b4b681a94513d1dbadf79b435dd6.mp3",
+  "sha256": "ba85a1e79d66cbeff111915f428aa69cf6075b4b049cf7fd96182278613acb11",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:39.816Z"
+}

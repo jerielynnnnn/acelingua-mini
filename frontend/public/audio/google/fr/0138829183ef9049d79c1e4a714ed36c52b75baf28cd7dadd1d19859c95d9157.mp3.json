@@ -1,0 +1,16 @@
+{
+  "key": "0138829183ef9049d79c1e4a714ed36c52b75baf28cd7dadd1d19859c95d9157",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Neuf",
+  "wordIds": [
+    644
+  ],
+  "audioPath": "/audio/google/fr/0138829183ef9049d79c1e4a714ed36c52b75baf28cd7dadd1d19859c95d9157.mp3",
+  "sha256": "652026ff851ba930244c24ba0ae13e359c068d9eab0cf56b0fc6e59209b0355b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:18.243Z"
+}

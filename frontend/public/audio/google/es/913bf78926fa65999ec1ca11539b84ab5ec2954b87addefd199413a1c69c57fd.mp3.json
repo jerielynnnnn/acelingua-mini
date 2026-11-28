@@ -1,0 +1,16 @@
+{
+  "key": "913bf78926fa65999ec1ca11539b84ab5ec2954b87addefd199413a1c69c57fd",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Pan",
+  "wordIds": [
+    1110
+  ],
+  "audioPath": "/audio/google/es/913bf78926fa65999ec1ca11539b84ab5ec2954b87addefd199413a1c69c57fd.mp3",
+  "sha256": "3325a0e4754fada1178607ebd48b29453f3aa9b986278035ef2e2787195a76ff",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:09.686Z"
+}

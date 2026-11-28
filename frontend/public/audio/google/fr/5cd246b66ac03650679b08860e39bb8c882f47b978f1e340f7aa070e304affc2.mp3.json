@@ -1,0 +1,16 @@
+{
+  "key": "5cd246b66ac03650679b08860e39bb8c882f47b978f1e340f7aa070e304affc2",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Bonne matinée",
+  "wordIds": [
+    607
+  ],
+  "audioPath": "/audio/google/fr/5cd246b66ac03650679b08860e39bb8c882f47b978f1e340f7aa070e304affc2.mp3",
+  "sha256": "13c88bad3918c7d7b37c6974f4486ed629e4cdddfaf1a1071cdf3aa3cc01bfee",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:10.159Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "653dee9f738aa23dbf89b14f2466dc367dc249ab1f8872e858ef9de45f1f5965",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "本",
+  "wordIds": [
+    86
+  ],
+  "audioPath": "/audio/google/ja/653dee9f738aa23dbf89b14f2466dc367dc249ab1f8872e858ef9de45f1f5965.mp3",
+  "sha256": "981b2b8e18c74f1ac76cede04b9d422c03cab81675a7e373c0d836554f10e2d1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:31.883Z"
+}

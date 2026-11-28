@@ -1,0 +1,16 @@
+{
+  "key": "0da49697085697fab3d0545f6d12a2e212b1c639d05cb655bbfaf6c65412e172",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Stuhl",
+  "wordIds": [
+    842
+  ],
+  "audioPath": "/audio/google/de/0da49697085697fab3d0545f6d12a2e212b1c639d05cb655bbfaf6c65412e172.mp3",
+  "sha256": "5e42aebf4d2c5fcee8ec90defa0ede9a4b269a0a753e24f5c6e25b859139c640",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:34.681Z"
+}

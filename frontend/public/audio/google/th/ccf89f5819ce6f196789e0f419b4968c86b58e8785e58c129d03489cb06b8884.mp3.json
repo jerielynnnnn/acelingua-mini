@@ -1,0 +1,16 @@
+{
+  "key": "ccf89f5819ce6f196789e0f419b4968c86b58e8785e58c129d03489cb06b8884",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ตั๋ว",
+  "wordIds": [
+    573
+  ],
+  "audioPath": "/audio/google/th/ccf89f5819ce6f196789e0f419b4968c86b58e8785e58c129d03489cb06b8884.mp3",
+  "sha256": "03d201d20608877e57f683a49038ec8a2cb6e1603590e17032a060bc98166180",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:55.796Z"
+}

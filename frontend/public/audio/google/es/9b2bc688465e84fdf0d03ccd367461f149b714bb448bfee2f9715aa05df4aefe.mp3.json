@@ -1,0 +1,16 @@
+{
+  "key": "9b2bc688465e84fdf0d03ccd367461f149b714bb448bfee2f9715aa05df4aefe",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Hermano menor",
+  "wordIds": [
+    1101
+  ],
+  "audioPath": "/audio/google/es/9b2bc688465e84fdf0d03ccd367461f149b714bb448bfee2f9715aa05df4aefe.mp3",
+  "sha256": "abf81377f3f8e11005c94609276cae336f7d8574daa6c49f24fb1aa025a1373f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:05.565Z"
+}

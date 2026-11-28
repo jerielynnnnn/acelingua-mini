@@ -1,0 +1,16 @@
+{
+  "key": "868292216c4f89452e20678685709ad6653ff913c5c3448507bd12aef1926633",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ห้องน้ำ",
+  "wordIds": [
+    560
+  ],
+  "audioPath": "/audio/google/th/868292216c4f89452e20678685709ad6653ff913c5c3448507bd12aef1926633.mp3",
+  "sha256": "27165b4e7f31b6fa81308087829e77c1504e65b9f432b97d7eaaa2b79c54702c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:49.843Z"
+}

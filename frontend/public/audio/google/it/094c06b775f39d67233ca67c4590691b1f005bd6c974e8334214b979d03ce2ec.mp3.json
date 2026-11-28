@@ -1,0 +1,16 @@
+{
+  "key": "094c06b775f39d67233ca67c4590691b1f005bd6c974e8334214b979d03ce2ec",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Dieci",
+  "wordIds": [
+    945
+  ],
+  "audioPath": "/audio/google/it/094c06b775f39d67233ca67c4590691b1f005bd6c974e8334214b979d03ce2ec.mp3",
+  "sha256": "ae2c5df6f9a8308b9a000aa30ae333631ce606827da05bd3ff736d2acccc3ae6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:08.437Z"
+}

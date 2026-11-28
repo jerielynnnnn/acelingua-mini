@@ -1,0 +1,16 @@
+{
+  "key": "df120d036a38df33526d5c694ff0fb23de97f1321eae46def111117c75edb71f",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "อย่างไร",
+  "wordIds": [
+    591
+  ],
+  "audioPath": "/audio/google/th/df120d036a38df33526d5c694ff0fb23de97f1321eae46def111117c75edb71f.mp3",
+  "sha256": "e59fd0b7f25b211529c5735d93b022a281b72f184793fd8ca0826d55c5cbc27d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:03.906Z"
+}

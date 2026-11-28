@@ -1,0 +1,16 @@
+{
+  "key": "0418cecd20ded4c6bfa30c88dbfd4faa19d5fa2bf6af407fa5282b3ba6f56280",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สวัสดีตอนเย็น",
+  "wordIds": [
+    459
+  ],
+  "audioPath": "/audio/google/th/0418cecd20ded4c6bfa30c88dbfd4faa19d5fa2bf6af407fa5282b3ba6f56280.mp3",
+  "sha256": "eb379652b86de2bdd1f9a2d20860685337735289c9e330c9ed3cb77944bfd566",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:04.930Z"
+}

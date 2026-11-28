@@ -1,0 +1,16 @@
+{
+  "key": "a920bbbfc0a426fd88d45705aae66463e1dc24357a1fbee9cd1f015c69a52148",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "หนังสือเดินทางของฉัน",
+  "wordIds": [
+    601
+  ],
+  "audioPath": "/audio/google/th/a920bbbfc0a426fd88d45705aae66463e1dc24357a1fbee9cd1f015c69a52148.mp3",
+  "sha256": "31350bc473f177c01552f4315285cdbe77324a3e6ba53d8b9527f10875b1c708",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:07.949Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "eefe0ed6ecf95fc70dc44444bc098d69cb9600f5e4e5d85804586aae4cf6db4f",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Avion",
+  "wordIds": [
+    721
+  ],
+  "audioPath": "/audio/google/fr/eefe0ed6ecf95fc70dc44444bc098d69cb9600f5e4e5d85804586aae4cf6db4f.mp3",
+  "sha256": "d0cbab5547351797b668d022806918716b18a226c1a4d85a351b2a5eeb68409f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:52.833Z"
+}

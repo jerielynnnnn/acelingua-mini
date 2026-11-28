@@ -1,0 +1,16 @@
+{
+  "key": "0a82399999c0c6b19ccc85966f3ca5206dd7d1fd8d4a7e21a400393b3e29c00d",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กุญแจ",
+  "wordIds": [
+    543
+  ],
+  "audioPath": "/audio/google/th/0a82399999c0c6b19ccc85966f3ca5206dd7d1fd8d4a7e21a400393b3e29c00d.mp3",
+  "sha256": "d839904a2f123167e0c45be9013f0a0f7969ccbe84134b4301e16a987c273c03",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:42.358Z"
+}

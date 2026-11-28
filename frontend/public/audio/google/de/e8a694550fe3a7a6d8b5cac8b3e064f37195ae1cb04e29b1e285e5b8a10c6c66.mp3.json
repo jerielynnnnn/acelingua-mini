@@ -1,0 +1,16 @@
+{
+  "key": "e8a694550fe3a7a6d8b5cac8b3e064f37195ae1cb04e29b1e285e5b8a10c6c66",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ich verstehe",
+  "wordIds": [
+    892
+  ],
+  "audioPath": "/audio/google/de/e8a694550fe3a7a6d8b5cac8b3e064f37195ae1cb04e29b1e285e5b8a10c6c66.mp3",
+  "sha256": "ab59b3263b54f600a947d72206a8b5bfdddd04c6e03e7121592477c35bccb326",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:55.961Z"
+}

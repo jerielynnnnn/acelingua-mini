@@ -1,0 +1,16 @@
+{
+  "key": "f9aef37a13a8448360938ab5603ec5ef55c5bf36bf69867ba29d01da1a0a94d1",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "ドア",
+  "wordIds": [
+    94
+  ],
+  "audioPath": "/audio/google/ja/f9aef37a13a8448360938ab5603ec5ef55c5bf36bf69867ba29d01da1a0a94d1.mp3",
+  "sha256": "477e6faa5fcd86b22c17fb733f08996e535c37b8b749eba31829af09522760f4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:32.770Z"
+}

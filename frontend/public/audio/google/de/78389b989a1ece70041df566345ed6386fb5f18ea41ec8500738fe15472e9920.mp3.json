@@ -1,0 +1,16 @@
+{
+  "key": "78389b989a1ece70041df566345ed6386fb5f18ea41ec8500738fe15472e9920",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Wo ist das Hotel?",
+  "wordIds": [
+    899
+  ],
+  "audioPath": "/audio/google/de/78389b989a1ece70041df566345ed6386fb5f18ea41ec8500738fe15472e9920.mp3",
+  "sha256": "1ac0efbcee8c1597425c7dce0929af71647f781f5ecc25b5911b4a71a93ef850",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:57.268Z"
+}

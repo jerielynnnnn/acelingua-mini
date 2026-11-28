@@ -1,0 +1,16 @@
+{
+  "key": "d1e58532883b24e1893e87d63b4bfb11f48dc02b042294f2d8347f4d362e27ef",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Aereo",
+  "wordIds": [
+    1021
+  ],
+  "audioPath": "/audio/google/it/d1e58532883b24e1893e87d63b4bfb11f48dc02b042294f2d8347f4d362e27ef.mp3",
+  "sha256": "685e2b6f1167ba5b9ee5ff0ee09ceb3b6d6efc5103f75a318b13a1c6bca69ba0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:42.665Z"
+}

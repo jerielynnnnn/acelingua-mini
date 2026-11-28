@@ -1,0 +1,16 @@
+{
+  "key": "ac67c5d33dcabc4d1cf8d9d7046885db7eb614b3cf4d7237607cffd7ac2f9d56",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "อรุณสวัสดิ์",
+  "wordIds": [
+    457
+  ],
+  "audioPath": "/audio/google/th/ac67c5d33dcabc4d1cf8d9d7046885db7eb614b3cf4d7237607cffd7ac2f9d56.mp3",
+  "sha256": "71eb2888ba1be74d2d237b76fbce65fb236dece001014e318f1ced1c094f1d48",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:04.024Z"
+}

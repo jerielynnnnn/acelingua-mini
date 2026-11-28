@@ -1,0 +1,16 @@
+{
+  "key": "7e19d3dbfc23a54de5dc970decf8cdb0aa00b9209c930f21527d5057992a12ba",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Dov'è l'albergo?",
+  "wordIds": [
+    1049
+  ],
+  "audioPath": "/audio/google/it/7e19d3dbfc23a54de5dc970decf8cdb0aa00b9209c930f21527d5057992a12ba.mp3",
+  "sha256": "8a45e255aed435af95668c1844155831fa7e3371cd89646d2e21c5aa7421babd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:51.738Z"
+}

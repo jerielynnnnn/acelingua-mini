@@ -1,0 +1,16 @@
+{
+  "key": "919d41767e08ab177762fac69b38011a69563b9425cc9b474c842f41ccebafd8",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "初心者です",
+  "wordIds": [
+    33
+  ],
+  "audioPath": "/audio/google/ja/919d41767e08ab177762fac69b38011a69563b9425cc9b474c842f41ccebafd8.mp3",
+  "sha256": "7d5022ec4133fe2e9cc6813b7e9ea0425ad60cb6cf9d61e98b8ba15e5f83f291",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:25.172Z"
+}

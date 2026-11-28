@@ -1,0 +1,16 @@
+{
+  "key": "4c56a77744ed24b878fff0dd6b3df249b1e3b599586af31dce4a05b11c1dd970",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "À bientôt",
+  "wordIds": [
+    611
+  ],
+  "audioPath": "/audio/google/fr/4c56a77744ed24b878fff0dd6b3df249b1e3b599586af31dce4a05b11c1dd970.mp3",
+  "sha256": "d996aa9782555fbc829ad91b788e2794c71c8e2964c3b017f9ba90fdd23e0ae9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:10.633Z"
+}

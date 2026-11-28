@@ -1,0 +1,16 @@
+{
+  "key": "e948152e2be65e920d65d08273dc26f69aa1d7615f49d333c7c1c4dbff6ba22d",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ข้าว",
+  "wordIds": [
+    511
+  ],
+  "audioPath": "/audio/google/th/e948152e2be65e920d65d08273dc26f69aa1d7615f49d333c7c1c4dbff6ba22d.mp3",
+  "sha256": "1faf2f2be885cf5f7f07e56469013b36d094eb3e034e7d8823a8a29255a92e4b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:27.801Z"
+}

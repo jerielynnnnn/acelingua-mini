@@ -1,0 +1,16 @@
+{
+  "key": "cb042110218fe33c1500cf63e2911c6ac4792d2feb2fa32a0d6a3ce74aa094c0",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Schön, Sie kennenzulernen",
+  "wordIds": [
+    784
+  ],
+  "audioPath": "/audio/google/de/cb042110218fe33c1500cf63e2911c6ac4792d2feb2fa32a0d6a3ce74aa094c0.mp3",
+  "sha256": "0ed3882232fabef2fb4403e1d9998a27ad46cffac3183a37bc2604f0559ca1e6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:09.598Z"
+}

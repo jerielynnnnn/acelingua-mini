@@ -1,0 +1,16 @@
+{
+  "key": "9ff9103f8b6d31950491a3198621ccd80d7e2eb7634cf304941d5dd706a7fdc2",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sei",
+  "wordIds": [
+    941
+  ],
+  "audioPath": "/audio/google/it/9ff9103f8b6d31950491a3198621ccd80d7e2eb7634cf304941d5dd706a7fdc2.mp3",
+  "sha256": "de2dacf9e76f1e5e4dfd4a10f6481646313aca726c93a5370fcca8e3ac5c6694",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:06.727Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "23641b1cff915efdb98b23b278d43b75751f05e5b61caebd63481d25ad8b74f2",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Amigo",
+  "wordIds": [
+    1102
+  ],
+  "audioPath": "/audio/google/es/23641b1cff915efdb98b23b278d43b75751f05e5b61caebd63481d25ad8b74f2.mp3",
+  "sha256": "7d68befb308cdd1407d85584e04b2bd3514bba7abf08a9264d869e8289970770",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:06.104Z"
+}

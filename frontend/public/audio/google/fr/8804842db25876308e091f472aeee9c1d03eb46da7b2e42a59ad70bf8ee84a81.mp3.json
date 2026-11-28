@@ -1,0 +1,16 @@
+{
+  "key": "8804842db25876308e091f472aeee9c1d03eb46da7b2e42a59ad70bf8ee84a81",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Cher",
+  "wordIds": [
+    730
+  ],
+  "audioPath": "/audio/google/fr/8804842db25876308e091f472aeee9c1d03eb46da7b2e42a59ad70bf8ee84a81.mp3",
+  "sha256": "706c4669fe33760ac3a2c6bfc417abe02c963861ca0a7a30addc070e77062ef2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:56.415Z"
+}

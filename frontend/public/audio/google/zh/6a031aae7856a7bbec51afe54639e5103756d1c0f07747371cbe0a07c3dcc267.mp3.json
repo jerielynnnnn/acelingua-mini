@@ -1,0 +1,16 @@
+{
+  "key": "6a031aae7856a7bbec51afe54639e5103756d1c0f07747371cbe0a07c3dcc267",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "米饭",
+  "wordIds": [
+    361
+  ],
+  "audioPath": "/audio/google/zh/6a031aae7856a7bbec51afe54639e5103756d1c0f07747371cbe0a07c3dcc267.mp3",
+  "sha256": "db97e00b082c0bf7b81ad85658298e24be74c197da2c2124528832dd55666a2d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:23.411Z"
+}

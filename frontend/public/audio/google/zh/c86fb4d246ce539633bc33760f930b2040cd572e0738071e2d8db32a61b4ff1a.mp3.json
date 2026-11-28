@@ -1,0 +1,16 @@
+{
+  "key": "c86fb4d246ce539633bc33760f930b2040cd572e0738071e2d8db32a61b4ff1a",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "你叫什么名字",
+  "wordIds": [
+    327
+  ],
+  "audioPath": "/audio/google/zh/c86fb4d246ce539633bc33760f930b2040cd572e0738071e2d8db32a61b4ff1a.mp3",
+  "sha256": "2451854b9816e07cd99b9e6b1e614acc12926d604cc732786e246e5b5a698500",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:09.577Z"
+}

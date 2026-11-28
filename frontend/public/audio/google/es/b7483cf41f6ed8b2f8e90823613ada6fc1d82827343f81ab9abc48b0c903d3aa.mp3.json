@@ -1,0 +1,16 @@
+{
+  "key": "b7483cf41f6ed8b2f8e90823613ada6fc1d82827343f81ab9abc48b0c903d3aa",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Azul",
+  "wordIds": [
+    1117
+  ],
+  "audioPath": "/audio/google/es/b7483cf41f6ed8b2f8e90823613ada6fc1d82827343f81ab9abc48b0c903d3aa.mp3",
+  "sha256": "be37e985f5bef64664698a35c723c396781710e5c213e710bed24e304ab4dc2a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:12.741Z"
+}

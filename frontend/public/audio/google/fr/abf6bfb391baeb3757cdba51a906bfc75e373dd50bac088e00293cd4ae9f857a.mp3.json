@@ -1,0 +1,16 @@
+{
+  "key": "abf6bfb391baeb3757cdba51a906bfc75e373dd50bac088e00293cd4ae9f857a",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Lire",
+  "wordIds": [
+    698
+  ],
+  "audioPath": "/audio/google/fr/abf6bfb391baeb3757cdba51a906bfc75e373dd50bac088e00293cd4ae9f857a.mp3",
+  "sha256": "690ad7cc7886a3cfde35caf72def3897ddfe56a2df49c368bdb073f16f239a70",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:42.580Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "f67a0c113b87fca037991e41e0fd9677c394b1a6c5bbc38db59fe8fd3f67f951",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Chiave",
+  "wordIds": [
+    993
+  ],
+  "audioPath": "/audio/google/it/f67a0c113b87fca037991e41e0fd9677c394b1a6c5bbc38db59fe8fd3f67f951.mp3",
+  "sha256": "f1b8ade5b9916f56de86af3e5f6abe4c72876a68c47f323aab8df734bdf506f4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:30.024Z"
+}

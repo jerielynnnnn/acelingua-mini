@@ -1,0 +1,16 @@
+{
+  "key": "6202c72e3bb90c7367ef3370139b23dfdf6230d80ff9341e1040c38e1266f4b2",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ไม่เข้าใจ",
+  "wordIds": [
+    593
+  ],
+  "audioPath": "/audio/google/th/6202c72e3bb90c7367ef3370139b23dfdf6230d80ff9341e1040c38e1266f4b2.mp3",
+  "sha256": "ebaa491367c169bea51a99612d43164e9bd1884e0c52afcb20f184359265b314",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:04.773Z"
+}

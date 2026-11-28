@@ -1,0 +1,16 @@
+{
+  "key": "a8799618bebbe3344871c3a8170209bcb4e801aaba2f6aa9753602bf741b3643",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Rot",
+  "wordIds": [
+    816
+  ],
+  "audioPath": "/audio/google/de/a8799618bebbe3344871c3a8170209bcb4e801aaba2f6aa9753602bf741b3643.mp3",
+  "sha256": "dfcbd16368007f97c830c4e3e2ff0da79dd805867449c0c2da7a0bcbda14e471",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:23.494Z"
+}

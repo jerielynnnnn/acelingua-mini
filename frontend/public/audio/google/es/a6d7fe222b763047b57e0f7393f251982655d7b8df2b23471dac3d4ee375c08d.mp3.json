@@ -1,0 +1,16 @@
+{
+  "key": "a6d7fe222b763047b57e0f7393f251982655d7b8df2b23471dac3d4ee375c08d",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Beber",
+  "wordIds": [
+    1147
+  ],
+  "audioPath": "/audio/google/es/a6d7fe222b763047b57e0f7393f251982655d7b8df2b23471dac3d4ee375c08d.mp3",
+  "sha256": "59df2453d5919a3f1cf23e919bd9a34f752b7807cf789edaacec69d4a7b15595",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:26.385Z"
+}

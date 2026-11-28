@@ -1,0 +1,16 @@
+{
+  "key": "d662b399a005eb67bcdb65661b53d2d325aa63453cc23e17129f1ca09bd92783",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Derecha",
+  "wordIds": [
+    1163
+  ],
+  "audioPath": "/audio/google/es/d662b399a005eb67bcdb65661b53d2d325aa63453cc23e17129f1ca09bd92783.mp3",
+  "sha256": "b0f26bb7888d93bddb7c9727fbd767fddbcc0065a5ea3995634b90f53bf1d9a0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:33.503Z"
+}

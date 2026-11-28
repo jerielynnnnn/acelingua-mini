@@ -1,0 +1,16 @@
+{
+  "key": "2db51857a6468b457ea18b15878cdfeb8cc4f923f2d0cbc20d9c8da054db32f7",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "かばん",
+  "wordIds": [
+    89
+  ],
+  "audioPath": "/audio/google/ja/2db51857a6468b457ea18b15878cdfeb8cc4f923f2d0cbc20d9c8da054db32f7.mp3",
+  "sha256": "435147945e8413dedd98fdf6aa45e29bb3bdbe2631c86441653be66e2ffca1e6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:32.351Z"
+}

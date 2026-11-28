@@ -1,0 +1,16 @@
+{
+  "key": "38b793864fcf626431274665bdfe6f7d0e6f04f2956a95dbd3294f170ec0356b",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "鱼",
+  "wordIds": [
+    363
+  ],
+  "audioPath": "/audio/google/zh/38b793864fcf626431274665bdfe6f7d0e6f04f2956a95dbd3294f170ec0356b.mp3",
+  "sha256": "951c56470d483cb2845242704a3b0835fdc210ce6dfaa9760e50f252ffba96ca",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:24.294Z"
+}

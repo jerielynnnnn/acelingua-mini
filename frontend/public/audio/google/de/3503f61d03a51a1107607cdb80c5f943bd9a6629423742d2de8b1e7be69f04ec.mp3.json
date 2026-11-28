@@ -1,0 +1,16 @@
+{
+  "key": "3503f61d03a51a1107607cdb80c5f943bd9a6629423742d2de8b1e7be69f04ec",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ich heiße…",
+  "wordIds": [
+    776
+  ],
+  "audioPath": "/audio/google/de/3503f61d03a51a1107607cdb80c5f943bd9a6629423742d2de8b1e7be69f04ec.mp3",
+  "sha256": "c9d35c57fecd99f8101bab7b5ed46c13241ede7280db164e6714427e7922f044",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:06.868Z"
+}

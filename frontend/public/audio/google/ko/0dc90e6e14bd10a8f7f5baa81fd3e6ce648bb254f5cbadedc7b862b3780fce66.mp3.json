@@ -1,0 +1,16 @@
+{
+  "key": "0dc90e6e14bd10a8f7f5baa81fd3e6ce648bb254f5cbadedc7b862b3780fce66",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "비싸요",
+  "wordIds": [
+    280
+  ],
+  "audioPath": "/audio/google/ko/0dc90e6e14bd10a8f7f5baa81fd3e6ce648bb254f5cbadedc7b862b3780fce66.mp3",
+  "sha256": "a29d38fac8f62bc371404305d0eb76cf18b2a5e65e4c5329f9bd6bb456b030af",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:57.355Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "e7129d0cc9905026ad5ca2b955c0d4f4d093860a19507b0ccd3b453fdf3a4e96",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "電話",
+  "wordIds": [
+    90
+  ],
+  "audioPath": "/audio/google/ja/e7129d0cc9905026ad5ca2b955c0d4f4d093860a19507b0ccd3b453fdf3a4e96.mp3",
+  "sha256": "43235caf353df019ca8302ef05af33285ac0bd9de9a98fda588973067282b690",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:32.345Z"
+}

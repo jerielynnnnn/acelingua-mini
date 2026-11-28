@@ -1,0 +1,16 @@
+{
+  "key": "90b479493b39932be63eb6ec70500fa82f76c72c48dac193a616409ab4dc35ae",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Bolsa",
+  "wordIds": [
+    1139
+  ],
+  "audioPath": "/audio/google/es/90b479493b39932be63eb6ec70500fa82f76c72c48dac193a616409ab4dc35ae.mp3",
+  "sha256": "03ffb78da3cb95801075b4dc7d832952f0f95274e92edfa583473e421c58a74c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:22.723Z"
+}

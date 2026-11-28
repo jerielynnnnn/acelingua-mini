@@ -1,0 +1,16 @@
+{
+  "key": "a4e2546fa350573fc62f571e4c00eaa80e00930f0cd3503fa2c9d89ebf40ac9d",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Venire",
+  "wordIds": [
+    1003
+  ],
+  "audioPath": "/audio/google/it/a4e2546fa350573fc62f571e4c00eaa80e00930f0cd3503fa2c9d89ebf40ac9d.mp3",
+  "sha256": "a4ca59e628c7a22f8bd7e54ece73926ef513a31bc79df6d9ab52c8786e57588f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:34.520Z"
+}

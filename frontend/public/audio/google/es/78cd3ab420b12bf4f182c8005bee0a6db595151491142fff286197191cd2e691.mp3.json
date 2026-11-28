@@ -1,0 +1,16 @@
+{
+  "key": "78cd3ab420b12bf4f182c8005bee0a6db595151491142fff286197191cd2e691",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Mi equipaje",
+  "wordIds": [
+    1202
+  ],
+  "audioPath": "/audio/google/es/78cd3ab420b12bf4f182c8005bee0a6db595151491142fff286197191cd2e691.mp3",
+  "sha256": "a4cb213f868d87365129965e6f4a20fda6dfe38ab7c942b8b88958c5bf39d340",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:47.527Z"
+}

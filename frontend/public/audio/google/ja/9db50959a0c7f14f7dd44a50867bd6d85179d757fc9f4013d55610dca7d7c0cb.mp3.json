@@ -1,0 +1,16 @@
+{
+  "key": "9db50959a0c7f14f7dd44a50867bd6d85179d757fc9f4013d55610dca7d7c0cb",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "野菜",
+  "wordIds": [
+    65
+  ],
+  "audioPath": "/audio/google/ja/9db50959a0c7f14f7dd44a50867bd6d85179d757fc9f4013d55610dca7d7c0cb.mp3",
+  "sha256": "5991e4be6b2f594470d559361a613895b4f0e4b9412ec67db4590090ef1ba4bb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:29.220Z"
+}

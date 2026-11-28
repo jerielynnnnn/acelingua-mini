@@ -1,0 +1,16 @@
+{
+  "key": "b421cb040421149edb642a8377d55a27bf86955217212ff3c7b9f64fcd9afc25",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Bolígrafo",
+  "wordIds": [
+    1137
+  ],
+  "audioPath": "/audio/google/es/b421cb040421149edb642a8377d55a27bf86955217212ff3c7b9f64fcd9afc25.mp3",
+  "sha256": "d5613852d561ef6c119327abb57dd64e8e0acde8f90e260120ac808e768a8238",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:21.882Z"
+}

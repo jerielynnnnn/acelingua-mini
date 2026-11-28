@@ -1,0 +1,16 @@
+{
+  "key": "eb7c4ae870f0d3cf92409fa626f0d06e1ad60d336417e32c06d75b38751438e8",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Stazione",
+  "wordIds": [
+    1011
+  ],
+  "audioPath": "/audio/google/it/eb7c4ae870f0d3cf92409fa626f0d06e1ad60d336417e32c06d75b38751438e8.mp3",
+  "sha256": "2de1b8285bb7567a9968877474b58129e04dc4e2567af15605cfdb74c7e48055",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:38.162Z"
+}

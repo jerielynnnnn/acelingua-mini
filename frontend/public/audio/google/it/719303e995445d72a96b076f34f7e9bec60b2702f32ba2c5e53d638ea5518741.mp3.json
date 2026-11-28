@@ -1,0 +1,16 @@
+{
+  "key": "719303e995445d72a96b076f34f7e9bec60b2702f32ba2c5e53d638ea5518741",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sedia",
+  "wordIds": [
+    992
+  ],
+  "audioPath": "/audio/google/it/719303e995445d72a96b076f34f7e9bec60b2702f32ba2c5e53d638ea5518741.mp3",
+  "sha256": "57b58dad6536d902facde68daa432b0a5249466140831bf70e312cbfe4df0081",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:29.575Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "aac1e0583f3dda7f3a5656b6cf6c4d6db3d448c431d5bfcdc712867f778e9f2f",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Nueve",
+  "wordIds": [
+    1094
+  ],
+  "audioPath": "/audio/google/es/aac1e0583f3dda7f3a5656b6cf6c4d6db3d448c431d5bfcdc712867f778e9f2f.mp3",
+  "sha256": "44e63b3bb3e96e8e8efe27c9cc0074f42b535dd3b06b738f0b69718f96666f00",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:02.359Z"
+}

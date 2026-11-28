@@ -1,0 +1,16 @@
+{
+  "key": "5103e42f49a86dee9f3b8d679e5de8f7be21ca734d4ece1a67dcd0ca16b4ed0e",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "爸爸",
+  "wordIds": [
+    347
+  ],
+  "audioPath": "/audio/google/zh/5103e42f49a86dee9f3b8d679e5de8f7be21ca734d4ece1a67dcd0ca16b4ed0e.mp3",
+  "sha256": "716f3073eefdde9130e8738a4649f6e675905069bddbfd11a56df171ac6fca6c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:17.144Z"
+}

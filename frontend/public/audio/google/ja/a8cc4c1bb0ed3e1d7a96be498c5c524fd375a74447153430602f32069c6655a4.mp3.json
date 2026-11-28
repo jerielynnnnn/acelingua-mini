@@ -1,0 +1,16 @@
+{
+  "key": "a8cc4c1bb0ed3e1d7a96be498c5c524fd375a74447153430602f32069c6655a4",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "友達",
+  "wordIds": [
+    52
+  ],
+  "audioPath": "/audio/google/ja/a8cc4c1bb0ed3e1d7a96be498c5c524fd375a74447153430602f32069c6655a4.mp3",
+  "sha256": "08b565a727d21a2d35300f4a2d8c39d1cf1db0a91459c6bd22eac3827eac3631",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:27.244Z"
+}

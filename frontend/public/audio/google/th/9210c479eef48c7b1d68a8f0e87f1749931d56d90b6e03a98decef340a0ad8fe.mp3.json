@@ -1,0 +1,16 @@
+{
+  "key": "9210c479eef48c7b1d68a8f0e87f1749931d56d90b6e03a98decef340a0ad8fe",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ครอบครัว",
+  "wordIds": [
+    505
+  ],
+  "audioPath": "/audio/google/th/9210c479eef48c7b1d68a8f0e87f1749931d56d90b6e03a98decef340a0ad8fe.mp3",
+  "sha256": "4258224efa321f23274d1e9109c4f8d5cde14e9da58148c4e4869786f0fbefcb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:25.082Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "2b8a7945b0e1c4f4504d00480bf71f23eea1c257f1894256066c96aa378ea7b5",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ich bin Student",
+  "wordIds": [
+    778
+  ],
+  "audioPath": "/audio/google/de/2b8a7945b0e1c4f4504d00480bf71f23eea1c257f1894256066c96aa378ea7b5.mp3",
+  "sha256": "d4bf88c79d1b474e7da88209f9cdaa45b8c6eba986de740f1adeaa5d87a27db6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:07.415Z"
+}

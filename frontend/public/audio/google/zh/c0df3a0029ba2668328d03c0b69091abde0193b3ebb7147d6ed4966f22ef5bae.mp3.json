@@ -1,0 +1,16 @@
+{
+  "key": "c0df3a0029ba2668328d03c0b69091abde0193b3ebb7147d6ed4966f22ef5bae",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "为什么",
+  "wordIds": [
+    440
+  ],
+  "audioPath": "/audio/google/zh/c0df3a0029ba2668328d03c0b69091abde0193b3ebb7147d6ed4966f22ef5bae.mp3",
+  "sha256": "a0daa2475080b907de162819eac0ecbb0467fe708e0c701c083ddbc34812c11a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:58.607Z"
+}

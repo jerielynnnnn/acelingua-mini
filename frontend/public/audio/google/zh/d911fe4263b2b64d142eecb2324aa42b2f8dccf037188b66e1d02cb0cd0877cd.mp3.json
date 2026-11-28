@@ -1,0 +1,16 @@
+{
+  "key": "d911fe4263b2b64d142eecb2324aa42b2f8dccf037188b66e1d02cb0cd0877cd",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "在哪里",
+  "wordIds": [
+    437
+  ],
+  "audioPath": "/audio/google/zh/d911fe4263b2b64d142eecb2324aa42b2f8dccf037188b66e1d02cb0cd0877cd.mp3",
+  "sha256": "a7ca1db3c4e52e1b0a7110a68df43a935a41838abcb56ece142a77c41a74ccc9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:57.227Z"
+}

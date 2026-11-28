@@ -1,0 +1,16 @@
+{
+  "key": "ed7add6350c715e8c43c83f0eb7ab3e4335de07ea8c87b3a4b4201a7f73a7b71",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Jüngerer Bruder",
+  "wordIds": [
+    801
+  ],
+  "audioPath": "/audio/google/de/ed7add6350c715e8c43c83f0eb7ab3e4335de07ea8c87b3a4b4201a7f73a7b71.mp3",
+  "sha256": "b7bd97410b68d3ab41411f5686fb82244e7432c3c93d0cbe5369a5d34c0e0f08",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:16.837Z"
+}

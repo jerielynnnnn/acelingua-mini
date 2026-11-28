@@ -1,0 +1,16 @@
+{
+  "key": "07a58383802e36a1509a810be27a4b56192a61313ce3995a250c4553c567664d",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "家族",
+  "wordIds": [
+    55
+  ],
+  "audioPath": "/audio/google/ja/07a58383802e36a1509a810be27a4b56192a61313ce3995a250c4553c567664d.mp3",
+  "sha256": "fc6d9fb8fac3f1104628b9fa74c03f4e49cf3b2443a87a39811bbb2cfb61667e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:27.615Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "09c6aa0e8d95612e04bb2e85f3c3e4ca875616ad21cd7cb92a8d3599b0dadbfa",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "家人",
+  "wordIds": [
+    355
+  ],
+  "audioPath": "/audio/google/zh/09c6aa0e8d95612e04bb2e85f3c3e4ca875616ad21cd7cb92a8d3599b0dadbfa.mp3",
+  "sha256": "aa846732812172833d220863ff12f39806e8c450696aaf29e9e5ac0fa26f6c99",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:21.563Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "392ad777ead4b80a232675ddeaebabace7da23b187a9730698d3553f54d5b9fb",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Vicino",
+  "wordIds": [
+    1015
+  ],
+  "audioPath": "/audio/google/it/392ad777ead4b80a232675ddeaebabace7da23b187a9730698d3553f54d5b9fb.mp3",
+  "sha256": "810e7ba480abe557f334c79ef692fd856f4b91412999e1e462c7fb2289e27f53",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:39.974Z"
+}

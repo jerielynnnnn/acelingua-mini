@@ -1,0 +1,16 @@
+{
+  "key": "7e1a625d209a8448c4da84c1abfddc1bce1c3283fe966c56a53350958f1ce4c7",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "いつ",
+  "wordIds": [
+    138
+  ],
+  "audioPath": "/audio/google/ja/7e1a625d209a8448c4da84c1abfddc1bce1c3283fe966c56a53350958f1ce4c7.mp3",
+  "sha256": "156bce89bc37d0a6dda513d14f6d6f54faf1d6b6a46308b22c91f9e004d2484c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:38.663Z"
+}

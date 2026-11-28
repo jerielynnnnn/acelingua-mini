@@ -1,0 +1,16 @@
+{
+  "key": "2cf3ea862a418feba1481d935b0e7096419733e3410d7c3cc0b5e68d0b2c00a0",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "버스 정류장",
+  "wordIds": [
+    275
+  ],
+  "audioPath": "/audio/google/ko/2cf3ea862a418feba1481d935b0e7096419733e3410d7c3cc0b5e68d0b2c00a0.mp3",
+  "sha256": "5c4c1c43862f1e44d55487ada75d0358be51e32742c1feb981f463b211e4c6f2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:55.168Z"
+}

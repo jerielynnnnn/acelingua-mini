@@ -1,0 +1,16 @@
+{
+  "key": "c7dbda886cca465600b0cae779f10272536533ee351359093dcdaff2fe3f90a8",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "영업 중",
+  "wordIds": [
+    284
+  ],
+  "audioPath": "/audio/google/ko/c7dbda886cca465600b0cae779f10272536533ee351359093dcdaff2fe3f90a8.mp3",
+  "sha256": "d43d0bcb36f49d6d301948c6a0d4eadb628f4a16a432199c8c8ac1b20e78a5f4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:59.191Z"
+}

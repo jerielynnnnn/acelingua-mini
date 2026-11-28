@@ -1,0 +1,16 @@
+{
+  "key": "c2578c5d561d5038a3e8f116fe9fb44b1509d78c29b97ba01d3515e0c42fc653",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Porte",
+  "wordIds": [
+    694
+  ],
+  "audioPath": "/audio/google/fr/c2578c5d561d5038a3e8f116fe9fb44b1509d78c29b97ba01d3515e0c42fc653.mp3",
+  "sha256": "a671471b5092db68d11ee0be7b7c9eeffdd26726aa9c2b70504e0ef19ab4dfc4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:40.687Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "341b9e4af5cf4b36f561cacaafba698b6b94d067284427f4bb8d251fb1aac62a",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ต้องการหมอ",
+  "wordIds": [
+    598
+  ],
+  "audioPath": "/audio/google/th/341b9e4af5cf4b36f561cacaafba698b6b94d067284427f4bb8d251fb1aac62a.mp3",
+  "sha256": "8435e5548d01fdcade9895e81aa9858893819d20b83298d9d09d040a997b5d36",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:06.488Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b3793406b5a70290133b06759146c7942270efb41ffc3546d22e6f06edc26ce7",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "버스",
+  "wordIds": [
+    266
+  ],
+  "audioPath": "/audio/google/ko/b3793406b5a70290133b06759146c7942270efb41ffc3546d22e6f06edc26ce7.mp3",
+  "sha256": "a89bf3c950d0f111a402e24e3933a70af4c4588cec6cf343ee2719897a2c2c40",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:54.134Z"
+}

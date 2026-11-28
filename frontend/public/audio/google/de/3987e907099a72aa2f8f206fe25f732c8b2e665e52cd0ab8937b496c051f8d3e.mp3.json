@@ -1,0 +1,16 @@
+{
+  "key": "3987e907099a72aa2f8f206fe25f732c8b2e665e52cd0ab8937b496c051f8d3e",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Gestern",
+  "wordIds": [
+    835
+  ],
+  "audioPath": "/audio/google/de/3987e907099a72aa2f8f206fe25f732c8b2e665e52cd0ab8937b496c051f8d3e.mp3",
+  "sha256": "31bcd755611c8d956ae511d35ab9634a2c48eb46a19699af635f484362adc173",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:31.581Z"
+}

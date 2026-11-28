@@ -1,0 +1,16 @@
+{
+  "key": "9b75c870225f80189d46014283df680ff37ea5a472298421d4272dca3f23f5c0",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "朋友",
+  "wordIds": [
+    352
+  ],
+  "audioPath": "/audio/google/zh/9b75c870225f80189d46014283df680ff37ea5a472298421d4272dca3f23f5c0.mp3",
+  "sha256": "e76486f295748a492683a73ff657a3dc1889ef2ab0bd61614968f668fbc6e63f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:19.422Z"
+}

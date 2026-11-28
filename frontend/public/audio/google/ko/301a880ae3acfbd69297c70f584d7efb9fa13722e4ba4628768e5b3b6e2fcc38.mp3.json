@@ -1,0 +1,16 @@
+{
+  "key": "301a880ae3acfbd69297c70f584d7efb9fa13722e4ba4628768e5b3b6e2fcc38",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "누나",
+  "wordIds": [
+    198
+  ],
+  "audioPath": "/audio/google/ko/301a880ae3acfbd69297c70f584d7efb9fa13722e4ba4628768e5b3b6e2fcc38.mp3",
+  "sha256": "cd5048201aaf2c611ed3be1b142ab26afb8aeca5805acc9e89a4105d78b2806d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:45.018Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "dd7e4afd03632fadee2701ca969f29a0d274279d0d9d4afd7ddf025f00a931c8",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我明白了",
+  "wordIds": [
+    442
+  ],
+  "audioPath": "/audio/google/zh/dd7e4afd03632fadee2701ca969f29a0d274279d0d9d4afd7ddf025f00a931c8.mp3",
+  "sha256": "b0785f9d49584e932c4eaa674e3dad1888f6cf45d4df4bb4e0cad6ff213054ce",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:59.452Z"
+}

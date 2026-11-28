@@ -1,0 +1,16 @@
+{
+  "key": "7193880f821f24c6d37214ef70e028cd099a3e7ff03ce860bffac9a41f36c10a",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Petite sœur",
+  "wordIds": [
+    650
+  ],
+  "audioPath": "/audio/google/fr/7193880f821f24c6d37214ef70e028cd099a3e7ff03ce860bffac9a41f36c10a.mp3",
+  "sha256": "2d7915ec0f1a7fe345fa3b12576f835608555c1131810c4ffb352fdcdf2861a6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:20.984Z"
+}

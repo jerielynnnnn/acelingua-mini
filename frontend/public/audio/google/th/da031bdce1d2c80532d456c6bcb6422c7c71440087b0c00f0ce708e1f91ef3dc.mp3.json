@@ -1,0 +1,16 @@
+{
+  "key": "da031bdce1d2c80532d456c6bcb6422c7c71440087b0c00f0ce708e1f91ef3dc",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "อ่าน",
+  "wordIds": [
+    548
+  ],
+  "audioPath": "/audio/google/th/da031bdce1d2c80532d456c6bcb6422c7c71440087b0c00f0ce708e1f91ef3dc.mp3",
+  "sha256": "b325022b993ddf97ae9e4fa72259ecb5f0261ca836c714636bfebcb402c16466",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:44.456Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "c376ca0897442211ff10f78b02140b59decccced943b78ec976d2ca2c6a9e25a",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Chi?",
+  "wordIds": [
+    1039
+  ],
+  "audioPath": "/audio/google/it/c376ca0897442211ff10f78b02140b59decccced943b78ec976d2ca2c6a9e25a.mp3",
+  "sha256": "89b954b7f0202288653049b79b2840594ea2809c1c860c4034db7d9f2af12295",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:49.329Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b713b97906473477cbe6c58c81151c27db4a17f3c752050c4234d5ca265f73af",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Können Sie mir helfen?",
+  "wordIds": [
+    905
+  ],
+  "audioPath": "/audio/google/de/b713b97906473477cbe6c58c81151c27db4a17f3c752050c4234d5ca265f73af.mp3",
+  "sha256": "2ea2dce33341db7ef717e9219a82b28d1d2ec4c747d520baa30db50ee5a46a13",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:58.588Z"
+}

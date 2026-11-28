@@ -1,0 +1,16 @@
+{
+  "key": "e367fdbb1fe4f92e3229e215d93235b56cad09a40628dac6986bb5960f29fdce",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "面包",
+  "wordIds": [
+    360
+  ],
+  "audioPath": "/audio/google/zh/e367fdbb1fe4f92e3229e215d93235b56cad09a40628dac6986bb5960f29fdce.mp3",
+  "sha256": "9eb65225a35e95152608bc432badd5531ecf69fefffa017606b554ddc1fc0c1f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:23.014Z"
+}

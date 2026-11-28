@@ -1,0 +1,16 @@
+{
+  "key": "d0118bee0f25eb7481b8328ac12f59a015b96f3fbd724efacc7854382c08e3a5",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Brot",
+  "wordIds": [
+    810
+  ],
+  "audioPath": "/audio/google/de/d0118bee0f25eb7481b8328ac12f59a015b96f3fbd724efacc7854382c08e3a5.mp3",
+  "sha256": "d2aaccedb7300e45b1cb1307aa5bcb5354da8a62fddccddb4faf3e0eb8c1b17e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:20.833Z"
+}

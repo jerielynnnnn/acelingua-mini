@@ -1,0 +1,16 @@
+{
+  "key": "7e72300ad66e75136af26750cb9c283d16176a3e1e809b754b3bffb05a28acb8",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Dimanche",
+  "wordIds": [
+    682
+  ],
+  "audioPath": "/audio/google/fr/7e72300ad66e75136af26750cb9c283d16176a3e1e809b754b3bffb05a28acb8.mp3",
+  "sha256": "fc358a4b9c6ae6dd30d2af809dd65e569f27386ef926f529480e17677635077a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:35.299Z"
+}

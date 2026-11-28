@@ -1,0 +1,16 @@
+{
+  "key": "ece63e14b88cefe21abc7c6a03115e73e281f06cdf67247bfafb70c9f8c8ad28",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Tienda",
+  "wordIds": [
+    1183
+  ],
+  "audioPath": "/audio/google/es/ece63e14b88cefe21abc7c6a03115e73e281f06cdf67247bfafb70c9f8c8ad28.mp3",
+  "sha256": "a7ffb9e3ffd687a0f880a3cdb6c7ce2bbd60caa3cd0fb6c0015180476bfa4ad3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:42.091Z"
+}

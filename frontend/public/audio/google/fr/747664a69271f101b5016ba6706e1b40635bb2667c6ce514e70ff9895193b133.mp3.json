@@ -1,0 +1,16 @@
+{
+  "key": "747664a69271f101b5016ba6706e1b40635bb2667c6ce514e70ff9895193b133",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Je m'appelle…",
+  "wordIds": [
+    626
+  ],
+  "audioPath": "/audio/google/fr/747664a69271f101b5016ba6706e1b40635bb2667c6ce514e70ff9895193b133.mp3",
+  "sha256": "62ef9bb27fa907e030519b41a8ff96a6da8b01fca2399e9975825be680b11101",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:12.429Z"
+}

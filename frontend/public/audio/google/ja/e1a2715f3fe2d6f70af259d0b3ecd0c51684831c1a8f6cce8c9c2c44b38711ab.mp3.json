@@ -1,0 +1,16 @@
+{
+  "key": "e1a2715f3fe2d6f70af259d0b3ecd0c51684831c1a8f6cce8c9c2c44b38711ab",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "りんご",
+  "wordIds": [
+    64
+  ],
+  "audioPath": "/audio/google/ja/e1a2715f3fe2d6f70af259d0b3ecd0c51684831c1a8f6cce8c9c2c44b38711ab.mp3",
+  "sha256": "2ccf706ad271a9055835ca62eaf634a0495d7099367e48ce60a38d958e35cdcf",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.861Z"
+}

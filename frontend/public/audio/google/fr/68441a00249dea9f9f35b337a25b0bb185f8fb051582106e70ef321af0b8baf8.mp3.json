@@ -1,0 +1,16 @@
+{
+  "key": "68441a00249dea9f9f35b337a25b0bb185f8fb051582106e70ef321af0b8baf8",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Pouvez-vous m'aider ?",
+  "wordIds": [
+    755
+  ],
+  "audioPath": "/audio/google/fr/68441a00249dea9f9f35b337a25b0bb185f8fb051582106e70ef321af0b8baf8.mp3",
+  "sha256": "956de48a6b5d675c75c31ac524d01e604e21c34f2c378c51e83db60ba0b516fd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:04.566Z"
+}

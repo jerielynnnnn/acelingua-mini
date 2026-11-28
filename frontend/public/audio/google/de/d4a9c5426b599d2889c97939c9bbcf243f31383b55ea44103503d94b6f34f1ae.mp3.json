@@ -1,0 +1,16 @@
+{
+  "key": "d4a9c5426b599d2889c97939c9bbcf243f31383b55ea44103503d94b6f34f1ae",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Bitte wiederholen Sie",
+  "wordIds": [
+    894
+  ],
+  "audioPath": "/audio/google/de/d4a9c5426b599d2889c97939c9bbcf243f31383b55ea44103503d94b6f34f1ae.mp3",
+  "sha256": "0d247432f476622058d8862ff3e37283841114cdbda2e33f1d62716acf7ff69f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:56.385Z"
+}

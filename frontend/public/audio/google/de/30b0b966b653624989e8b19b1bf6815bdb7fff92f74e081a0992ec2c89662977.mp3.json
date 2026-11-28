@@ -1,0 +1,16 @@
+{
+  "key": "30b0b966b653624989e8b19b1bf6815bdb7fff92f74e081a0992ec2c89662977",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Gelb",
+  "wordIds": [
+    818
+  ],
+  "audioPath": "/audio/google/de/30b0b966b653624989e8b19b1bf6815bdb7fff92f74e081a0992ec2c89662977.mp3",
+  "sha256": "5ed0a2830f4ecc6a1911dc2655481605d9275d9ec29f96b896139478f54f2822",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:24.351Z"
+}

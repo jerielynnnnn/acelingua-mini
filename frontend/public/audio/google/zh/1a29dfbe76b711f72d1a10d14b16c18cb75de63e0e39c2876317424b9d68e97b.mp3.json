@@ -1,0 +1,16 @@
+{
+  "key": "1a29dfbe76b711f72d1a10d14b16c18cb75de63e0e39c2876317424b9d68e97b",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "船",
+  "wordIds": [
+    422
+  ],
+  "audioPath": "/audio/google/zh/1a29dfbe76b711f72d1a10d14b16c18cb75de63e0e39c2876317424b9d68e97b.mp3",
+  "sha256": "5388a965612930d2a2b675ebfceaede72a3d06e04986d5fbca1977d557b6c634",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:50.998Z"
+}

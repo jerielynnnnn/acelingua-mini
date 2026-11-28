@@ -1,0 +1,16 @@
+{
+  "key": "c8379e2d9793e2a6d1cf277568f8fab14740aeb20124d0160184d8fad7b8681e",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "โรงแรมอยู่ที่ไหน",
+  "wordIds": [
+    599
+  ],
+  "audioPath": "/audio/google/th/c8379e2d9793e2a6d1cf277568f8fab14740aeb20124d0160184d8fad7b8681e.mp3",
+  "sha256": "f0aa30021d74110c98e7292513ab89ef363a5b95a4aac53e0c7a9b7ad1883acd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:07.024Z"
+}

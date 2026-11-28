@@ -1,0 +1,16 @@
+{
+  "key": "51aff9c9d690b74e1d166d7db6d1c0a51877dda091c9c3f5b72d064f3c915515",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "フィリピン出身です",
+  "wordIds": [
+    30
+  ],
+  "audioPath": "/audio/google/ja/51aff9c9d690b74e1d166d7db6d1c0a51877dda091c9c3f5b72d064f3c915515.mp3",
+  "sha256": "2d234613bc691a31b782864401d2b787d3f2a1d89e0e0596d3b6f11bd75b1cd4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:24.625Z"
+}

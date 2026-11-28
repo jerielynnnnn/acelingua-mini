@@ -1,0 +1,16 @@
+{
+  "key": "9c5c1ba2d61e787ac40d2fb0e84f4a5f64670a1a375d72083e4772030893b12f",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Sept",
+  "wordIds": [
+    642
+  ],
+  "audioPath": "/audio/google/fr/9c5c1ba2d61e787ac40d2fb0e84f4a5f64670a1a375d72083e4772030893b12f.mp3",
+  "sha256": "315b5ef4f355ea72c5752a7a1986dcd3fdcd87f44ffa93101621f9bbac25e937",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:17.318Z"
+}

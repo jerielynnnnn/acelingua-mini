@@ -1,0 +1,16 @@
+{
+  "key": "1d4a1c1ccf7d4a0941ea8174307c8957a6ca4c2d2e696a2461a84e5fbeb62e7f",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "飲む",
+  "wordIds": [
+    97
+  ],
+  "audioPath": "/audio/google/ja/1d4a1c1ccf7d4a0941ea8174307c8957a6ca4c2d2e696a2461a84e5fbeb62e7f.mp3",
+  "sha256": "192bb152f1d3e2a0c012c01219c745ede62c36bec0d08e0365d4a76d955aeae0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:33.148Z"
+}

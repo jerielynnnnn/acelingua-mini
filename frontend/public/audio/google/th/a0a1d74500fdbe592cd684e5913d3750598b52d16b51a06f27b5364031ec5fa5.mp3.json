@@ -1,0 +1,16 @@
+{
+  "key": "a0a1d74500fdbe592cd684e5913d3750598b52d16b51a06f27b5364031ec5fa5",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "จองไว้แล้ว",
+  "wordIds": [
+    600
+  ],
+  "audioPath": "/audio/google/th/a0a1d74500fdbe592cd684e5913d3750598b52d16b51a06f27b5364031ec5fa5.mp3",
+  "sha256": "fb7036ecb042e6761e4ae3d3fe966538a4bbec1d5f4fe9e496a05b327d55839a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:07.774Z"
+}

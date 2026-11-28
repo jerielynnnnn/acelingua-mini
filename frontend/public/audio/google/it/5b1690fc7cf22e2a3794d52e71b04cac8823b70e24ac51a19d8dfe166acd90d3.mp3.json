@@ -1,0 +1,16 @@
+{
+  "key": "5b1690fc7cf22e2a3794d52e71b04cac8823b70e24ac51a19d8dfe166acd90d3",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Bere",
+  "wordIds": [
+    997
+  ],
+  "audioPath": "/audio/google/it/5b1690fc7cf22e2a3794d52e71b04cac8823b70e24ac51a19d8dfe166acd90d3.mp3",
+  "sha256": "048c86c71e3530ab421e93df3b9b64da8f36d4520e42e9a692083a9817241c0b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:31.805Z"
+}

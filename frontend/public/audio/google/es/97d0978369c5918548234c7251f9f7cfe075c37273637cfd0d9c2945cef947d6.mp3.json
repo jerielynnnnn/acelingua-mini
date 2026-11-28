@@ -1,0 +1,16 @@
+{
+  "key": "97d0978369c5918548234c7251f9f7cfe075c37273637cfd0d9c2945cef947d6",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Cerrado",
+  "wordIds": [
+    1185
+  ],
+  "audioPath": "/audio/google/es/97d0978369c5918548234c7251f9f7cfe075c37273637cfd0d9c2945cef947d6.mp3",
+  "sha256": "3b0d8c5f9a29df1b9fff9f79a6ef588555d748d19738888ca527e07757d72fb1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:43.032Z"
+}

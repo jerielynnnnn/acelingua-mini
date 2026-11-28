@@ -1,0 +1,16 @@
+{
+  "key": "aab0546ed610f673da05df45658ce2626c9118738c6c6d593e0739a0050434b2",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "전화",
+  "wordIds": [
+    240
+  ],
+  "audioPath": "/audio/google/ko/aab0546ed610f673da05df45658ce2626c9118738c6c6d593e0739a0050434b2.mp3",
+  "sha256": "0e2787edd2b3ed4739a9160b2003e250de9ecf8b3af4add7d45ebfb0dbbc3709",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:50.741Z"
+}

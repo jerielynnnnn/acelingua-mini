@@ -1,0 +1,16 @@
+{
+  "key": "b5323962fdd57c2e4683677b196e1e5ce3802f8def4186b67b60303da4ac5a63",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "票",
+  "wordIds": [
+    423
+  ],
+  "audioPath": "/audio/google/zh/b5323962fdd57c2e4683677b196e1e5ce3802f8def4186b67b60303da4ac5a63.mp3",
+  "sha256": "d74d48dc4551e728e4de77735b54ff2c032cdef9209e2d49339608f15da09e02",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:51.454Z"
+}

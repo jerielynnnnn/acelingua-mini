@@ -1,0 +1,16 @@
+{
+  "key": "fdfcac67bfd4f5799a48b093983d38c2235ce7f17ff018074431d00439438761",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "妈妈",
+  "wordIds": [
+    346
+  ],
+  "audioPath": "/audio/google/zh/fdfcac67bfd4f5799a48b093983d38c2235ce7f17ff018074431d00439438761.mp3",
+  "sha256": "6845e05933bbe5f5841adb38d74704676578e340716a4d4030ec146893d4d23f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:16.716Z"
+}

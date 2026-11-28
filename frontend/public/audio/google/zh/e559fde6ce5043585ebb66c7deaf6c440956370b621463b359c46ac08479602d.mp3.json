@@ -1,0 +1,16 @@
+{
+  "key": "e559fde6ce5043585ebb66c7deaf6c440956370b621463b359c46ac08479602d",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "牛奶",
+  "wordIds": [
+    359
+  ],
+  "audioPath": "/audio/google/zh/e559fde6ce5043585ebb66c7deaf6c440956370b621463b359c46ac08479602d.mp3",
+  "sha256": "f26521c9192b2cf9e6638a8ec936d3e07050cfb9f6d4d7cdd7725847b8c63b29",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:22.596Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "edb83e61f8813ca3251b7d3d3a4307ec2e786dba06d9911a0520ccca91548403",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กระเป๋า",
+  "wordIds": [
+    539
+  ],
+  "audioPath": "/audio/google/th/edb83e61f8813ca3251b7d3d3a4307ec2e786dba06d9911a0520ccca91548403.mp3",
+  "sha256": "88ba6228dcfcd60e1247ae22db653531b51c946ad160728f56f58627bb2d45dc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:40.414Z"
+}

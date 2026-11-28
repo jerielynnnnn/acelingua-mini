@@ -1,0 +1,16 @@
+{
+  "key": "f3976f33a9e5fdb38225a1b995d7928300d72e9d62a03e1d4ce6972063652996",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "コーヒー",
+  "wordIds": [
+    58
+  ],
+  "audioPath": "/audio/google/ja/f3976f33a9e5fdb38225a1b995d7928300d72e9d62a03e1d4ce6972063652996.mp3",
+  "sha256": "ad5d76c34e63ef01ee79a353c2e747df5b8754182107abccba74fecaf3418496",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.050Z"
+}

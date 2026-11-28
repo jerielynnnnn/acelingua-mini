@@ -1,0 +1,16 @@
+{
+  "key": "ad756d765a0c762d48a284d5538ea9bea2bd44da6439e4a934039404e6f18781",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Rechts",
+  "wordIds": [
+    863
+  ],
+  "audioPath": "/audio/google/de/ad756d765a0c762d48a284d5538ea9bea2bd44da6439e4a934039404e6f18781.mp3",
+  "sha256": "5eb2c6b862e48781f557740b50729114405a4b607bde7c0c866b9566d4c0df9f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:44.110Z"
+}

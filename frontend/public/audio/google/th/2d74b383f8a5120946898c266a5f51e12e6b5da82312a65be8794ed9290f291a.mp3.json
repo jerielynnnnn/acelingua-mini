@@ -1,0 +1,16 @@
+{
+  "key": "2d74b383f8a5120946898c266a5f51e12e6b5da82312a65be8794ed9290f291a",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ลาก่อน",
+  "wordIds": [
+    460
+  ],
+  "audioPath": "/audio/google/th/2d74b383f8a5120946898c266a5f51e12e6b5da82312a65be8794ed9290f291a.mp3",
+  "sha256": "ea546aab56db2d5111c305a3c3080fdeb2bf208024a66cde68188bb3be3a2d09",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:05.380Z"
+}

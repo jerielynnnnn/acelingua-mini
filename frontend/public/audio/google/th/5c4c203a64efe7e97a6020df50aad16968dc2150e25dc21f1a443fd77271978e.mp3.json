@@ -1,0 +1,16 @@
+{
+  "key": "5c4c203a64efe7e97a6020df50aad16968dc2150e25dc21f1a443fd77271978e",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "รถไฟ",
+  "wordIds": [
+    567
+  ],
+  "audioPath": "/audio/google/th/5c4c203a64efe7e97a6020df50aad16968dc2150e25dc21f1a443fd77271978e.mp3",
+  "sha256": "8b944c05f338a5e3e6c65c395eee7470c2741e7281a456cdb326fd60fcf28e1f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:53.052Z"
+}

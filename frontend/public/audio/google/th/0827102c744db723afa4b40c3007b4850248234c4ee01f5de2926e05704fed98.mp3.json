@@ -1,0 +1,16 @@
+{
+  "key": "0827102c744db723afa4b40c3007b4850248234c4ee01f5de2926e05704fed98",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เท่าไร",
+  "wordIds": [
+    576
+  ],
+  "audioPath": "/audio/google/th/0827102c744db723afa4b40c3007b4850248234c4ee01f5de2926e05704fed98.mp3",
+  "sha256": "e0cd7be8a203095df2da05434295ca9416429cb0c142eaa7c73b01840684fbba",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:57.173Z"
+}

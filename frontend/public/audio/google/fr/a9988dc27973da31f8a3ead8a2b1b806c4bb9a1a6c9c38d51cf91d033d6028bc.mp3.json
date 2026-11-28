@@ -1,0 +1,16 @@
+{
+  "key": "a9988dc27973da31f8a3ead8a2b1b806c4bb9a1a6c9c38d51cf91d033d6028bc",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Je suis professeur",
+  "wordIds": [
+    629
+  ],
+  "audioPath": "/audio/google/fr/a9988dc27973da31f8a3ead8a2b1b806c4bb9a1a6c9c38d51cf91d033d6028bc.mp3",
+  "sha256": "af73ca0f7c00131a7a21fd3fefb7950930965b545433e75563d13f828af16844",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:13.287Z"
+}

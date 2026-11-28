@@ -1,0 +1,16 @@
+{
+  "key": "c6db0a95f9289e52676bd1451ebf2281b8eee6573149e7a274c2e5461ad77f87",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "銀行",
+  "wordIds": [
+    108
+  ],
+  "audioPath": "/audio/google/ja/c6db0a95f9289e52676bd1451ebf2281b8eee6573149e7a274c2e5461ad77f87.mp3",
+  "sha256": "3ab4c830ca7e5e8e5337656abc4e451cc1ddea011eaf5ba1921be2b44bae056a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:34.764Z"
+}

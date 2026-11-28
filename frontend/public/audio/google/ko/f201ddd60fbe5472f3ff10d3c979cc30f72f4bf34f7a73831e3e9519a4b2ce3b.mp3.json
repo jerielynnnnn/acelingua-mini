@@ -1,0 +1,16 @@
+{
+  "key": "f201ddd60fbe5472f3ff10d3c979cc30f72f4bf34f7a73831e3e9519a4b2ce3b",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "일",
+  "wordIds": [
+    186
+  ],
+  "audioPath": "/audio/google/ko/f201ddd60fbe5472f3ff10d3c979cc30f72f4bf34f7a73831e3e9519a4b2ce3b.mp3",
+  "sha256": "ba3662c3e5b01912c16c8efe81ed7e6b826f31dcbeea534ea6b52d5703421c36",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:43.785Z"
+}

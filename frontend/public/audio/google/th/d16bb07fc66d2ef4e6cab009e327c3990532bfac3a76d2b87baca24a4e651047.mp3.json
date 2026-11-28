@@ -1,0 +1,16 @@
+{
+  "key": "d16bb07fc66d2ef4e6cab009e327c3990532bfac3a76d2b87baca24a4e651047",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ดู",
+  "wordIds": [
+    554
+  ],
+  "audioPath": "/audio/google/th/d16bb07fc66d2ef4e6cab009e327c3990532bfac3a76d2b87baca24a4e651047.mp3",
+  "sha256": "3a01d9a3cc50fefe4d070de9a91681b8035aadc116afe3ce4c347c068ee96dbc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:47.125Z"
+}

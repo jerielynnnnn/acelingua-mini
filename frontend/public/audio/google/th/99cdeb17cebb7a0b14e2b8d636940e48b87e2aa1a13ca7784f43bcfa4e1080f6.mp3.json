@@ -1,0 +1,16 @@
+{
+  "key": "99cdeb17cebb7a0b14e2b8d636940e48b87e2aa1a13ca7784f43bcfa4e1080f6",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ราตรีสวัสดิ์",
+  "wordIds": [
+    463
+  ],
+  "audioPath": "/audio/google/th/99cdeb17cebb7a0b14e2b8d636940e48b87e2aa1a13ca7784f43bcfa4e1080f6.mp3",
+  "sha256": "c6eef0bb9e0357d8fcd9648f9fe312c5e926f2d44a1f614d9932f24285ad3158",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:06.646Z"
+}

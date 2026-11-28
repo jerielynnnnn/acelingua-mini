@@ -1,0 +1,16 @@
+{
+  "key": "04c85dea8a778e316ab31851096980e8f299423bd0e2dbcdd2c01873dc6f3ddc",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Tee",
+  "wordIds": [
+    807
+  ],
+  "audioPath": "/audio/google/de/04c85dea8a778e316ab31851096980e8f299423bd0e2dbcdd2c01873dc6f3ddc.mp3",
+  "sha256": "14ca2abf20f219e1359e5f824b71b20117ed367cdc5ccc1657834c9f57010c54",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:19.397Z"
+}

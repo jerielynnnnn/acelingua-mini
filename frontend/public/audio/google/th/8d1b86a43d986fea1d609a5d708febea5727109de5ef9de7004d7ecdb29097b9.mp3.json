@@ -1,0 +1,16 @@
+{
+  "key": "8d1b86a43d986fea1d609a5d708febea5727109de5ef9de7004d7ecdb29097b9",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "นม",
+  "wordIds": [
+    509
+  ],
+  "audioPath": "/audio/google/th/8d1b86a43d986fea1d609a5d708febea5727109de5ef9de7004d7ecdb29097b9.mp3",
+  "sha256": "90424ef15f742d201e0a3774ded470311ab22d8ddc3955d67f6443a92b9c2bc7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:26.933Z"
+}

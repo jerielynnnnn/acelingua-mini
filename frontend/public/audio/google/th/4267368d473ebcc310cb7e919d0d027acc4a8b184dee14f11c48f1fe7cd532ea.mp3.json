@@ -1,0 +1,16 @@
+{
+  "key": "4267368d473ebcc310cb7e919d0d027acc4a8b184dee14f11c48f1fe7cd532ea",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "พ่อ",
+  "wordIds": [
+    497
+  ],
+  "audioPath": "/audio/google/th/4267368d473ebcc310cb7e919d0d027acc4a8b184dee14f11c48f1fe7cd532ea.mp3",
+  "sha256": "14d381cd624a5ebf69318f8e55683c9cf399b224b5694e388ec5daad0b775af7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:21.435Z"
+}

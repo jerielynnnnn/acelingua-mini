@@ -1,0 +1,16 @@
+{
+  "key": "15e812c93d0b9542b5d83fbdb2f4c73e73ba720a248164ab929eda626b41b6d3",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ร้านอาหาร",
+  "wordIds": [
+    559
+  ],
+  "audioPath": "/audio/google/th/15e812c93d0b9542b5d83fbdb2f4c73e73ba720a248164ab929eda626b41b6d3.mp3",
+  "sha256": "0a9cac13103b0465b38575d139126fe5a5589b93c79f4bec9423a8e62fee3e3c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:49.466Z"
+}

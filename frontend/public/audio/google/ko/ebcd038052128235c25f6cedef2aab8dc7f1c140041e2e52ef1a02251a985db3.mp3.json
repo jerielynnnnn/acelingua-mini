@@ -1,0 +1,16 @@
+{
+  "key": "ebcd038052128235c25f6cedef2aab8dc7f1c140041e2e52ef1a02251a985db3",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "영수증",
+  "wordIds": [
+    282
+  ],
+  "audioPath": "/audio/google/ko/ebcd038052128235c25f6cedef2aab8dc7f1c140041e2e52ef1a02251a985db3.mp3",
+  "sha256": "a0808514c2c6c0a3bfa2b9f4c2856aaf59d4a1ea40fdb9a526f85be9f679b35b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:58.342Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "4f9e06499d92a9c26c0bfb0b13b7927b704677dbdae55abf1d783dfdabb903f5",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Accettate carte?",
+  "wordIds": [
+    1028
+  ],
+  "audioPath": "/audio/google/it/4f9e06499d92a9c26c0bfb0b13b7927b704677dbdae55abf1d783dfdabb903f5.mp3",
+  "sha256": "4ebb7aa1c3f27d6565b4b610d0fc31dc5d6f9f730ea37d7199edb4cf2508aee7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:44.931Z"
+}

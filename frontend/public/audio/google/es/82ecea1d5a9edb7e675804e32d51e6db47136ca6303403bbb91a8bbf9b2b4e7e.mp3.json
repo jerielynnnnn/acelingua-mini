@@ -1,0 +1,16 @@
+{
+  "key": "82ecea1d5a9edb7e675804e32d51e6db47136ca6303403bbb91a8bbf9b2b4e7e",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Hermana mayor",
+  "wordIds": [
+    1098
+  ],
+  "audioPath": "/audio/google/es/82ecea1d5a9edb7e675804e32d51e6db47136ca6303403bbb91a8bbf9b2b4e7e.mp3",
+  "sha256": "86dddfe99e04f9102d71f4f8cefb2f9243c97f94ba7db6f9ee7a18c7fb0fa254",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:04.258Z"
+}

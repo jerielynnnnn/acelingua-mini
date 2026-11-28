@@ -1,0 +1,16 @@
+{
+  "key": "85e0e3d141ec5212fcb3119a722c8b5a80241c60dc88fe5e48d161afc9081876",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "도와주실 수 있어요",
+  "wordIds": [
+    305
+  ],
+  "audioPath": "/audio/google/ko/85e0e3d141ec5212fcb3119a722c8b5a80241c60dc88fe5e48d161afc9081876.mp3",
+  "sha256": "e7ee94d4e30366b58acd4af6dd12bbebe8d440ecc6f5f22a9e6ec65a733e7ad0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:05.973Z"
+}

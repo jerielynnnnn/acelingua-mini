@@ -1,0 +1,16 @@
+{
+  "key": "b5019bb642d68e61c4e0e55e7317c50b6d9ca766ea09e1e89ecca0738eb57497",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Schule",
+  "wordIds": [
+    856
+  ],
+  "audioPath": "/audio/google/de/b5019bb642d68e61c4e0e55e7317c50b6d9ca766ea09e1e89ecca0738eb57497.mp3",
+  "sha256": "189b39cd11f8c5040bc75c91ff7705eda0e6382f4214f62b12247f8bff1e8bdd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:40.965Z"
+}

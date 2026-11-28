@@ -1,0 +1,16 @@
+{
+  "key": "058c0390721a47b352e188196eeb2480b50a38764c0f67f1c2ba69c8194c8f97",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Toilette",
+  "wordIds": [
+    860
+  ],
+  "audioPath": "/audio/google/de/058c0390721a47b352e188196eeb2480b50a38764c0f67f1c2ba69c8194c8f97.mp3",
+  "sha256": "b6c52797f4e62225959143a881b9ad0df9f672cdbca0ae5e5ed9a0a99493552c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:42.880Z"
+}

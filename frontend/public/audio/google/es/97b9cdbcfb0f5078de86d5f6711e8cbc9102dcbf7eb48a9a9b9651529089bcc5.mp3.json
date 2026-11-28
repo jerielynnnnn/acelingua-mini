@@ -1,0 +1,16 @@
+{
+  "key": "97b9cdbcfb0f5078de86d5f6711e8cbc9102dcbf7eb48a9a9b9651529089bcc5",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Tres",
+  "wordIds": [
+    1088
+  ],
+  "audioPath": "/audio/google/es/97b9cdbcfb0f5078de86d5f6711e8cbc9102dcbf7eb48a9a9b9651529089bcc5.mp3",
+  "sha256": "6cf660c9fd27c10462d9ebc6d5df1754d4569e104d69f4ef044b758335e788e6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:59.755Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "2142b88b93d34b1de49c71fd7f9e7b43c50571c260b413b37bca9d3dd60aa9ae",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "椅子",
+  "wordIds": [
+    392
+  ],
+  "audioPath": "/audio/google/zh/2142b88b93d34b1de49c71fd7f9e7b43c50571c260b413b37bca9d3dd60aa9ae.mp3",
+  "sha256": "c183b3e76af04c2be10e73b9eaa3091d250ee828a503809615bc9a22980d6bae",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:37.450Z"
+}

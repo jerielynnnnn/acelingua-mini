@@ -1,0 +1,16 @@
+{
+  "key": "75c811af49866bfe6300d62697c99925d0fa753180c39366549add7f47e446a8",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Poisson",
+  "wordIds": [
+    663
+  ],
+  "audioPath": "/audio/google/fr/75c811af49866bfe6300d62697c99925d0fa753180c39366549add7f47e446a8.mp3",
+  "sha256": "5b5ca2d0e32686e487a3514f796a63728f194faeefc089426e09fe0367fb5b6c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:26.759Z"
+}

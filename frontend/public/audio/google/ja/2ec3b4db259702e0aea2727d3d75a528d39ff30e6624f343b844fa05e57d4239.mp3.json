@@ -1,0 +1,16 @@
+{
+  "key": "2ec3b4db259702e0aea2727d3d75a528d39ff30e6624f343b844fa05e57d4239",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "椅子",
+  "wordIds": [
+    92
+  ],
+  "audioPath": "/audio/google/ja/2ec3b4db259702e0aea2727d3d75a528d39ff30e6624f343b844fa05e57d4239.mp3",
+  "sha256": "8ec4eda300f7f84a69cab8bbd4128c9cb086cb23fc8aec3f2f423702b9e8331a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:32.704Z"
+}

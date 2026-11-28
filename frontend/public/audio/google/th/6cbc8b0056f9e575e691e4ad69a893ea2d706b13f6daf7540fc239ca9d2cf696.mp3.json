@@ -1,0 +1,16 @@
+{
+  "key": "6cbc8b0056f9e575e691e4ad69a893ea2d706b13f6daf7540fc239ca9d2cf696",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "หลงทาง",
+  "wordIds": [
+    597
+  ],
+  "audioPath": "/audio/google/th/6cbc8b0056f9e575e691e4ad69a893ea2d706b13f6daf7540fc239ca9d2cf696.mp3",
+  "sha256": "6d6d02e752b9dc98da4b45f045f1d8ad9bf05cd40595d30e2164240a33de1d29",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:06.059Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "7727f09e8872f05c7b1d7c8c6c336624b950d4b7b2a998f6b9b9b486d5522904",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เอาอันนี้",
+  "wordIds": [
+    577
+  ],
+  "audioPath": "/audio/google/th/7727f09e8872f05c7b1d7c8c6c336624b950d4b7b2a998f6b9b9b486d5522904.mp3",
+  "sha256": "ddafcb2f44e6782cbadbf4b75c5aa32ce3665c938d46cefa9433f764524c7d87",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:57.585Z"
+}

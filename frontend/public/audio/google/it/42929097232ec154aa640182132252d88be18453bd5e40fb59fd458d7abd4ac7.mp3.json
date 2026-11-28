@@ -1,0 +1,16 @@
+{
+  "key": "42929097232ec154aa640182132252d88be18453bd5e40fb59fd458d7abd4ac7",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Ieri",
+  "wordIds": [
+    985
+  ],
+  "audioPath": "/audio/google/it/42929097232ec154aa640182132252d88be18453bd5e40fb59fd458d7abd4ac7.mp3",
+  "sha256": "e5e0422cbadbb8595c196f3af1110e8adc139c6b6cb91e27ec79e481221e4fb1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:26.430Z"
+}

@@ -1,0 +1,17 @@
+{
+  "key": "7428b6ed2ac8a2d38d13042fbb1972e5bede0901f4e43bae015133749d8bf208",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Morgen",
+  "wordIds": [
+    758,
+    834
+  ],
+  "audioPath": "/audio/google/de/7428b6ed2ac8a2d38d13042fbb1972e5bede0901f4e43bae015133749d8bf208.mp3",
+  "sha256": "8a9b5a542c06405130ea00c8c0156e1682ebd485e0b828428854b3bb75c5a231",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:04.619Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "119852daf28c49dd62d5db293286c61d3cdd0d98da0807cc16fd3927478d1d6b",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "学校",
+  "wordIds": [
+    406
+  ],
+  "audioPath": "/audio/google/zh/119852daf28c49dd62d5db293286c61d3cdd0d98da0807cc16fd3927478d1d6b.mp3",
+  "sha256": "368676c696c13b21e37a454440cf54b0680c231ce5b3ad7c21af7132e304c0aa",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:43.686Z"
+}

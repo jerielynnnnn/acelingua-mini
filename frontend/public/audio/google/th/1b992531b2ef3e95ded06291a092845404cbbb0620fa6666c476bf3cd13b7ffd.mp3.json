@@ -1,0 +1,16 @@
+{
+  "key": "1b992531b2ef3e95ded06291a092845404cbbb0620fa6666c476bf3cd13b7ffd",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "โรงเรียน",
+  "wordIds": [
+    556
+  ],
+  "audioPath": "/audio/google/th/1b992531b2ef3e95ded06291a092845404cbbb0620fa6666c476bf3cd13b7ffd.mp3",
+  "sha256": "b0f35083636915efce17f2e4fbe6c81681611c0d190e7ed1857022b65fa85738",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:48.088Z"
+}

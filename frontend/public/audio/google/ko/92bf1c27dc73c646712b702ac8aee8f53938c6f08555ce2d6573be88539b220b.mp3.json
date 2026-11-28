@@ -1,0 +1,16 @@
+{
+  "key": "92bf1c27dc73c646712b702ac8aee8f53938c6f08555ce2d6573be88539b220b",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "달걀",
+  "wordIds": [
+    212
+  ],
+  "audioPath": "/audio/google/ko/92bf1c27dc73c646712b702ac8aee8f53938c6f08555ce2d6573be88539b220b.mp3",
+  "sha256": "47bf673496302ffab93b374d6bee1b067db1e2c9225dd3ea6d289d346c7bf376",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:46.631Z"
+}

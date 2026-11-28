@@ -1,0 +1,16 @@
+{
+  "key": "e3a871954c72b33472c5d55d0157e65b08d101875096e36fe237fdd4dfc94ba2",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Demain",
+  "wordIds": [
+    684
+  ],
+  "audioPath": "/audio/google/fr/e3a871954c72b33472c5d55d0157e65b08d101875096e36fe237fdd4dfc94ba2.mp3",
+  "sha256": "1414f9656f030bdc58b3e690762e1d79ac04eb2f8113916dd8b3e3b1651477a1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:36.281Z"
+}

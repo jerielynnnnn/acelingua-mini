@@ -1,0 +1,16 @@
+{
+  "key": "c35dae18d9f1c5f9c17577717ee7f9b33668f001f5bd4fe39b95332a6cabb2d7",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Va bene",
+  "wordIds": [
+    924
+  ],
+  "audioPath": "/audio/google/it/c35dae18d9f1c5f9c17577717ee7f9b33668f001f5bd4fe39b95332a6cabb2d7.mp3",
+  "sha256": "f10e2073054a468dc82cc3f8d81c0e01e679d9a83bcd758fcd7825b6ee33c26f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:01.264Z"
+}

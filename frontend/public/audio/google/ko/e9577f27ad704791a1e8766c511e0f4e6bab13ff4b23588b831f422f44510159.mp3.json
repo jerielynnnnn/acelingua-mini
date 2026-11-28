@@ -1,0 +1,16 @@
+{
+  "key": "e9577f27ad704791a1e8766c511e0f4e6bab13ff4b23588b831f422f44510159",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "좋은 저녁이에요",
+  "wordIds": [
+    159
+  ],
+  "audioPath": "/audio/google/ko/e9577f27ad704791a1e8766c511e0f4e6bab13ff4b23588b831f422f44510159.mp3",
+  "sha256": "8c40bb948c7d0258ebcdb19c602459a216572bd40c47b40ec17d8c887bf51d15",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:40.486Z"
+}

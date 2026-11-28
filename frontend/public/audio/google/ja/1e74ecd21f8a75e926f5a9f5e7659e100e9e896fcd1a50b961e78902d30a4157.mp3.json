@@ -1,0 +1,16 @@
+{
+  "key": "1e74ecd21f8a75e926f5a9f5e7659e100e9e896fcd1a50b961e78902d30a4157",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "弟",
+  "wordIds": [
+    51
+  ],
+  "audioPath": "/audio/google/ja/1e74ecd21f8a75e926f5a9f5e7659e100e9e896fcd1a50b961e78902d30a4157.mp3",
+  "sha256": "409b3845fbd73aff75fac266235af79f5e5836f7dfc35e668cfed85ef1c280b5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:27.189Z"
+}

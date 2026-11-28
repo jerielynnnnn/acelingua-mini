@@ -1,0 +1,16 @@
+{
+  "key": "d9c8a9af0e1946cd47fa5d490b9e56d87a8c7e1027359ae84d82fd12dd72a2f8",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Légumes",
+  "wordIds": [
+    665
+  ],
+  "audioPath": "/audio/google/fr/d9c8a9af0e1946cd47fa5d490b9e56d87a8c7e1027359ae84d82fd12dd72a2f8.mp3",
+  "sha256": "efbc5688d29365a0a8524d2a9c8e6f22c80e974db9628b001fa7913078f711bf",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:27.706Z"
+}

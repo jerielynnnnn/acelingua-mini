@@ -1,0 +1,16 @@
+{
+  "key": "fda90b7bc2e4388337b4e89825f3ca6e8a4a4681c253b5746f40c7e79a9ce3cc",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "桌子",
+  "wordIds": [
+    391
+  ],
+  "audioPath": "/audio/google/zh/fda90b7bc2e4388337b4e89825f3ca6e8a4a4681c253b5746f40c7e79a9ce3cc.mp3",
+  "sha256": "d85d41d2f15e0e81f87edc6d82ee49960a80e07e8d03b0d7cdeca772dd62a638",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:36.925Z"
+}

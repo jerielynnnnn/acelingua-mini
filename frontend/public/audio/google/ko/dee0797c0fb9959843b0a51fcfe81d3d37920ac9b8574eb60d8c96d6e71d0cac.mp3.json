@@ -1,0 +1,16 @@
+{
+  "key": "dee0797c0fb9959843b0a51fcfe81d3d37920ac9b8574eb60d8c96d6e71d0cac",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "제 여권",
+  "wordIds": [
+    301
+  ],
+  "audioPath": "/audio/google/ko/dee0797c0fb9959843b0a51fcfe81d3d37920ac9b8574eb60d8c96d6e71d0cac.mp3",
+  "sha256": "d1774b50f9699774a99f7822f6317730b128c1dcbbd61738aa498356c8bccf51",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:04.630Z"
+}

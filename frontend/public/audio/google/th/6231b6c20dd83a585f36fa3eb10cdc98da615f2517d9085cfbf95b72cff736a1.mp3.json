@@ -1,0 +1,16 @@
+{
+  "key": "6231b6c20dd83a585f36fa3eb10cdc98da615f2517d9085cfbf95b72cff736a1",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ขอตั๋วหนึ่งใบ",
+  "wordIds": [
+    603
+  ],
+  "audioPath": "/audio/google/th/6231b6c20dd83a585f36fa3eb10cdc98da615f2517d9085cfbf95b72cff736a1.mp3",
+  "sha256": "a0ea484e8e0cada3fbc3fba0da5acf9d2095fbc1ce1a2c5065af5c8b5a639034",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:08.805Z"
+}

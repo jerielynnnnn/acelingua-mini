@@ -1,0 +1,16 @@
+{
+  "key": "0b29425872d4ba5791c2d67398d80b061c01f4ffa9e560f03ff3528bc04e8691",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "พูดภาษาอังกฤษได้",
+  "wordIds": [
+    481
+  ],
+  "audioPath": "/audio/google/th/0b29425872d4ba5791c2d67398d80b061c01f4ffa9e560f03ff3528bc04e8691.mp3",
+  "sha256": "4687c0ebc975a2e59c0cfe160aeddc13530c71ccfe0c0c74c8772afd70803892",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:14.966Z"
+}

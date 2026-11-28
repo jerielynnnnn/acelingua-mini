@@ -1,0 +1,16 @@
+{
+  "key": "c587c19bd974ff79d73e4e673df051f13b20d02c5b17ee00b98229a834ec4189",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Blu",
+  "wordIds": [
+    967
+  ],
+  "audioPath": "/audio/google/it/c587c19bd974ff79d73e4e673df051f13b20d02c5b17ee00b98229a834ec4189.mp3",
+  "sha256": "e5a1bf73d97565b15a885a4e3ff5c6fa0888b5406f64c37ac3bc8f80680430b2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:18.434Z"
+}

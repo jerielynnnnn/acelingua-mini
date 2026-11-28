@@ -1,0 +1,16 @@
+{
+  "key": "9b81aadee500f70aa9e54afae44f2770d8c0c5390d882f444e6ee25daa1accce",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "孩子",
+  "wordIds": [
+    353
+  ],
+  "audioPath": "/audio/google/zh/9b81aadee500f70aa9e54afae44f2770d8c0c5390d882f444e6ee25daa1accce.mp3",
+  "sha256": "10f69ae1e581240d2be0f86b3e255089cbf0352799f4f6fc621ef8e4b2e82a13",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:19.787Z"
+}

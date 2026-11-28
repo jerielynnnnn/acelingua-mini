@@ -1,0 +1,16 @@
+{
+  "key": "4f3470b20effef300221f562ddd7f18052f64be83307e11fd94f6f9602873913",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Mardi",
+  "wordIds": [
+    677
+  ],
+  "audioPath": "/audio/google/fr/4f3470b20effef300221f562ddd7f18052f64be83307e11fd94f6f9602873913.mp3",
+  "sha256": "bce42fa60d4af599e2098317a1ea92a85b01df7b6270a2077d6f4e978534920c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:33.022Z"
+}

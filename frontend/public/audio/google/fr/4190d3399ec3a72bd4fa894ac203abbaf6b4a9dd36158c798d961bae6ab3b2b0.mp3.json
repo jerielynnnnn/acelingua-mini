@@ -1,0 +1,16 @@
+{
+  "key": "4190d3399ec3a72bd4fa894ac203abbaf6b4a9dd36158c798d961bae6ab3b2b0",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Voiture",
+  "wordIds": [
+    720
+  ],
+  "audioPath": "/audio/google/fr/4190d3399ec3a72bd4fa894ac203abbaf6b4a9dd36158c798d961bae6ab3b2b0.mp3",
+  "sha256": "23cd86f2dafe0a0a9a753673ea709e72c5bfe574688b054a6e0fedcffee1c14a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:52.386Z"
+}

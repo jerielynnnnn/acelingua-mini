@@ -1,0 +1,16 @@
+{
+  "key": "4d4b3e351ef4f9900f5ba8961f44d6f07481c88e989e795d9bccbd7018cad58e",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "喝",
+  "wordIds": [
+    397
+  ],
+  "audioPath": "/audio/google/zh/4d4b3e351ef4f9900f5ba8961f44d6f07481c88e989e795d9bccbd7018cad58e.mp3",
+  "sha256": "e5cb6ad36af8bc0b1c431fff65811d8a76de5125013883abd4e03f85a8e6298a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:39.598Z"
+}

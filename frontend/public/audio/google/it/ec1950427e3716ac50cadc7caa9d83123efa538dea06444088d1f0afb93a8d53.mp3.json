@@ -1,0 +1,16 @@
+{
+  "key": "ec1950427e3716ac50cadc7caa9d83123efa538dea06444088d1f0afb93a8d53",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Leggere",
+  "wordIds": [
+    998
+  ],
+  "audioPath": "/audio/google/it/ec1950427e3716ac50cadc7caa9d83123efa538dea06444088d1f0afb93a8d53.mp3",
+  "sha256": "74a12a353b2881d4c783717266dd58d2993ab94905316abf9491e442e6216e54",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:32.281Z"
+}

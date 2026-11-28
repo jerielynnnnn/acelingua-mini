@@ -1,0 +1,16 @@
+{
+  "key": "3d4f4dfb71dad0fae40597b5098108339f5f95dbf72c5391605aa2dd64cc475b",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Treno",
+  "wordIds": [
+    1017
+  ],
+  "audioPath": "/audio/google/it/3d4f4dfb71dad0fae40597b5098108339f5f95dbf72c5391605aa2dd64cc475b.mp3",
+  "sha256": "a6007c25c2087da763b54a3c182ead005ac4eb6bf8015e2e09c24c137f20f7b7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:40.854Z"
+}

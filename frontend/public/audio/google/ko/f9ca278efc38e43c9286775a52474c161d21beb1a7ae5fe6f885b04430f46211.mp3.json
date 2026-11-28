@@ -1,0 +1,16 @@
+{
+  "key": "f9ca278efc38e43c9286775a52474c161d21beb1a7ae5fe6f885b04430f46211",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "의자",
+  "wordIds": [
+    242
+  ],
+  "audioPath": "/audio/google/ko/f9ca278efc38e43c9286775a52474c161d21beb1a7ae5fe6f885b04430f46211.mp3",
+  "sha256": "ce16d2b772de42f4faea19c837f184cb8feb43302278241136502d161f37f86d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:50.830Z"
+}

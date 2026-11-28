@@ -1,0 +1,16 @@
+{
+  "key": "c7bd60ed566e5da6e18b4cc3416763cf074743b3becf6caf17d4dc3e2fc95516",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Ripeta, per favore",
+  "wordIds": [
+    1044
+  ],
+  "audioPath": "/audio/google/it/c7bd60ed566e5da6e18b4cc3416763cf074743b3becf6caf17d4dc3e2fc95516.mp3",
+  "sha256": "65294bd49bfd0242d6e19f080b3d5eacc1434fa29d9fa73b0d7ec9f84c4ec3bd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:50.808Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "6182e6eaeb2ed86a926db2cf15eac58ac8e1574e698e22a7aecf7d4c16af9273",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "银行",
+  "wordIds": [
+    408
+  ],
+  "audioPath": "/audio/google/zh/6182e6eaeb2ed86a926db2cf15eac58ac8e1574e698e22a7aecf7d4c16af9273.mp3",
+  "sha256": "18e6acc081adc6faa05d1de41ece346d2ece77f40bc408a9d52861850d1397b9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:44.609Z"
+}

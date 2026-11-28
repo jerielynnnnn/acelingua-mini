@@ -1,0 +1,16 @@
+{
+  "key": "65e04715c148d792be6560df807fe71bffb985c6ee86ecc78e37fad17b2dbafd",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สีชมพู",
+  "wordIds": [
+    523
+  ],
+  "audioPath": "/audio/google/th/65e04715c148d792be6560df807fe71bffb985c6ee86ecc78e37fad17b2dbafd.mp3",
+  "sha256": "e44b5d33f863eac144a30468f21cb3dbd36023b42f9b29b6ba5c61f7b845700f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:33.351Z"
+}

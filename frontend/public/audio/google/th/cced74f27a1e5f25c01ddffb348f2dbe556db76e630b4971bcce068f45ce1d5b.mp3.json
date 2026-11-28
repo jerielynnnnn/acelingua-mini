@@ -1,0 +1,16 @@
+{
+  "key": "cced74f27a1e5f25c01ddffb348f2dbe556db76e630b4971bcce068f45ce1d5b",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กระเป๋าเดินทางของฉัน",
+  "wordIds": [
+    602
+  ],
+  "audioPath": "/audio/google/th/cced74f27a1e5f25c01ddffb348f2dbe556db76e630b4971bcce068f45ce1d5b.mp3",
+  "sha256": "5eded59bc708b8f87870cbc35cdd85b0f9bf56a3b721984f9f0fdba8cbab40f2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:08.363Z"
+}

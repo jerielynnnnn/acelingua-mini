@@ -1,0 +1,16 @@
+{
+  "key": "096577405068271cc63baad47bba274d1e4e771ed77d0c3b8394d5f3798ce872",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Entiendo",
+  "wordIds": [
+    1192
+  ],
+  "audioPath": "/audio/google/es/096577405068271cc63baad47bba274d1e4e771ed77d0c3b8394d5f3798ce872.mp3",
+  "sha256": "a5d64bf117ae9f306b86ae5316471d50e8f3bf00c2feb4907310de722e982f83",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:45.197Z"
+}

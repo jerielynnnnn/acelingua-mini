@@ -1,0 +1,16 @@
+{
+  "key": "35d0641ee6f4d6fb8af5936ff7625c269cc6a378a8b4d7f76ad54e6f4bfc662b",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Buch",
+  "wordIds": [
+    836
+  ],
+  "audioPath": "/audio/google/de/35d0641ee6f4d6fb8af5936ff7625c269cc6a378a8b4d7f76ad54e6f4bfc662b.mp3",
+  "sha256": "efbfaf3112f1274d8a5624a726f07793c21fd54c4ec46a127fb0b4dd82b09129",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:31.941Z"
+}

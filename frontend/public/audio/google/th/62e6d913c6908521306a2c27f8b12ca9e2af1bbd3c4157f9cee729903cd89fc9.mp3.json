@@ -1,0 +1,16 @@
+{
+  "key": "62e6d913c6908521306a2c27f8b12ca9e2af1bbd3c4157f9cee729903cd89fc9",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สถานี",
+  "wordIds": [
+    561
+  ],
+  "audioPath": "/audio/google/th/62e6d913c6908521306a2c27f8b12ca9e2af1bbd3c4157f9cee729903cd89fc9.mp3",
+  "sha256": "fad4df38324ff7c108f64db8d0678988e2ced9b03aebdf2f17c5b00dd6bab933",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:50.400Z"
+}

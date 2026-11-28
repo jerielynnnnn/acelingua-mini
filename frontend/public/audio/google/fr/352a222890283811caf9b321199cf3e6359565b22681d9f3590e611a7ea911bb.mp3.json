@@ -1,0 +1,16 @@
+{
+  "key": "352a222890283811caf9b321199cf3e6359565b22681d9f3590e611a7ea911bb",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Quand ?",
+  "wordIds": [
+    738
+  ],
+  "audioPath": "/audio/google/fr/352a222890283811caf9b321199cf3e6359565b22681d9f3590e611a7ea911bb.mp3",
+  "sha256": "0651a16fc1e242ac8f5faf27d476e0d6b2053a9f2c4d4f0ca68325bd20468022",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:59.545Z"
+}

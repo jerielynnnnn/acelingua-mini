@@ -1,0 +1,16 @@
+{
+  "key": "3d18302bff70847023fb2cbbc18349bda053d44d949cdb5fde9141c47cd6e5fe",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Arrêt de bus",
+  "wordIds": [
+    725
+  ],
+  "audioPath": "/audio/google/fr/3d18302bff70847023fb2cbbc18349bda053d44d949cdb5fde9141c47cd6e5fe.mp3",
+  "sha256": "81742d8b4188388c2ea5446727f9f64e5aa6c7eb552747e614b224d4a1fffbc8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:54.664Z"
+}

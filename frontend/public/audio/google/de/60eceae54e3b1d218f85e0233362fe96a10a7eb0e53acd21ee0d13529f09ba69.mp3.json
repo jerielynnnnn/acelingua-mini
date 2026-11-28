@@ -1,0 +1,16 @@
+{
+  "key": "60eceae54e3b1d218f85e0233362fe96a10a7eb0e53acd21ee0d13529f09ba69",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Drei",
+  "wordIds": [
+    788
+  ],
+  "audioPath": "/audio/google/de/60eceae54e3b1d218f85e0233362fe96a10a7eb0e53acd21ee0d13529f09ba69.mp3",
+  "sha256": "5f064af60ea26a81456ad3b4b2cdfec4e27500ba7f501bbef82694e824486991",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:10.879Z"
+}

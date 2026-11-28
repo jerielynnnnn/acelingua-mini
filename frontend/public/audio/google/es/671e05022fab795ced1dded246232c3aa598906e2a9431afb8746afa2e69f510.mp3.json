@@ -1,0 +1,16 @@
+{
+  "key": "671e05022fab795ced1dded246232c3aa598906e2a9431afb8746afa2e69f510",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Restaurante",
+  "wordIds": [
+    1159
+  ],
+  "audioPath": "/audio/google/es/671e05022fab795ced1dded246232c3aa598906e2a9431afb8746afa2e69f510.mp3",
+  "sha256": "a53e22f2d4e515b3e1b9772555ea4dcc94b5a1b0748cf80f4cebd0f330b5d3e8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:31.784Z"
+}

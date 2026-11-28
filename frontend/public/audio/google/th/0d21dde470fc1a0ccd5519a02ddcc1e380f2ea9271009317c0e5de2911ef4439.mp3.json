@@ -1,0 +1,16 @@
+{
+  "key": "0d21dde470fc1a0ccd5519a02ddcc1e380f2ea9271009317c0e5de2911ef4439",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เมื่อไร",
+  "wordIds": [
+    588
+  ],
+  "audioPath": "/audio/google/th/0d21dde470fc1a0ccd5519a02ddcc1e380f2ea9271009317c0e5de2911ef4439.mp3",
+  "sha256": "8b4cc50def57e14b9e3cfbf4c1a1b1d0f22d6bed1435bdace596396ded32867a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:02.465Z"
+}

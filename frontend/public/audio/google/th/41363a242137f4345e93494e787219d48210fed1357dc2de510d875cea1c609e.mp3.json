@@ -1,0 +1,16 @@
+{
+  "key": "41363a242137f4345e93494e787219d48210fed1357dc2de510d875cea1c609e",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ไม่มีปัญหา",
+  "wordIds": [
+    471
+  ],
+  "audioPath": "/audio/google/th/41363a242137f4345e93494e787219d48210fed1357dc2de510d875cea1c609e.mp3",
+  "sha256": "c880c43acc1fcba41716ba1c5420791c4f9a37bed4ecfb38740a09c3af255091",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:10.293Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "0369bf8c1662751ca2d6a75584c600f8fb9e99c3b35acde3f54ba741a7771ab6",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Barca",
+  "wordIds": [
+    1022
+  ],
+  "audioPath": "/audio/google/it/0369bf8c1662751ca2d6a75584c600f8fb9e99c3b35acde3f54ba741a7771ab6.mp3",
+  "sha256": "87706ae3b5fa4df31a676c90f8e1448d05b56103871ac83ee904e211437eced8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:43.040Z"
+}

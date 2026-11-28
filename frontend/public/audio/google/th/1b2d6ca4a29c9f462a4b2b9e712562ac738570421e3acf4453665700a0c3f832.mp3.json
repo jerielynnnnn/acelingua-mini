@@ -1,0 +1,16 @@
+{
+  "key": "1b2d6ca4a29c9f462a4b2b9e712562ac738570421e3acf4453665700a0c3f832",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เก้าอี้",
+  "wordIds": [
+    542
+  ],
+  "audioPath": "/audio/google/th/1b2d6ca4a29c9f462a4b2b9e712562ac738570421e3acf4453665700a0c3f832.mp3",
+  "sha256": "8a4ed9c795358568a3ce0e2f7c7ba11c6c9d79a7401fcea6da63335c30d74de7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:41.837Z"
+}

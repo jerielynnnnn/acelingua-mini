@@ -1,0 +1,16 @@
+{
+  "key": "4326937fa2b9a165f90d04f0c613030b5d41131a6575b7bf2ef5188ffbfb71a4",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Flugzeug",
+  "wordIds": [
+    871
+  ],
+  "audioPath": "/audio/google/de/4326937fa2b9a165f90d04f0c613030b5d41131a6575b7bf2ef5188ffbfb71a4.mp3",
+  "sha256": "8babf5a98d2c31e5ce081834d9d4389abc423e9641eb4da7280836168b012b74",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:47.749Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "c1490f33904a6548e38513d6de0ef6014c0e19cb97d388f571b334ed7c50229b",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Coche",
+  "wordIds": [
+    1170
+  ],
+  "audioPath": "/audio/google/es/c1490f33904a6548e38513d6de0ef6014c0e19cb97d388f571b334ed7c50229b.mp3",
+  "sha256": "28ecb40c0fc7fa3c6efe45ef9fc6d047a011120dd0b5ae54730254d7e7511a1d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:36.719Z"
+}

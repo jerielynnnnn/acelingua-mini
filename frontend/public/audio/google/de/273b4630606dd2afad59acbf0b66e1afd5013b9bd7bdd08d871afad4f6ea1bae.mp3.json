@@ -1,0 +1,16 @@
+{
+  "key": "273b4630606dd2afad59acbf0b66e1afd5013b9bd7bdd08d871afad4f6ea1bae",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Lila",
+  "wordIds": [
+    824
+  ],
+  "audioPath": "/audio/google/de/273b4630606dd2afad59acbf0b66e1afd5013b9bd7bdd08d871afad4f6ea1bae.mp3",
+  "sha256": "08e83d35fcf1f3a57ea36c654d6ac12ee035b084c3790e19f4595b346023222f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:27.019Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "1f8f4b916b055c2f88fb15d91d22da1d1d19b83ef4dbcf85966099982006dfbb",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เป็นผู้เริ่มต้น",
+  "wordIds": [
+    483
+  ],
+  "audioPath": "/audio/google/th/1f8f4b916b055c2f88fb15d91d22da1d1d19b83ef4dbcf85966099982006dfbb.mp3",
+  "sha256": "4191cee3e884d1cad9faf11bcd2dd981605bda6d7f7e1bd68f6b0c12c56a90c3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:15.676Z"
+}

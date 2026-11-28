@@ -1,0 +1,16 @@
+{
+  "key": "c029fdc3e147af233574d75d33a214f48aea32c9008a978a249bceeecee6454e",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Ami",
+  "wordIds": [
+    652
+  ],
+  "audioPath": "/audio/google/fr/c029fdc3e147af233574d75d33a214f48aea32c9008a978a249bceeecee6454e.mp3",
+  "sha256": "f239c4bdad408887b9808e7042e489faaaaeb189d93bebfaafc93133db1c27bd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:21.878Z"
+}

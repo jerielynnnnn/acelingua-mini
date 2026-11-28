@@ -1,0 +1,16 @@
+{
+  "key": "e0fbbcf1916e61075cd8df2bfa4ee6c560daaba453c2190cfb1d2f1cb5efe2df",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Huevo",
+  "wordIds": [
+    1112
+  ],
+  "audioPath": "/audio/google/es/e0fbbcf1916e61075cd8df2bfa4ee6c560daaba453c2190cfb1d2f1cb5efe2df.mp3",
+  "sha256": "df29e5547060b69f46107506926659029992ffc48def80a49af45601e5341b75",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:10.543Z"
+}

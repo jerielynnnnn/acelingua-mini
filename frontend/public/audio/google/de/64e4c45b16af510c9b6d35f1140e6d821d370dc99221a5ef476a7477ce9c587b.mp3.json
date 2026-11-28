@@ -1,0 +1,16 @@
+{
+  "key": "64e4c45b16af510c9b6d35f1140e6d821d370dc99221a5ef476a7477ce9c587b",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Wo ist es?",
+  "wordIds": [
+    887
+  ],
+  "audioPath": "/audio/google/de/64e4c45b16af510c9b6d35f1140e6d821d370dc99221a5ef476a7477ce9c587b.mp3",
+  "sha256": "5e5bd6bf4b8808a0791054a107883d8fb5c603d110b4dc7989361a7f8e474575",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:54.035Z"
+}

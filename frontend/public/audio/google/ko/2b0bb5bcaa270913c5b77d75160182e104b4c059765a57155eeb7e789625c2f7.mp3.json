@@ -1,0 +1,16 @@
+{
+  "key": "2b0bb5bcaa270913c5b77d75160182e104b4c059765a57155eeb7e789625c2f7",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "책",
+  "wordIds": [
+    236
+  ],
+  "audioPath": "/audio/google/ko/2b0bb5bcaa270913c5b77d75160182e104b4c059765a57155eeb7e789625c2f7.mp3",
+  "sha256": "674b083584a4724b62f85e6164a7828d7618fffc6e98080526fe82a811867555",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:49.970Z"
+}

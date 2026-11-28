@@ -1,0 +1,16 @@
+{
+  "key": "120eb35801c9905cb9ce7a593629eed69352d2321cd8a85b21eec6bfbd720d8d",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "救命",
+  "wordIds": [
+    446
+  ],
+  "audioPath": "/audio/google/zh/120eb35801c9905cb9ce7a593629eed69352d2321cd8a85b21eec6bfbd720d8d.mp3",
+  "sha256": "ee96f4fcc4ba68af9da7d4a1030ca1fe65f70d9c8001f334976539d7177a374e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:59.976Z"
+}

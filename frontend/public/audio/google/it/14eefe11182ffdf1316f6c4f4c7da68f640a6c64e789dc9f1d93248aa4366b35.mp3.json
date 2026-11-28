@@ -1,0 +1,16 @@
+{
+  "key": "14eefe11182ffdf1316f6c4f4c7da68f640a6c64e789dc9f1d93248aa4366b35",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Giovedì",
+  "wordIds": [
+    979
+  ],
+  "audioPath": "/audio/google/it/14eefe11182ffdf1316f6c4f4c7da68f640a6c64e789dc9f1d93248aa4366b35.mp3",
+  "sha256": "019b6f1edb66b9a26b0ac56ce51654eb15fa18906eb73367a659b77da01f8d9e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:23.743Z"
+}

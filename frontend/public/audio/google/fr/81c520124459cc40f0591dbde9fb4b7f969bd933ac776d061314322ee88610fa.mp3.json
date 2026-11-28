@@ -1,0 +1,16 @@
+{
+  "key": "81c520124459cc40f0591dbde9fb4b7f969bd933ac776d061314322ee88610fa",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Bateau",
+  "wordIds": [
+    722
+  ],
+  "audioPath": "/audio/google/fr/81c520124459cc40f0591dbde9fb4b7f969bd933ac776d061314322ee88610fa.mp3",
+  "sha256": "033c4e0e3d1e5545e304b39c1dbcd95fc2c703c292cee6543b06ad607e46faee",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:53.305Z"
+}

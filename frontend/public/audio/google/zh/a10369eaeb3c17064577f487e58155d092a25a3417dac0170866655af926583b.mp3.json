@@ -1,0 +1,16 @@
+{
+  "key": "a10369eaeb3c17064577f487e58155d092a25a3417dac0170866655af926583b",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "睡觉",
+  "wordIds": [
+    405
+  ],
+  "audioPath": "/audio/google/zh/a10369eaeb3c17064577f487e58155d092a25a3417dac0170866655af926583b.mp3",
+  "sha256": "c7e3f8612f27681de423a0e6730e1a04076298f3b0751ffd81022744fa31dd9f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:43.295Z"
+}

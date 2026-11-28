@@ -1,0 +1,16 @@
+{
+  "key": "327578cfedaa36ca661465c668c7588fa06f67dc1c9fd97846b8e6a7913ee8b7",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "自行车",
+  "wordIds": [
+    419
+  ],
+  "audioPath": "/audio/google/zh/327578cfedaa36ca661465c668c7588fa06f67dc1c9fd97846b8e6a7913ee8b7.mp3",
+  "sha256": "0a020e77c08c28bdfa46db2c184cbf38c2d6918acb9dfb7a5444431306ed3fcd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:49.559Z"
+}

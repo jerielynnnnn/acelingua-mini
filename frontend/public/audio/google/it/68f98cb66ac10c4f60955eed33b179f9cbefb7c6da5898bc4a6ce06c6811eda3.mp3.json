@@ -1,0 +1,16 @@
+{
+  "key": "68f98cb66ac10c4f60955eed33b179f9cbefb7c6da5898bc4a6ce06c6811eda3",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Verdure",
+  "wordIds": [
+    965
+  ],
+  "audioPath": "/audio/google/it/68f98cb66ac10c4f60955eed33b179f9cbefb7c6da5898bc4a6ce06c6811eda3.mp3",
+  "sha256": "faae25c1ead852038f696bdd8be3518aa40b820bfb3c32648ffae02f0e9281c9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:17.484Z"
+}

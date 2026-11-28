@@ -1,0 +1,16 @@
+{
+  "key": "58db7e292b571f882b092119ae0377e57a545c2ffb0af7cae506e68cc68c42de",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "일요일",
+  "wordIds": [
+    232
+  ],
+  "audioPath": "/audio/google/ko/58db7e292b571f882b092119ae0377e57a545c2ffb0af7cae506e68cc68c42de.mp3",
+  "sha256": "6d09a089019f1a3c3717db31cbc4dd31403dc5b59e7fd949d5031f44ca6e45b6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:49.655Z"
+}

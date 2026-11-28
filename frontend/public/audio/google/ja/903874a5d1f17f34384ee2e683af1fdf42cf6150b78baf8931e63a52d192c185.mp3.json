@@ -1,0 +1,16 @@
+{
+  "key": "903874a5d1f17f34384ee2e683af1fdf42cf6150b78baf8931e63a52d192c185",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "昨日",
+  "wordIds": [
+    85
+  ],
+  "audioPath": "/audio/google/ja/903874a5d1f17f34384ee2e683af1fdf42cf6150b78baf8931e63a52d192c185.mp3",
+  "sha256": "fb2c67281690461b668fec630cad4a983683a448991c973448da992f6e71a423",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:31.564Z"
+}

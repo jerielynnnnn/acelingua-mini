@@ -1,0 +1,16 @@
+{
+  "key": "22f32c69c3dcf2458af8a2fa91d350e82e57130cb058f7699d41de040be32d1b",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "วันจันทร์",
+  "wordIds": [
+    526
+  ],
+  "audioPath": "/audio/google/th/22f32c69c3dcf2458af8a2fa91d350e82e57130cb058f7699d41de040be32d1b.mp3",
+  "sha256": "548c2c648a55666fb54cfadf3c518616ed2c9be956144fb778a8c0f50fa220d1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:34.507Z"
+}

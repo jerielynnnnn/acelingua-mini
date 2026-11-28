@@ -1,0 +1,16 @@
+{
+  "key": "a4040713ef135101df9146705587e4fe9d5cbaa0454af3d3095faaf5d7649309",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Bis bald",
+  "wordIds": [
+    761
+  ],
+  "audioPath": "/audio/google/de/a4040713ef135101df9146705587e4fe9d5cbaa0454af3d3095faaf5d7649309.mp3",
+  "sha256": "5246f2ccb320b3604d91f10f9133bd69d62c33b7b2b342ee99496356d6f51fba",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:05.051Z"
+}

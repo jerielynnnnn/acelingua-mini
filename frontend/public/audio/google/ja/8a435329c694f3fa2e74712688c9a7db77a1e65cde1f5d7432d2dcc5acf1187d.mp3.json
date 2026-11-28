@@ -1,0 +1,16 @@
+{
+  "key": "8a435329c694f3fa2e74712688c9a7db77a1e65cde1f5d7432d2dcc5acf1187d",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "レストラン",
+  "wordIds": [
+    109
+  ],
+  "audioPath": "/audio/google/ja/8a435329c694f3fa2e74712688c9a7db77a1e65cde1f5d7432d2dcc5acf1187d.mp3",
+  "sha256": "81d0fbe8f40a44fcc3ba45441eaf628930fbc40c914dd3567b6f4a2c75e5c84b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:35.312Z"
+}

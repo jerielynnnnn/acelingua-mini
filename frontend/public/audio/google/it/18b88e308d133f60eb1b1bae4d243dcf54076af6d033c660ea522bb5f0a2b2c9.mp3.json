@@ -1,0 +1,16 @@
+{
+  "key": "18b88e308d133f60eb1b1bae4d243dcf54076af6d033c660ea522bb5f0a2b2c9",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Tavolo",
+  "wordIds": [
+    991
+  ],
+  "audioPath": "/audio/google/it/18b88e308d133f60eb1b1bae4d243dcf54076af6d033c660ea522bb5f0a2b2c9.mp3",
+  "sha256": "f6cde668284fd2fae00cfe687e592bb0a8f5112ce27cd997a90c2039bd2013b8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:29.166Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "8664991a87f5bd55d67d678cdb28e7c5c4622cfabba8c6823c37f78c67a2f251",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Thé",
+  "wordIds": [
+    657
+  ],
+  "audioPath": "/audio/google/fr/8664991a87f5bd55d67d678cdb28e7c5c4622cfabba8c6823c37f78c67a2f251.mp3",
+  "sha256": "811a2853e9f36b77fdef8cf334c3ffdbbec21c968c39b32d966651dc4ef389d7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:23.935Z"
+}

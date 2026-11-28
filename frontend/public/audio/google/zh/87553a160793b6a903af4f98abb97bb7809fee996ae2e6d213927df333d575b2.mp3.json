@@ -1,0 +1,16 @@
+{
+  "key": "87553a160793b6a903af4f98abb97bb7809fee996ae2e6d213927df333d575b2",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "请给我一张票",
+  "wordIds": [
+    453
+  ],
+  "audioPath": "/audio/google/zh/87553a160793b6a903af4f98abb97bb7809fee996ae2e6d213927df333d575b2.mp3",
+  "sha256": "7e59149028fa2e87370bc45ab81413d51c7d71722a005eaa1012d6535f642b81",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:02.269Z"
+}

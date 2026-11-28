@@ -1,0 +1,16 @@
+{
+  "key": "04d350bbbabfc9a5a7450e08b4a3b1466401b97d51e80f5fb2c6c8f4cc2cb7bc",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Penna",
+  "wordIds": [
+    987
+  ],
+  "audioPath": "/audio/google/it/04d350bbbabfc9a5a7450e08b4a3b1466401b97d51e80f5fb2c6c8f4cc2cb7bc.mp3",
+  "sha256": "75031e5e0a5ec3906da5c06b1651dcbc3dc229b5202579931fe61ff55e01c2dc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:27.312Z"
+}

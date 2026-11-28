@@ -1,0 +1,16 @@
+{
+  "key": "698ec22884e07e07b700ec3890506e1ab36db08ee19175fc2680a9aafe4a2732",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Verduras",
+  "wordIds": [
+    1115
+  ],
+  "audioPath": "/audio/google/es/698ec22884e07e07b700ec3890506e1ab36db08ee19175fc2680a9aafe4a2732.mp3",
+  "sha256": "f03fa0179375c1964081380f203a5e9e11311d9ba2ae02fe492bd7950ec90607",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:12.022Z"
+}

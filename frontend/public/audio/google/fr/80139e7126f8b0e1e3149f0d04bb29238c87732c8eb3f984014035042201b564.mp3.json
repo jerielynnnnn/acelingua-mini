@@ -1,0 +1,16 @@
+{
+  "key": "80139e7126f8b0e1e3149f0d04bb29238c87732c8eb3f984014035042201b564",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Stylo",
+  "wordIds": [
+    687
+  ],
+  "audioPath": "/audio/google/fr/80139e7126f8b0e1e3149f0d04bb29238c87732c8eb3f984014035042201b564.mp3",
+  "sha256": "71a613567b7448ff5080e017d946285e93098b44b26ce97e8409c1183e4d488a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:37.533Z"
+}

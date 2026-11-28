@@ -1,0 +1,16 @@
+{
+  "key": "70f40e8e62c3f3b0a20aa5e564b7bc95ec54ddb7943ef2ed3058a42269f078f4",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Mein Gepäck",
+  "wordIds": [
+    902
+  ],
+  "audioPath": "/audio/google/de/70f40e8e62c3f3b0a20aa5e564b7bc95ec54ddb7943ef2ed3058a42269f078f4.mp3",
+  "sha256": "3bc55c0f7bf41949812dcc3c657315bb38e3dbe1f96d60314933a683faeedbb4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:58.174Z"
+}

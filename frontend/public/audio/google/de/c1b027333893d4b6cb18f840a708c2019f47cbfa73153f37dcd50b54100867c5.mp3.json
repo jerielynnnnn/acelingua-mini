@@ -1,0 +1,16 @@
+{
+  "key": "c1b027333893d4b6cb18f840a708c2019f47cbfa73153f37dcd50b54100867c5",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Jüngere Schwester",
+  "wordIds": [
+    800
+  ],
+  "audioPath": "/audio/google/de/c1b027333893d4b6cb18f840a708c2019f47cbfa73153f37dcd50b54100867c5.mp3",
+  "sha256": "b62b83eeb86b30f6d8780fa6867a74aebf7a39a0014b981905af3e9277880db7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:16.353Z"
+}

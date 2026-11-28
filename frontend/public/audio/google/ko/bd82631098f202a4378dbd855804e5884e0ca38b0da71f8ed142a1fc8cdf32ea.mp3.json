@@ -1,0 +1,16 @@
+{
+  "key": "bd82631098f202a4378dbd855804e5884e0ca38b0da71f8ed142a1fc8cdf32ea",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "택시",
+  "wordIds": [
+    268
+  ],
+  "audioPath": "/audio/google/ko/bd82631098f202a4378dbd855804e5884e0ca38b0da71f8ed142a1fc8cdf32ea.mp3",
+  "sha256": "8f5a388930b20a49db90a509f651e51bea496f322991247f833a1aecd5268835",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:51.954Z"
+}

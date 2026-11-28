@@ -1,0 +1,16 @@
+{
+  "key": "bd2f72d316f76cd2188290cdcfe5e355232c220599300250a87df57c0a9d677d",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "¿Cómo?",
+  "wordIds": [
+    1191
+  ],
+  "audioPath": "/audio/google/es/bd2f72d316f76cd2188290cdcfe5e355232c220599300250a87df57c0a9d677d.mp3",
+  "sha256": "7fb4f2894a9488ab9272f590c0393994bc01e87f05028f7f4ebec9e144da5128",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:44.830Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "3be816d509e5503cad18152246763e64f972626d7ca2b47126dfeeed3ce13eae",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Barco",
+  "wordIds": [
+    1172
+  ],
+  "audioPath": "/audio/google/es/3be816d509e5503cad18152246763e64f972626d7ca2b47126dfeeed3ce13eae.mp3",
+  "sha256": "d85c695b5ad8be7de06103ccaa7c1787f0e9b2efbfa691343eba5e7a714e6bc5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:37.571Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "33c0713db2b85499634e7233de89c88b7d612bf7316a38a4e541e6a9d3ea2ab4",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "営業していません",
+  "wordIds": [
+    135
+  ],
+  "audioPath": "/audio/google/ja/33c0713db2b85499634e7233de89c88b7d612bf7316a38a4e541e6a9d3ea2ab4.mp3",
+  "sha256": "e521c4ec00129296b057c98cdc3d07f425bbf6f94817ab2e65c993da6ec356aa",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:38.676Z"
+}

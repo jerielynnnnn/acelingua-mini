@@ -1,0 +1,16 @@
+{
+  "key": "bdd03e00a294c2d04559be24fe399006b9c6798dc78ffbf3d90eff19e8114b91",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "여동생",
+  "wordIds": [
+    200
+  ],
+  "audioPath": "/audio/google/ko/bdd03e00a294c2d04559be24fe399006b9c6798dc78ffbf3d90eff19e8114b91.mp3",
+  "sha256": "9f932b29f6b21f630e1cf03d14a9f074c9a11d0833d9cf50bec4b69190b8d865",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:45.086Z"
+}

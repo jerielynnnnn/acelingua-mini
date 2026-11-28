@@ -1,0 +1,16 @@
+{
+  "key": "c653234dd3d7d54996602358e9439ac76afd5cb923d935437af9d48010451cce",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "幸会",
+  "wordIds": [
+    315
+  ],
+  "audioPath": "/audio/google/zh/c653234dd3d7d54996602358e9439ac76afd5cb923d935437af9d48010451cce.mp3",
+  "sha256": "f0dc6ae09c3403ad74480f2a0e71e0376a9656a0b33fca114268e96f0233b46d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:07.343Z"
+}

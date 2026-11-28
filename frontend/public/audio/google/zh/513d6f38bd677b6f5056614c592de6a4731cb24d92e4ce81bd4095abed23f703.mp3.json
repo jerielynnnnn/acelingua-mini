@@ -1,0 +1,16 @@
+{
+  "key": "513d6f38bd677b6f5056614c592de6a4731cb24d92e4ce81bd4095abed23f703",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "酒店在哪里",
+  "wordIds": [
+    449
+  ],
+  "audioPath": "/audio/google/zh/513d6f38bd677b6f5056614c592de6a4731cb24d92e4ce81bd4095abed23f703.mp3",
+  "sha256": "5c363fcd99e9ce39c69bc5ecf7fa862c6a54a91459bd4810bef7e81ec6836ef9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:00.918Z"
+}

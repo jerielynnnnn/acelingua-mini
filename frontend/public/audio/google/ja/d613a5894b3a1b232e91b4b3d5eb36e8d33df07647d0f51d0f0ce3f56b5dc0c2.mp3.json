@@ -1,0 +1,16 @@
+{
+  "key": "d613a5894b3a1b232e91b4b3d5eb36e8d33df07647d0f51d0f0ce3f56b5dc0c2",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "自転車",
+  "wordIds": [
+    119
+  ],
+  "audioPath": "/audio/google/ja/d613a5894b3a1b232e91b4b3d5eb36e8d33df07647d0f51d0f0ce3f56b5dc0c2.mp3",
+  "sha256": "c735effea8e16b38de84c63c9d898faebb4d41dcacba5aaf9081cc9ea1a58af5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.531Z"
+}

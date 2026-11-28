@@ -1,0 +1,16 @@
+{
+  "key": "c5e5f4dd3d8e451875992f18ce142a6b0bb85c10f02610f0c01e3b1c39794758",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sono un principiante",
+  "wordIds": [
+    933
+  ],
+  "audioPath": "/audio/google/it/c5e5f4dd3d8e451875992f18ce142a6b0bb85c10f02610f0c01e3b1c39794758.mp3",
+  "sha256": "1ee0dd79066b85c94b99c524ba5d798918edd8828919b43cce2e2ea281160b28",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:03.565Z"
+}

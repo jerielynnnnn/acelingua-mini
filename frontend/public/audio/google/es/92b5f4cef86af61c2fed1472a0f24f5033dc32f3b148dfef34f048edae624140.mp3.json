@@ -1,0 +1,16 @@
+{
+  "key": "92b5f4cef86af61c2fed1472a0f24f5033dc32f3b148dfef34f048edae624140",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "¿Cuándo?",
+  "wordIds": [
+    1188
+  ],
+  "audioPath": "/audio/google/es/92b5f4cef86af61c2fed1472a0f24f5033dc32f3b148dfef34f048edae624140.mp3",
+  "sha256": "6744f9d97b338d46bac42cef2cd151cf26ee7bf09501250bfcf76a798a9aab2d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:43.837Z"
+}

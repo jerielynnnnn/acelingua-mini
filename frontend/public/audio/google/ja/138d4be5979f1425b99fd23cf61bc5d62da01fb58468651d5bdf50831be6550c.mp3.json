@@ -1,0 +1,16 @@
+{
+  "key": "138d4be5979f1425b99fd23cf61bc5d62da01fb58468651d5bdf50831be6550c",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "姉",
+  "wordIds": [
+    48
+  ],
+  "audioPath": "/audio/google/ja/138d4be5979f1425b99fd23cf61bc5d62da01fb58468651d5bdf50831be6550c.mp3",
+  "sha256": "2aeec780f19339e536c7701351f73368b59b2ad881d7a05922190fae347d345b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:26.794Z"
+}

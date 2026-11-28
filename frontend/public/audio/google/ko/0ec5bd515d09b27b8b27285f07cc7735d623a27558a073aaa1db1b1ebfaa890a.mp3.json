@@ -1,0 +1,16 @@
+{
+  "key": "0ec5bd515d09b27b8b27285f07cc7735d623a27558a073aaa1db1b1ebfaa890a",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "마시다",
+  "wordIds": [
+    247
+  ],
+  "audioPath": "/audio/google/ko/0ec5bd515d09b27b8b27285f07cc7735d623a27558a073aaa1db1b1ebfaa890a.mp3",
+  "sha256": "cff22a5fef7bd49a204fa94b2ad8851694ee1a3eeab23d81842042e9b000a90a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:51.748Z"
+}

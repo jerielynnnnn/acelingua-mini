@@ -1,0 +1,16 @@
+{
+  "key": "088ffdc1651abbf915f5f20e26758717cb5202076276f4e7f00f248a01247011",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "커피",
+  "wordIds": [
+    208
+  ],
+  "audioPath": "/audio/google/ko/088ffdc1651abbf915f5f20e26758717cb5202076276f4e7f00f248a01247011.mp3",
+  "sha256": "501cf6db3bed2215824f961367ec3cca19aaded62d0d535c2d9fefcbc9a80bf2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:46.218Z"
+}

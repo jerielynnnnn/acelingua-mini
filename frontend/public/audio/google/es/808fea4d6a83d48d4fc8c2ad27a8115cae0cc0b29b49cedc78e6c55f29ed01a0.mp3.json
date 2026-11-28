@@ -1,0 +1,16 @@
+{
+  "key": "808fea4d6a83d48d4fc8c2ad27a8115cae0cc0b29b49cedc78e6c55f29ed01a0",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Cuaderno",
+  "wordIds": [
+    1138
+  ],
+  "audioPath": "/audio/google/es/808fea4d6a83d48d4fc8c2ad27a8115cae0cc0b29b49cedc78e6c55f29ed01a0.mp3",
+  "sha256": "16e1bb27be7549b6400ad5fd19eb89a7db46367b180595005b305aa1a466d058",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:22.250Z"
+}

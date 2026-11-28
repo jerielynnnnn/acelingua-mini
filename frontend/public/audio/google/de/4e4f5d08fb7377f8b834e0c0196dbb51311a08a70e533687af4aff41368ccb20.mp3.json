@@ -1,0 +1,16 @@
+{
+  "key": "4e4f5d08fb7377f8b834e0c0196dbb51311a08a70e533687af4aff41368ccb20",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Kommen",
+  "wordIds": [
+    853
+  ],
+  "audioPath": "/audio/google/de/4e4f5d08fb7377f8b834e0c0196dbb51311a08a70e533687af4aff41368ccb20.mp3",
+  "sha256": "6c9eccb83d90346e411ee66e9a3da6def577869455e35fc02d57caa0ae069a3f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:39.614Z"
+}

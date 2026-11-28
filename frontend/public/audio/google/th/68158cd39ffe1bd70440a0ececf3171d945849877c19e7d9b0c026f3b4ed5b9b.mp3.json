@@ -1,0 +1,16 @@
+{
+  "key": "68158cd39ffe1bd70440a0ececf3171d945849877c19e7d9b0c026f3b4ed5b9b",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "หวัดดี",
+  "wordIds": [
+    458
+  ],
+  "audioPath": "/audio/google/th/68158cd39ffe1bd70440a0ececf3171d945849877c19e7d9b0c026f3b4ed5b9b.mp3",
+  "sha256": "4c6b6343e83b0ad7bec4e63eff54cdbeccb8db6bc21d8e8a61e0b40ca3540175",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:04.473Z"
+}

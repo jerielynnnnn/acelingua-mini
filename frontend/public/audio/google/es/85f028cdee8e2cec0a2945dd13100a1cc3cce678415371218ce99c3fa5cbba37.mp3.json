@@ -1,0 +1,16 @@
+{
+  "key": "85f028cdee8e2cec0a2945dd13100a1cc3cce678415371218ce99c3fa5cbba37",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Abierto",
+  "wordIds": [
+    1184
+  ],
+  "audioPath": "/audio/google/es/85f028cdee8e2cec0a2945dd13100a1cc3cce678415371218ce99c3fa5cbba37.mp3",
+  "sha256": "6eb34159e375c25f53aa61acd25e5c61930488d62f8af1414e080dc03bdee30d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:42.441Z"
+}

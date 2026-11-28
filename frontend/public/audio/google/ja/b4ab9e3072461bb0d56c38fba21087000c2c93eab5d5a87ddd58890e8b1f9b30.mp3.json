@@ -1,0 +1,16 @@
+{
+  "key": "b4ab9e3072461bb0d56c38fba21087000c2c93eab5d5a87ddd58890e8b1f9b30",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "四",
+  "wordIds": [
+    39
+  ],
+  "audioPath": "/audio/google/ja/b4ab9e3072461bb0d56c38fba21087000c2c93eab5d5a87ddd58890e8b1f9b30.mp3",
+  "sha256": "482c22cd460f895dd302f09cf6612738e2679b914802a030ef4856efdb077fcd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:25.549Z"
+}

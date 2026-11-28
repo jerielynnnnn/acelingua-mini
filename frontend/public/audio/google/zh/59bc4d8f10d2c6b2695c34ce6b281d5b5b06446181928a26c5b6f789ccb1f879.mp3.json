@@ -1,0 +1,16 @@
+{
+  "key": "59bc4d8f10d2c6b2695c34ce6b281d5b5b06446181928a26c5b6f789ccb1f879",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "钥匙",
+  "wordIds": [
+    393
+  ],
+  "audioPath": "/audio/google/zh/59bc4d8f10d2c6b2695c34ce6b281d5b5b06446181928a26c5b6f789ccb1f879.mp3",
+  "sha256": "b79fd1682e770392b6a77d8d7ee4c8dfd9ab9c771655446acc20981ba883b1bd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:37.806Z"
+}

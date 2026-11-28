@@ -1,0 +1,16 @@
+{
+  "key": "0d4813fd76b1f89e2a7781ef4d1ab51f603224492ebaa827c3ebd3194973e718",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Padre",
+  "wordIds": [
+    1097
+  ],
+  "audioPath": "/audio/google/es/0d4813fd76b1f89e2a7781ef4d1ab51f603224492ebaa827c3ebd3194973e718.mp3",
+  "sha256": "90601b80f1f533e64a337d32c551539d117e1c2738a9d17c4f8c09eb8888dd49",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:03.866Z"
+}

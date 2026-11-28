@@ -1,0 +1,16 @@
+{
+  "key": "c3dec27ffc13fa1d92ecab97332c0e33a21be7c3bf13f5f604fc4f5564e2646e",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "โต๊ะ",
+  "wordIds": [
+    541
+  ],
+  "audioPath": "/audio/google/th/c3dec27ffc13fa1d92ecab97332c0e33a21be7c3bf13f5f604fc4f5564e2646e.mp3",
+  "sha256": "13e935f828d90ae2d4056fc4e1d9a7f89462f572c5dfd8d1cf897356e73a7d80",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:41.236Z"
+}

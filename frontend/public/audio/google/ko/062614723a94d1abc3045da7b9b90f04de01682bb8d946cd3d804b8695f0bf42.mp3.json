@@ -1,0 +1,16 @@
+{
+  "key": "062614723a94d1abc3045da7b9b90f04de01682bb8d946cd3d804b8695f0bf42",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "자전거",
+  "wordIds": [
+    269
+  ],
+  "audioPath": "/audio/google/ko/062614723a94d1abc3045da7b9b90f04de01682bb8d946cd3d804b8695f0bf42.mp3",
+  "sha256": "b3cb1edb4a6c0184a89b6f98d2a93aec9c5bf955a09783029f0f8a007e9380ab",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:52.385Z"
+}

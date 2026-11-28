@@ -1,0 +1,16 @@
+{
+  "key": "e04decc64db2f7aa8f8af54470b06277507f5aa0dd863dff61a2c5edc0dd4278",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Martes",
+  "wordIds": [
+    1127
+  ],
+  "audioPath": "/audio/google/es/e04decc64db2f7aa8f8af54470b06277507f5aa0dd863dff61a2c5edc0dd4278.mp3",
+  "sha256": "782f67c5de77ca64ba779d2b0e2895a084ab3faca6abfb8771c21ca8833c2901",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:17.375Z"
+}

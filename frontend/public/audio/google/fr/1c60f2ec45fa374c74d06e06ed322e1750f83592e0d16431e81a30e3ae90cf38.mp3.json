@@ -1,0 +1,16 @@
+{
+  "key": "1c60f2ec45fa374c74d06e06ed322e1750f83592e0d16431e81a30e3ae90cf38",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Pomme",
+  "wordIds": [
+    664
+  ],
+  "audioPath": "/audio/google/fr/1c60f2ec45fa374c74d06e06ed322e1750f83592e0d16431e81a30e3ae90cf38.mp3",
+  "sha256": "fbd7585eb7f27c40b2501a2735918bcafee40fb8806576030119f9611deb36ed",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:27.196Z"
+}

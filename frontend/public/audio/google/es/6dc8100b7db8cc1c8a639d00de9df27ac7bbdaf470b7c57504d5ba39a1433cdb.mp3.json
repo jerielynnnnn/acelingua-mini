@@ -1,0 +1,16 @@
+{
+  "key": "6dc8100b7db8cc1c8a639d00de9df27ac7bbdaf470b7c57504d5ba39a1433cdb",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Encantado de conocerle",
+  "wordIds": [
+    1065
+  ],
+  "audioPath": "/audio/google/es/6dc8100b7db8cc1c8a639d00de9df27ac7bbdaf470b7c57504d5ba39a1433cdb.mp3",
+  "sha256": "71b52431b235f341e3604903125c291c88be94249556a091835bdd3f3c31dc3c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:54.473Z"
+}

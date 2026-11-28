@@ -1,0 +1,16 @@
+{
+  "key": "5bd2f249de536774b612d5d5e94981f77dc8f33f012be2232f57042fa2086e4e",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "星期六",
+  "wordIds": [
+    381
+  ],
+  "audioPath": "/audio/google/zh/5bd2f249de536774b612d5d5e94981f77dc8f33f012be2232f57042fa2086e4e.mp3",
+  "sha256": "14fc5bbd402a782363b8034197ecbdaa1eea7e32611833bdfb9e01f35ca71b5d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:32.437Z"
+}

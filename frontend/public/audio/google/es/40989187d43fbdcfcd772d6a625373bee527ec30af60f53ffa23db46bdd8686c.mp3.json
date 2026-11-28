@@ -1,0 +1,16 @@
+{
+  "key": "40989187d43fbdcfcd772d6a625373bee527ec30af60f53ffa23db46bdd8686c",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Baño",
+  "wordIds": [
+    1160
+  ],
+  "audioPath": "/audio/google/es/40989187d43fbdcfcd772d6a625373bee527ec30af60f53ffa23db46bdd8686c.mp3",
+  "sha256": "48c8a9044c4bc1a9045c93498b70033d149bbbd814ab7f47189e84547f4254c1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:32.194Z"
+}

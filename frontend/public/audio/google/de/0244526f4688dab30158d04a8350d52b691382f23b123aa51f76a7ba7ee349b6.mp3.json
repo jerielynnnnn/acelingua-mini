@@ -1,0 +1,16 @@
+{
+  "key": "0244526f4688dab30158d04a8350d52b691382f23b123aa51f76a7ba7ee349b6",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Schlafen",
+  "wordIds": [
+    855
+  ],
+  "audioPath": "/audio/google/de/0244526f4688dab30158d04a8350d52b691382f23b123aa51f76a7ba7ee349b6.mp3",
+  "sha256": "b1c2da77bb8bca5248555228493f4f1f673fd4fe89cb1fa14dd2c6013a13fc46",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:40.518Z"
+}

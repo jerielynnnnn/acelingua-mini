@@ -1,0 +1,16 @@
+{
+  "key": "6b6f5589d48c088fa93079db169b73f89cb339664b1b4271eaf5d09d82fd61a2",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Caro",
+  "wordIds": [
+    1180
+  ],
+  "audioPath": "/audio/google/es/6b6f5589d48c088fa93079db169b73f89cb339664b1b4271eaf5d09d82fd61a2.mp3",
+  "sha256": "6fbdde3c9ed9b2932cb85753856d1d9578735aec2dbbc38b2e318b0ecfeae786",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:40.621Z"
+}

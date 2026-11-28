@@ -1,0 +1,16 @@
+{
+  "key": "d14c555a776d039c7b77b0635c117307ce1fdeb0d66d8c1ddddc78135f7117af",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Dov'è?",
+  "wordIds": [
+    1037
+  ],
+  "audioPath": "/audio/google/it/d14c555a776d039c7b77b0635c117307ce1fdeb0d66d8c1ddddc78135f7117af.mp3",
+  "sha256": "3e29839281915586c3be0705f5599c8a423ccb99979acdc36e0383a7fb91ba34",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:48.590Z"
+}

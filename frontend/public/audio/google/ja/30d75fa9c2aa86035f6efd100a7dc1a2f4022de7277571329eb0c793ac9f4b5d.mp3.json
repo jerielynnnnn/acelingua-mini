@@ -1,0 +1,16 @@
+{
+  "key": "30d75fa9c2aa86035f6efd100a7dc1a2f4022de7277571329eb0c793ac9f4b5d",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "食べる",
+  "wordIds": [
+    96
+  ],
+  "audioPath": "/audio/google/ja/30d75fa9c2aa86035f6efd100a7dc1a2f4022de7277571329eb0c793ac9f4b5d.mp3",
+  "sha256": "e42d11d07144f365c274f57674a6e3f20160c1fac0f60ff90451f253f04c2e17",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:33.130Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b2fae6ac8de62142a86d323f5fabaa9b66b7ba883ebdf63f3817a12a6b7c3497",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "저는 필리핀에서 왔어요",
+  "wordIds": [
+    180
+  ],
+  "audioPath": "/audio/google/ko/b2fae6ac8de62142a86d323f5fabaa9b66b7ba883ebdf63f3817a12a6b7c3497.mp3",
+  "sha256": "6dc87f5a2c29b138f9e3b26b7a7f12b54325e589816d8f5c80d95a851dc5f8a3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:41.968Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "ca3ccac33ae8de9a94b0fdd08d2618c66e002dbcc96a2745e7e2f4a37c0eaf17",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ประตู",
+  "wordIds": [
+    544
+  ],
+  "audioPath": "/audio/google/th/ca3ccac33ae8de9a94b0fdd08d2618c66e002dbcc96a2745e7e2f4a37c0eaf17.mp3",
+  "sha256": "32d2a89ebb846737d5a02bb64df9aa4f23076b04d52246900d4ecec96d50fa4d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:42.711Z"
+}

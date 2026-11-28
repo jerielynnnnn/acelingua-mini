@@ -1,0 +1,16 @@
+{
+  "key": "8f4a98311e6be8691408e4a94215a2686d5a0b90b0c60e23706b86977a5c54ab",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Ir",
+  "wordIds": [
+    1152
+  ],
+  "audioPath": "/audio/google/es/8f4a98311e6be8691408e4a94215a2686d5a0b90b0c60e23706b86977a5c54ab.mp3",
+  "sha256": "2c62a5277c66159b0cb049d8d33bac5a7ec1359e12b4d6455e1e9b824c9813d8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:28.537Z"
+}

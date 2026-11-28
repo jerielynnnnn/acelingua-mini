@@ -1,0 +1,16 @@
+{
+  "key": "93e83eb0bf1d2677cf3db1e19bf5b5ba6aef2971a7d9bb4e6df5c448751d80a2",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "窓",
+  "wordIds": [
+    95
+  ],
+  "audioPath": "/audio/google/ja/93e83eb0bf1d2677cf3db1e19bf5b5ba6aef2971a7d9bb4e6df5c448751d80a2.mp3",
+  "sha256": "43fb6f7bd724077950c10da41d8819aeace80c7e203df796bac4f7688dedb045",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:33.139Z"
+}

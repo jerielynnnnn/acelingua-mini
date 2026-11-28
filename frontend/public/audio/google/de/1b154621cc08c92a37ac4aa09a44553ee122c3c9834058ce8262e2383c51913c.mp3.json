@@ -1,0 +1,16 @@
+{
+  "key": "1b154621cc08c92a37ac4aa09a44553ee122c3c9834058ce8262e2383c51913c",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Geöffnet",
+  "wordIds": [
+    884
+  ],
+  "audioPath": "/audio/google/de/1b154621cc08c92a37ac4aa09a44553ee122c3c9834058ce8262e2383c51913c.mp3",
+  "sha256": "7b8e1e3123cba9ce2deee7e76e6a625882561474c5f177dc462be58e81026433",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:53.164Z"
+}

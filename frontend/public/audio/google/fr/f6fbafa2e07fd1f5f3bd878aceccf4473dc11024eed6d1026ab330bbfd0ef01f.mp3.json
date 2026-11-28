@@ -1,0 +1,16 @@
+{
+  "key": "f6fbafa2e07fd1f5f3bd878aceccf4473dc11024eed6d1026ab330bbfd0ef01f",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Je suis étudiant",
+  "wordIds": [
+    628
+  ],
+  "audioPath": "/audio/google/fr/f6fbafa2e07fd1f5f3bd878aceccf4473dc11024eed6d1026ab330bbfd0ef01f.mp3",
+  "sha256": "a1d9050dd2cd81c45dbf1c7ed03735afc8564e5ef662496e4e4d5c4bd1db2dd7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:12.832Z"
+}

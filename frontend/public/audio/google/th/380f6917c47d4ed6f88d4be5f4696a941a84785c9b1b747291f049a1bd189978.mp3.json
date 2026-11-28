@@ -1,0 +1,16 @@
+{
+  "key": "380f6917c47d4ed6f88d4be5f4696a941a84785c9b1b747291f049a1bd189978",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กำลังเรียนภาษาไทย",
+  "wordIds": [
+    482
+  ],
+  "audioPath": "/audio/google/th/380f6917c47d4ed6f88d4be5f4696a941a84785c9b1b747291f049a1bd189978.mp3",
+  "sha256": "11f61b09b05edf26f2583f5bc432968228a9fb1498f5929bad509eee8eea392c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:15.291Z"
+}

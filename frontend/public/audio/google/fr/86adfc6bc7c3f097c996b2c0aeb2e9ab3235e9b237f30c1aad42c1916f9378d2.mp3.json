@@ -1,0 +1,16 @@
+{
+  "key": "86adfc6bc7c3f097c996b2c0aeb2e9ab3235e9b237f30c1aad42c1916f9378d2",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Je suis débutant",
+  "wordIds": [
+    633
+  ],
+  "audioPath": "/audio/google/fr/86adfc6bc7c3f097c996b2c0aeb2e9ab3235e9b237f30c1aad42c1916f9378d2.mp3",
+  "sha256": "b656f4263fdbf7eeefe4305f6dff5478d188455a5151b334016391a6f3e76a14",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:14.185Z"
+}

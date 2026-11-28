@@ -1,0 +1,16 @@
+{
+  "key": "1924be3c75de33ce2ac9ccb63ba88dca75cc6c1a5b52db399df2ad88cc5491af",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Mesa",
+  "wordIds": [
+    1141
+  ],
+  "audioPath": "/audio/google/es/1924be3c75de33ce2ac9ccb63ba88dca75cc6c1a5b52db399df2ad88cc5491af.mp3",
+  "sha256": "55d3e08ef4bf0a3e250490b0e3d2d2cff1d9ee84ad47d1e2ffe3ba9f7c99da32",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:23.548Z"
+}

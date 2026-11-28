@@ -1,0 +1,16 @@
+{
+  "key": "a091efe6c257f1a00683fdfa6085b98584a10c8cc6c5efe5ceea4bb74b52d4d4",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "安い",
+  "wordIds": [
+    131
+  ],
+  "audioPath": "/audio/google/ja/a091efe6c257f1a00683fdfa6085b98584a10c8cc6c5efe5ceea4bb74b52d4d4.mp3",
+  "sha256": "2a6e1aab5e0d8171cb52047a62c936c8c8360d0dede0b4f79e330a69a0c10fb0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:37.781Z"
+}

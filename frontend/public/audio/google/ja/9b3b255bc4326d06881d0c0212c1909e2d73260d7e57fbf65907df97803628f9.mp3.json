@@ -1,0 +1,16 @@
+{
+  "key": "9b3b255bc4326d06881d0c0212c1909e2d73260d7e57fbf65907df97803628f9",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "今日",
+  "wordIds": [
+    83
+  ],
+  "audioPath": "/audio/google/ja/9b3b255bc4326d06881d0c0212c1909e2d73260d7e57fbf65907df97803628f9.mp3",
+  "sha256": "18c90f561b03767571e237b147073d33b51d68413a879ed4f2ddf7f47b2dc283",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:31.496Z"
+}

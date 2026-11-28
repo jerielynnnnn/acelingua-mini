@@ -1,0 +1,16 @@
+{
+  "key": "68bf3d2d1ffe2ad8cf5ea87452dd8b20b599542d60de52285f2737bb16b1f953",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Vendredi",
+  "wordIds": [
+    680
+  ],
+  "audioPath": "/audio/google/fr/68bf3d2d1ffe2ad8cf5ea87452dd8b20b599542d60de52285f2737bb16b1f953.mp3",
+  "sha256": "83c03edfa76137a172fce76d6d2853591855bd68f2c5eb43d5aaee81ef6902df",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:34.431Z"
+}

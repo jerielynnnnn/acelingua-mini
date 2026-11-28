@@ -1,0 +1,16 @@
+{
+  "key": "4f0f83fdceaa0f35a149c438eb4aa55f4c50b25ff6183edf92c35b418d8d41c4",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "电话",
+  "wordIds": [
+    390
+  ],
+  "audioPath": "/audio/google/zh/4f0f83fdceaa0f35a149c438eb4aa55f4c50b25ff6183edf92c35b418d8d41c4.mp3",
+  "sha256": "ad5b8ef81dac512469900d669aaf7dfc34e379dcb1ada40c39e2e3761d5badea",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:36.506Z"
+}

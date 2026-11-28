@@ -1,0 +1,16 @@
+{
+  "key": "4babe036a380848f2f32123926185b489b9a9c75c236f635418571aef9c77119",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "어머니",
+  "wordIds": [
+    196
+  ],
+  "audioPath": "/audio/google/ko/4babe036a380848f2f32123926185b489b9a9c75c236f635418571aef9c77119.mp3",
+  "sha256": "0cf9ae59aae4f06fd5a052ada0e95f31a068926d487deb603c59b96e06eaf356",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:44.611Z"
+}

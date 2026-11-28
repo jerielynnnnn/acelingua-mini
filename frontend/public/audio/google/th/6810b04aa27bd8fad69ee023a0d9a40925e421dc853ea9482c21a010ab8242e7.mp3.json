@@ -1,0 +1,16 @@
+{
+  "key": "6810b04aa27bd8fad69ee023a0d9a40925e421dc853ea9482c21a010ab8242e7",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เงินสด",
+  "wordIds": [
+    579
+  ],
+  "audioPath": "/audio/google/th/6810b04aa27bd8fad69ee023a0d9a40925e421dc853ea9482c21a010ab8242e7.mp3",
+  "sha256": "b55404ce8283bca902dddfed7956b123fb28a34e5e7a04894bb31c99b68b62c6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:58.485Z"
+}

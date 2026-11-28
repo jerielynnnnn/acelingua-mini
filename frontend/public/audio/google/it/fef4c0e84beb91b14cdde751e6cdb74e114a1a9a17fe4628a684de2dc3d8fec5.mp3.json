@@ -1,0 +1,16 @@
+{
+  "key": "fef4c0e84beb91b14cdde751e6cdb74e114a1a9a17fe4628a684de2dc3d8fec5",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Fermata dell'autobus",
+  "wordIds": [
+    1025
+  ],
+  "audioPath": "/audio/google/it/fef4c0e84beb91b14cdde751e6cdb74e114a1a9a17fe4628a684de2dc3d8fec5.mp3",
+  "sha256": "769486412d9db7a556a743e501350c3e8ada88bfb333f32e1c06457da79fed01",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:44.511Z"
+}

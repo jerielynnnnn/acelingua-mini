@@ -1,0 +1,16 @@
+{
+  "key": "f85b8c9a873581902c6a740bc494f0ce62936bdb70007a2e907fc2b9a7d705bc",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "营业中",
+  "wordIds": [
+    434
+  ],
+  "audioPath": "/audio/google/zh/f85b8c9a873581902c6a740bc494f0ce62936bdb70007a2e907fc2b9a7d705bc.mp3",
+  "sha256": "94d97e3049b3129afbc6ba5dee0cce7b3a8e07ab2f52ce436a8a215cae4ee11b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:55.935Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "c11f50aa4c2afb639c85a5a3ddd9e8d54f38020c333b771129b796974205e7e6",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Soy profesor",
+  "wordIds": [
+    1079
+  ],
+  "audioPath": "/audio/google/es/c11f50aa4c2afb639c85a5a3ddd9e8d54f38020c333b771129b796974205e7e6.mp3",
+  "sha256": "1350a42678c755f205c1d88f41e05ffdcd0df02ea2b169d1c5af5cf228c29e40",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:57.077Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "db1f1ff8f34837e1f2143311727455cdad89548151c49e19df63409e4a0ff443",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Avión",
+  "wordIds": [
+    1171
+  ],
+  "audioPath": "/audio/google/es/db1f1ff8f34837e1f2143311727455cdad89548151c49e19df63409e4a0ff443.mp3",
+  "sha256": "cb32ac5b0e551571cb21688d9fb59a5ae158cf6d95d083caa7143c60d0a3480b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:37.135Z"
+}

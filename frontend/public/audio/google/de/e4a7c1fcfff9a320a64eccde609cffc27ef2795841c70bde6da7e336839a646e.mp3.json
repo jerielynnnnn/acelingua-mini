@@ -1,0 +1,16 @@
+{
+  "key": "e4a7c1fcfff9a320a64eccde609cffc27ef2795841c70bde6da7e336839a646e",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Bargeld",
+  "wordIds": [
+    879
+  ],
+  "audioPath": "/audio/google/de/e4a7c1fcfff9a320a64eccde609cffc27ef2795841c70bde6da7e336839a646e.mp3",
+  "sha256": "ebe27530bf56c7dab8d0436131b7b5724c0c975ae8276aa0bf197aaa11d70157",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:50.898Z"
+}

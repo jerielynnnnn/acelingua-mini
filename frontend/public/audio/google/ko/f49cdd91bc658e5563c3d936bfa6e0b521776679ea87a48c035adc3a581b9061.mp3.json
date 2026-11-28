@@ -1,0 +1,16 @@
+{
+  "key": "f49cdd91bc658e5563c3d936bfa6e0b521776679ea87a48c035adc3a581b9061",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "저는 초보자예요",
+  "wordIds": [
+    183
+  ],
+  "audioPath": "/audio/google/ko/f49cdd91bc658e5563c3d936bfa6e0b521776679ea87a48c035adc3a581b9061.mp3",
+  "sha256": "6d374140f9906e3e24b1fc483b3f39d89fa118df59fc714493bae9c40bb71fa4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:42.465Z"
+}

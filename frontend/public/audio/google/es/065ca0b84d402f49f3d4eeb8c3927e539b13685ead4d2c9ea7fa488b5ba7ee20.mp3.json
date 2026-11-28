@@ -1,0 +1,16 @@
+{
+  "key": "065ca0b84d402f49f3d4eeb8c3927e539b13685ead4d2c9ea7fa488b5ba7ee20",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Estación",
+  "wordIds": [
+    1161
+  ],
+  "audioPath": "/audio/google/es/065ca0b84d402f49f3d4eeb8c3927e539b13685ead4d2c9ea7fa488b5ba7ee20.mp3",
+  "sha256": "d243ad3f57f2e1aaa5939c8cdf19765d708fb3c2d7680249614728e1336bf4cf",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:32.686Z"
+}

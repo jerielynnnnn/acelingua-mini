@@ -1,0 +1,16 @@
+{
+  "key": "df26137d93b194a94cf5c6615a250ce3277a9031c4f2fbc2953ee4950a88ddca",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เปิด",
+  "wordIds": [
+    584
+  ],
+  "audioPath": "/audio/google/th/df26137d93b194a94cf5c6615a250ce3277a9031c4f2fbc2953ee4950a88ddca.mp3",
+  "sha256": "05d642e8282695e304050362de35fbde1c2c1afe756efb3565c56d659f872934",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:00.605Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "39cc5961eace384f219bba438e95793b8bec9d70a6168e4f8ea55dd261901592",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "船",
+  "wordIds": [
+    122
+  ],
+  "audioPath": "/audio/google/ja/39cc5961eace384f219bba438e95793b8bec9d70a6168e4f8ea55dd261901592.mp3",
+  "sha256": "ff181a83bbc4fc6ebd76c337fbf1b5051fb74ebb345aa38bf61baf8b2cae2f64",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.896Z"
+}

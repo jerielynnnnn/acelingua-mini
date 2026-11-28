@@ -1,0 +1,16 @@
+{
+  "key": "b63a65a422d848770a2e13b503ed63c8804f13935187790fca0d3bf07cbaea73",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Wann?",
+  "wordIds": [
+    888
+  ],
+  "audioPath": "/audio/google/de/b63a65a422d848770a2e13b503ed63c8804f13935187790fca0d3bf07cbaea73.mp3",
+  "sha256": "6469f1c57499d29875376607511f543726fff6a4ea48a6c2d2e4889fae98ab83",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:54.432Z"
+}

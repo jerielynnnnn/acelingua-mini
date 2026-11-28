@@ -1,0 +1,16 @@
+{
+  "key": "af14bb812d7410e97cc3011790be3b8db66fd9c3fb339dc9458fb4e73b2c366b",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "พรุ่งนี้",
+  "wordIds": [
+    534
+  ],
+  "audioPath": "/audio/google/th/af14bb812d7410e97cc3011790be3b8db66fd9c3fb339dc9458fb4e73b2c366b.mp3",
+  "sha256": "0de5cf72c47a3ac2a9c35222c9024950dfa7c40e2421d3d7e55576587957f6cb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:38.099Z"
+}

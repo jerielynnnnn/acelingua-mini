@@ -1,0 +1,16 @@
+{
+  "key": "832bb03ae95ae7a986ff345020b507959bda610a8c14e9509513631a8052dd46",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Ce n'est pas grave",
+  "wordIds": [
+    624
+  ],
+  "audioPath": "/audio/google/fr/832bb03ae95ae7a986ff345020b507959bda610a8c14e9509513631a8052dd46.mp3",
+  "sha256": "b16b388eedd4060382d49b9e73f3e5ce8cec2e1eda49b7178f3dc049357da1ec",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:11.966Z"
+}

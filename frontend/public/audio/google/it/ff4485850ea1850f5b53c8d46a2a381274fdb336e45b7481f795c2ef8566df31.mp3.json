@@ -1,0 +1,16 @@
+{
+  "key": "ff4485850ea1850f5b53c8d46a2a381274fdb336e45b7481f795c2ef8566df31",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Mercoledì",
+  "wordIds": [
+    978
+  ],
+  "audioPath": "/audio/google/it/ff4485850ea1850f5b53c8d46a2a381274fdb336e45b7481f795c2ef8566df31.mp3",
+  "sha256": "abbd7985f5b132e75b8c0d1c1ac5d58e0585f3efa2a48f4066e24f76115aae86",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:23.306Z"
+}

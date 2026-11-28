@@ -1,0 +1,16 @@
+{
+  "key": "acf4b81316bf5aefce150a8cbc12511fdb4d3c6e8f3ec7c699ed3345a10d0ea7",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Aujourd'hui",
+  "wordIds": [
+    683
+  ],
+  "audioPath": "/audio/google/fr/acf4b81316bf5aefce150a8cbc12511fdb4d3c6e8f3ec7c699ed3345a10d0ea7.mp3",
+  "sha256": "d9806f75927e77f3737509b5f1fa203bcd6a7b549ad4d8b94ec57bd4b6793a37",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:35.753Z"
+}

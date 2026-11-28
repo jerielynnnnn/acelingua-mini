@@ -1,0 +1,16 @@
+{
+  "key": "e67240d818754c56aff7d4c60293ea0643047ae7698c96476354230c796a15e2",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我需要医生",
+  "wordIds": [
+    448
+  ],
+  "audioPath": "/audio/google/zh/e67240d818754c56aff7d4c60293ea0643047ae7698c96476354230c796a15e2.mp3",
+  "sha256": "36acd9c60946c5fbfe3bfb6ab66fb3b9f630acbafdd08e3aa579675eaf7d8f0e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:00.418Z"
+}

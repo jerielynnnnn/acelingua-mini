@@ -1,0 +1,16 @@
+{
+  "key": "85d7a2392c47f931d94ee21933de8433ee68cc2692e1ce96525641f0ce1e83d3",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Disculpe",
+  "wordIds": [
+    1068
+  ],
+  "audioPath": "/audio/google/es/85d7a2392c47f931d94ee21933de8433ee68cc2692e1ce96525641f0ce1e83d3.mp3",
+  "sha256": "ab537654829683b3fd42c57552efe2608ca9ea594518271179a68ce4de0a5cfc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:54.792Z"
+}

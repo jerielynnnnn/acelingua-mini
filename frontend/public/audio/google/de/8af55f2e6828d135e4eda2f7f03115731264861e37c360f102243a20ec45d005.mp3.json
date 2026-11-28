@@ -1,0 +1,16 @@
+{
+  "key": "8af55f2e6828d135e4eda2f7f03115731264861e37c360f102243a20ec45d005",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Tisch",
+  "wordIds": [
+    841
+  ],
+  "audioPath": "/audio/google/de/8af55f2e6828d135e4eda2f7f03115731264861e37c360f102243a20ec45d005.mp3",
+  "sha256": "f89f313846fd0a8b375b9aaaa047e5e9a0905d8c93206bf751db4ef028721f1a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:34.231Z"
+}

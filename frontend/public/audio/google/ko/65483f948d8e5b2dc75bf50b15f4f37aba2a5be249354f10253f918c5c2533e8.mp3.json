@@ -1,0 +1,16 @@
+{
+  "key": "65483f948d8e5b2dc75bf50b15f4f37aba2a5be249354f10253f918c5c2533e8",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "이걸 주세요",
+  "wordIds": [
+    277
+  ],
+  "audioPath": "/audio/google/ko/65483f948d8e5b2dc75bf50b15f4f37aba2a5be249354f10253f918c5c2533e8.mp3",
+  "sha256": "911f899b7bb9c3a376d88bac94da3a49c2843924e3dd0b5e16eef31f085ea46f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:56.088Z"
+}

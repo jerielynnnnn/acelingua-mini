@@ -1,0 +1,16 @@
+{
+  "key": "e3fd4f2f41d9ca4ee307cba7c86f2f9c53771bcb743fc154bbf37beb8f36c2e7",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "卵",
+  "wordIds": [
+    62
+  ],
+  "audioPath": "/audio/google/ja/e3fd4f2f41d9ca4ee307cba7c86f2f9c53771bcb743fc154bbf37beb8f36c2e7.mp3",
+  "sha256": "99e60205213150b1685ac53c30d344159f37521fea53e93295d187aee4e429d2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.865Z"
+}

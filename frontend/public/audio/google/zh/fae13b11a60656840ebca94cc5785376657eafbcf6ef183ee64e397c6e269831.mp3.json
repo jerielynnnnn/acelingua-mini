@@ -1,0 +1,16 @@
+{
+  "key": "fae13b11a60656840ebca94cc5785376657eafbcf6ef183ee64e397c6e269831",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我的行李",
+  "wordIds": [
+    452
+  ],
+  "audioPath": "/audio/google/zh/fae13b11a60656840ebca94cc5785376657eafbcf6ef183ee64e397c6e269831.mp3",
+  "sha256": "7c8dd1affad507028fec19b869be9cf4ba84a9f58b70b8870d7080f37fc74fa7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:02.059Z"
+}

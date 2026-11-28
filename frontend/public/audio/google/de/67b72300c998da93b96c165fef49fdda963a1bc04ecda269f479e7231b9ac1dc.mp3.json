@@ -1,0 +1,16 @@
+{
+  "key": "67b72300c998da93b96c165fef49fdda963a1bc04ecda269f479e7231b9ac1dc",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Tasche",
+  "wordIds": [
+    839
+  ],
+  "audioPath": "/audio/google/de/67b72300c998da93b96c165fef49fdda963a1bc04ecda269f479e7231b9ac1dc.mp3",
+  "sha256": "257b42376bc1f8a03fda66af2e5707b366f670c8f57cce1fa1d5b48a73996ca0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:33.401Z"
+}

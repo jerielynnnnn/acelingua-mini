@@ -1,0 +1,16 @@
+{
+  "key": "d3ff80f2b0240089305453df9e7287e2bdd257f724b0d625f92a6eb69ebdddf2",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Bon marché",
+  "wordIds": [
+    731
+  ],
+  "audioPath": "/audio/google/fr/d3ff80f2b0240089305453df9e7287e2bdd257f724b0d625f92a6eb69ebdddf2.mp3",
+  "sha256": "9c78aa6af78e3d1f6000f72077b4a22e8193a2005f305409f8001df350b13200",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:56.884Z"
+}

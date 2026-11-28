@@ -1,0 +1,16 @@
+{
+  "key": "f6dd3f6db5cb10cd655ebf9af3f27790ebfd7e439ba13bba406e8567bf972d40",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Domenica",
+  "wordIds": [
+    982
+  ],
+  "audioPath": "/audio/google/it/f6dd3f6db5cb10cd655ebf9af3f27790ebfd7e439ba13bba406e8567bf972d40.mp3",
+  "sha256": "ae113e36f6f761cf3f2110634d74a4f112ddd183f22cfa057a41eb475e94b89d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:25.100Z"
+}

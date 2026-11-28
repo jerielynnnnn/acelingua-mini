@@ -1,0 +1,16 @@
+{
+  "key": "edaabae7cb17b42da1012dadcf3c197f7b62f4c48b63a029d0d1064ac4c00cec",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Bank",
+  "wordIds": [
+    858
+  ],
+  "audioPath": "/audio/google/de/edaabae7cb17b42da1012dadcf3c197f7b62f4c48b63a029d0d1064ac4c00cec.mp3",
+  "sha256": "782d8a39a7fa3518dab5d8fcdba65cb069f8988d8ccaa5bcf823d5029dfa4499",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:41.921Z"
+}

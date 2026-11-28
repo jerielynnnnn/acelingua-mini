@@ -1,0 +1,16 @@
+{
+  "key": "08b36062d134cb6a87178dc3f81cd197b842d33a25be03ad403fdf34cda4c955",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "만나서 반갑습니다",
+  "wordIds": [
+    165
+  ],
+  "audioPath": "/audio/google/ko/08b36062d134cb6a87178dc3f81cd197b842d33a25be03ad403fdf34cda4c955.mp3",
+  "sha256": "c5a77c2986f8352ff1a9d42d6eb06f7ce48f5c554e5cb7f489aa3ed0dcf3d07d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:40.864Z"
+}

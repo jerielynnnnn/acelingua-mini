@@ -1,0 +1,16 @@
+{
+  "key": "e0d6485dd13ea243235dd0e5899e6a8ea30c2fde68dac505e28899ed6bb2d31b",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "現金",
+  "wordIds": [
+    129
+  ],
+  "audioPath": "/audio/google/ja/e0d6485dd13ea243235dd0e5899e6a8ea30c2fde68dac505e28899ed6bb2d31b.mp3",
+  "sha256": "0190fcc1974ecfea3c823f25c8dc2eddcc66bb202b4e84fb21af39ab80718a90",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:37.754Z"
+}

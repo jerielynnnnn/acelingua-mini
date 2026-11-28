@@ -1,0 +1,16 @@
+{
+  "key": "bcdb14a4314aba3f939c877e665f4b7046dfbabfde5902074a432087c50b2e68",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "열쇠",
+  "wordIds": [
+    243
+  ],
+  "audioPath": "/audio/google/ko/bcdb14a4314aba3f939c877e665f4b7046dfbabfde5902074a432087c50b2e68.mp3",
+  "sha256": "86239d1d4bcfd8e795d911d3cd050e024cafdb4dba9d11fce00c19708f4e8c13",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:51.128Z"
+}

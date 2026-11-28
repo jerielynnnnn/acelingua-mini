@@ -1,0 +1,16 @@
+{
+  "key": "bc9b200b296a21c3ce9b6ab2bb535304e5d8a6c09bc618bea636ce9cf8b5beea",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "공항",
+  "wordIds": [
+    274
+  ],
+  "audioPath": "/audio/google/ko/bc9b200b296a21c3ce9b6ab2bb535304e5d8a6c09bc618bea636ce9cf8b5beea.mp3",
+  "sha256": "09598de148891de4d4d1536868c8b3c43a8d6009ffaf1f4ab76c625e66c82ed0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:54.656Z"
+}

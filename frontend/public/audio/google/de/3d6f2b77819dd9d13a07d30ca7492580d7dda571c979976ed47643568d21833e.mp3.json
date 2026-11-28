@@ -1,0 +1,16 @@
+{
+  "key": "3d6f2b77819dd9d13a07d30ca7492580d7dda571c979976ed47643568d21833e",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Nah",
+  "wordIds": [
+    865
+  ],
+  "audioPath": "/audio/google/de/3d6f2b77819dd9d13a07d30ca7492580d7dda571c979976ed47643568d21833e.mp3",
+  "sha256": "fc09c51dffca38835d231455e0050e5a9d5addef6af2b0ab374c3be43afea698",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:45.087Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "bfa47b70840577729a08447326776a47ef642354112c0746cbdc7fad0665e5fb",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Dormire",
+  "wordIds": [
+    1005
+  ],
+  "audioPath": "/audio/google/it/bfa47b70840577729a08447326776a47ef642354112c0746cbdc7fad0665e5fb.mp3",
+  "sha256": "744401faa8d1b969da0c084d2a8c2714a0ba5f15640aeb064b8ae61e11b1c9ab",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:35.463Z"
+}

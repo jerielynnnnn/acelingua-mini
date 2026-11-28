@@ -1,0 +1,16 @@
+{
+  "key": "47b71b5f9c7727878a6d878827f9781138c0b1eac041c334beff71fa433f6bde",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Es un placer conocerle",
+  "wordIds": [
+    1084
+  ],
+  "audioPath": "/audio/google/es/47b71b5f9c7727878a6d878827f9781138c0b1eac041c334beff71fa433f6bde.mp3",
+  "sha256": "bdea89a85866eb065f62197a412cf6f536ec855b67801e5979477532b0c6b262",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:58.450Z"
+}

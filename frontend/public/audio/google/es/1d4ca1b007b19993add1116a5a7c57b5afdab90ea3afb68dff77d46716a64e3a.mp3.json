@@ -1,0 +1,16 @@
+{
+  "key": "1d4ca1b007b19993add1116a5a7c57b5afdab90ea3afb68dff77d46716a64e3a",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Venir",
+  "wordIds": [
+    1153
+  ],
+  "audioPath": "/audio/google/es/1d4ca1b007b19993add1116a5a7c57b5afdab90ea3afb68dff77d46716a64e3a.mp3",
+  "sha256": "b5b9bdec61144fa73385eab92387d71c6d39c95e51f047b7e5dea24f98f73138",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:28.964Z"
+}

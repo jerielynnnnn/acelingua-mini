@@ -1,0 +1,16 @@
+{
+  "key": "e0b4177fcc881eef7581c293f0f8c98cb556733cc4f112645674fd4f26bab858",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "寝る",
+  "wordIds": [
+    105
+  ],
+  "audioPath": "/audio/google/ja/e0b4177fcc881eef7581c293f0f8c98cb556733cc4f112645674fd4f26bab858.mp3",
+  "sha256": "b8a9d385dfa5350ef008bf2a390f634addcc4db133b2cae6ccde5090c34425da",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:34.270Z"
+}

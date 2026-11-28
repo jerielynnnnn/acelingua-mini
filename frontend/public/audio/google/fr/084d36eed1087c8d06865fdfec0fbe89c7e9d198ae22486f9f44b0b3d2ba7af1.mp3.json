@@ -1,0 +1,16 @@
+{
+  "key": "084d36eed1087c8d06865fdfec0fbe89c7e9d198ae22486f9f44b0b3d2ba7af1",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Espèces",
+  "wordIds": [
+    729
+  ],
+  "audioPath": "/audio/google/fr/084d36eed1087c8d06865fdfec0fbe89c7e9d198ae22486f9f44b0b3d2ba7af1.mp3",
+  "sha256": "7a577758d4c5caa2ebacf035a4af7aced966c05492a8f214aa784588f1f562f6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:56.042Z"
+}

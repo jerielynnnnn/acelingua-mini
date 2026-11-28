@@ -1,0 +1,16 @@
+{
+  "key": "b8741f77e534b9894a1e55f1d51dbbc4bb3a47396a1c82eb66473340930d8c40",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Boot",
+  "wordIds": [
+    872
+  ],
+  "audioPath": "/audio/google/de/b8741f77e534b9894a1e55f1d51dbbc4bb3a47396a1c82eb66473340930d8c40.mp3",
+  "sha256": "335ef0677dd5ab1c16a57d5cbb7d0153b048b153c09a80a2b6dc88408ea06f7f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:48.184Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "ce60f8dab77d6a3f9967bbd83e1ec391dcda4af14b4a95b5b3dfefd29a89d21b",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "มาจากฟิลิปปินส์",
+  "wordIds": [
+    480
+  ],
+  "audioPath": "/audio/google/th/ce60f8dab77d6a3f9967bbd83e1ec391dcda4af14b4a95b5b3dfefd29a89d21b.mp3",
+  "sha256": "d9729d0216eaa2adfab1c68bb15a912cd8a518d9ba5a8be0da5bc7be2de1c42e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:14.398Z"
+}

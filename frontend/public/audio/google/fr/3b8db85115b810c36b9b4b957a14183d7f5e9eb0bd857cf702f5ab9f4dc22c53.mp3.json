@@ -1,0 +1,16 @@
+{
+  "key": "3b8db85115b810c36b9b4b957a14183d7f5e9eb0bd857cf702f5ab9f4dc22c53",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Mon passeport",
+  "wordIds": [
+    751
+  ],
+  "audioPath": "/audio/google/fr/3b8db85115b810c36b9b4b957a14183d7f5e9eb0bd857cf702f5ab9f4dc22c53.mp3",
+  "sha256": "30908e772482d628eb9e2232f4d074967471171344dde4d05533d0f48018203c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:03.271Z"
+}

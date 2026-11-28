@@ -1,0 +1,16 @@
+{
+  "key": "af483bb6c770246dd9c35a5d6aea61030672f28c2575b7ab0828cb50036512a5",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Arancione",
+  "wordIds": [
+    972
+  ],
+  "audioPath": "/audio/google/it/af483bb6c770246dd9c35a5d6aea61030672f28c2575b7ab0828cb50036512a5.mp3",
+  "sha256": "67b4c09cd943145d45460d57f4a7e40c3b81f16b52a5c1f506542a19053e159e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:20.579Z"
+}

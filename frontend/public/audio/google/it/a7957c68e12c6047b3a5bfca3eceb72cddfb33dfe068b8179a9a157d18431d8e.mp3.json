@@ -1,0 +1,16 @@
+{
+  "key": "a7957c68e12c6047b3a5bfca3eceb72cddfb33dfe068b8179a9a157d18431d8e",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Chiuso",
+  "wordIds": [
+    1035
+  ],
+  "audioPath": "/audio/google/it/a7957c68e12c6047b3a5bfca3eceb72cddfb33dfe068b8179a9a157d18431d8e.mp3",
+  "sha256": "e274fdf5aacc425a7d051e31ec569752f33d09cb9d5ef00c5a8dd156972524ba",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:48.054Z"
+}

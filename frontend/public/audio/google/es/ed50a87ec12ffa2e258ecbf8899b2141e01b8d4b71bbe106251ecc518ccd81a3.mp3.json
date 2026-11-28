@@ -1,0 +1,16 @@
+{
+  "key": "ed50a87ec12ffa2e258ecbf8899b2141e01b8d4b71bbe106251ecc518ccd81a3",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Me llamo…",
+  "wordIds": [
+    1076
+  ],
+  "audioPath": "/audio/google/es/ed50a87ec12ffa2e258ecbf8899b2141e01b8d4b71bbe106251ecc518ccd81a3.mp3",
+  "sha256": "9899144f08977583f60d341935b8602ef913e71e213ad98eb3cfa8f9e22419e4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:56.167Z"
+}

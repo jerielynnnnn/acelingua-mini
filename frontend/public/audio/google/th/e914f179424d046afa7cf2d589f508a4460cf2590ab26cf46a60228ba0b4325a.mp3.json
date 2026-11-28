@@ -1,0 +1,16 @@
+{
+  "key": "e914f179424d046afa7cf2d589f508a4460cf2590ab26cf46a60228ba0b4325a",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ดื่ม",
+  "wordIds": [
+    547
+  ],
+  "audioPath": "/audio/google/th/e914f179424d046afa7cf2d589f508a4460cf2590ab26cf46a60228ba0b4325a.mp3",
+  "sha256": "3253dd07f6a1a45c5217e2e5f261764fdff700be30ab4f2ebca0d349dbdf6f2a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:43.946Z"
+}

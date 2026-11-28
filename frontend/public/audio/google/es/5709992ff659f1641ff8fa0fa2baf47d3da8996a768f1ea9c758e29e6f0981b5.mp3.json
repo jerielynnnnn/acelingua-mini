@@ -1,0 +1,16 @@
+{
+  "key": "5709992ff659f1641ff8fa0fa2baf47d3da8996a768f1ea9c758e29e6f0981b5",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Café",
+  "wordIds": [
+    1108
+  ],
+  "audioPath": "/audio/google/es/5709992ff659f1641ff8fa0fa2baf47d3da8996a768f1ea9c758e29e6f0981b5.mp3",
+  "sha256": "6c98c19778a4c28ab8ea438a0c8f2f4d3be504af8a2a31003cbb4302eec2bcec",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:08.742Z"
+}

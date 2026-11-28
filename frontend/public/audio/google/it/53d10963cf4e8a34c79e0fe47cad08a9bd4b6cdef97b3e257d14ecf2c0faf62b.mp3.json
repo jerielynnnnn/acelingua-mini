@@ -1,0 +1,16 @@
+{
+  "key": "53d10963cf4e8a34c79e0fe47cad08a9bd4b6cdef97b3e257d14ecf2c0faf62b",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Pane",
+  "wordIds": [
+    960
+  ],
+  "audioPath": "/audio/google/it/53d10963cf4e8a34c79e0fe47cad08a9bd4b6cdef97b3e257d14ecf2c0faf62b.mp3",
+  "sha256": "35cd83f376a2b214a756fde7a5d613ac291ffcdb49aa1ded9cbaf80f08dea257",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:15.206Z"
+}

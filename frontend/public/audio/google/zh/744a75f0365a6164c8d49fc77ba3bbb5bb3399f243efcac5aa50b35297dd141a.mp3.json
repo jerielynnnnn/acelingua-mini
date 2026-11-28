@@ -1,0 +1,16 @@
+{
+  "key": "744a75f0365a6164c8d49fc77ba3bbb5bb3399f243efcac5aa50b35297dd141a",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我来自菲律宾",
+  "wordIds": [
+    330
+  ],
+  "audioPath": "/audio/google/zh/744a75f0365a6164c8d49fc77ba3bbb5bb3399f243efcac5aa50b35297dd141a.mp3",
+  "sha256": "0b410ff1a24432d8985865fc1a9305e5cb86b3f0343c237475b9f4656834d2ad",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:10.481Z"
+}

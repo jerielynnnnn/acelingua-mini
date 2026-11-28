@@ -1,0 +1,16 @@
+{
+  "key": "10bbb27d505dbec8b13e1199ceae916f0bc46cdfc61c79da462fb3af7b532343",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sinistra",
+  "wordIds": [
+    1012
+  ],
+  "audioPath": "/audio/google/it/10bbb27d505dbec8b13e1199ceae916f0bc46cdfc61c79da462fb3af7b532343.mp3",
+  "sha256": "8f7802ccf87e0aed018745b6be91e1c0dfb5e111e07ed18a365974045ebbdcd3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:38.616Z"
+}

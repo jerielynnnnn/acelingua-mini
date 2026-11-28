@@ -1,0 +1,16 @@
+{
+  "key": "c2fda67537589e26a56c2e1fa054861932eda20cdac69b87762a6b661aaff01b",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Tre",
+  "wordIds": [
+    938
+  ],
+  "audioPath": "/audio/google/it/c2fda67537589e26a56c2e1fa054861932eda20cdac69b87762a6b661aaff01b.mp3",
+  "sha256": "25bf73c1713ba55cf5796c8d2f43a8cc15996de4e331494116c39490336b5f8d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:05.210Z"
+}

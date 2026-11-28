@@ -1,0 +1,16 @@
+{
+  "key": "c1f375f7ede81db4a0c3c1cd911b026e6a645f457cfe58a52717f557b3ad10a6",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Sehr erfreut",
+  "wordIds": [
+    765
+  ],
+  "audioPath": "/audio/google/de/c1f375f7ede81db4a0c3c1cd911b026e6a645f457cfe58a52717f557b3ad10a6.mp3",
+  "sha256": "541db92ac5a597648ab20ab1974e12f2698869015f9093d7859f695c9bd257d8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:05.480Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "0add15c1a230d3b0106550c6f05213333eba6dbe0c5b38e38b17b5d1fb177996",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Mes bagages",
+  "wordIds": [
+    752
+  ],
+  "audioPath": "/audio/google/fr/0add15c1a230d3b0106550c6f05213333eba6dbe0c5b38e38b17b5d1fb177996.mp3",
+  "sha256": "3f4c3f1a29126c5bc2fcf33e8dee89fe3137f8d76126e4b5dd2be2a6dcbdafb8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:03.664Z"
+}

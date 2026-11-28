@@ -1,0 +1,16 @@
+{
+  "key": "63660ba5dade59e609a9aeb58aed1c43e7cf4ac67ca0a2115060d26e68375805",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "贵",
+  "wordIds": [
+    430
+  ],
+  "audioPath": "/audio/google/zh/63660ba5dade59e609a9aeb58aed1c43e7cf4ac67ca0a2115060d26e68375805.mp3",
+  "sha256": "5c11f9f33c8bbe8f4c88f9460a80d5b6892451136426ef567593d01ef399d7e3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:54.024Z"
+}

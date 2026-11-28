@@ -1,0 +1,16 @@
+{
+  "key": "3c76b274da90417bc34696b60c0f288d9c726e5d82b5ef2e17236d63cebb360a",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Près",
+  "wordIds": [
+    715
+  ],
+  "audioPath": "/audio/google/fr/3c76b274da90417bc34696b60c0f288d9c726e5d82b5ef2e17236d63cebb360a.mp3",
+  "sha256": "d418d9996fd3f23eaf6c84f7da4f79a2126c394b8bdad9877fd66ebab697ed90",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:50.114Z"
+}

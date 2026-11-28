@@ -1,0 +1,16 @@
+{
+  "key": "b08dc69000c67c8201f48b45e6c826884a59dc52da73015e4207371f68633fd1",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Geschäft",
+  "wordIds": [
+    883
+  ],
+  "audioPath": "/audio/google/de/b08dc69000c67c8201f48b45e6c826884a59dc52da73015e4207371f68633fd1.mp3",
+  "sha256": "b7f4cd6640d6169d09f3d5baaffb9a815423085cfbc1334b41bb8995f2f124e1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:52.664Z"
+}

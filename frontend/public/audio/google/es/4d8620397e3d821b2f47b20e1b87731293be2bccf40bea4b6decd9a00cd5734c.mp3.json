@@ -1,0 +1,16 @@
+{
+  "key": "4d8620397e3d821b2f47b20e1b87731293be2bccf40bea4b6decd9a00cd5734c",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Té",
+  "wordIds": [
+    1107
+  ],
+  "audioPath": "/audio/google/es/4d8620397e3d821b2f47b20e1b87731293be2bccf40bea4b6decd9a00cd5734c.mp3",
+  "sha256": "d2042e5f287813284c762b4946891455c2ea9a50eb7ba9f0f2e73bc136a474ab",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:08.362Z"
+}

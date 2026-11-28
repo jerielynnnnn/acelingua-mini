@@ -1,0 +1,16 @@
+{
+  "key": "53d13a6cbc7b5bc618eca5775ce50ee127eca45a6130b8ca0fef186a13595263",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "น้องสาว",
+  "wordIds": [
+    500
+  ],
+  "audioPath": "/audio/google/th/53d13a6cbc7b5bc618eca5775ce50ee127eca45a6130b8ca0fef186a13595263.mp3",
+  "sha256": "ebfe82539f4aedea30a6843ae9eb5308d7d21c2286aff7f182a840986f0e86d4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:22.834Z"
+}

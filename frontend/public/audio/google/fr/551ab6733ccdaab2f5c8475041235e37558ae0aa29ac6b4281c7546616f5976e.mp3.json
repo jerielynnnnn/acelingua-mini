@@ -1,0 +1,16 @@
+{
+  "key": "551ab6733ccdaab2f5c8475041235e37558ae0aa29ac6b4281c7546616f5976e",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Combien ça coûte ?",
+  "wordIds": [
+    726
+  ],
+  "audioPath": "/audio/google/fr/551ab6733ccdaab2f5c8475041235e37558ae0aa29ac6b4281c7546616f5976e.mp3",
+  "sha256": "51d02bf3aecbfc12b7bc70fad8451972b952c0da9b25e1c067fd2846d56f7b13",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:55.179Z"
+}

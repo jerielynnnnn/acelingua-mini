@@ -1,0 +1,16 @@
+{
+  "key": "94a4f5dfb9686ceacdf2c43c6962631f3306bd06296f85d2928c4ef7b4f8067c",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Rojo",
+  "wordIds": [
+    1116
+  ],
+  "audioPath": "/audio/google/es/94a4f5dfb9686ceacdf2c43c6962631f3306bd06296f85d2928c4ef7b4f8067c.mp3",
+  "sha256": "e35c0cf02613935da0ff925d13e807f55999496ffc90af562557cbf18cb16065",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:12.431Z"
+}

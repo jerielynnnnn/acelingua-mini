@@ -1,0 +1,16 @@
+{
+  "key": "a5f093102615d2c3aaa48452689aba8235803ef0dedf3dea1e9802d607f085d3",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Montag",
+  "wordIds": [
+    826
+  ],
+  "audioPath": "/audio/google/de/a5f093102615d2c3aaa48452689aba8235803ef0dedf3dea1e9802d607f085d3.mp3",
+  "sha256": "00a49d998336c218877c5f9f4c33b51e8d8433ca5dd7ff142c4d30c3207c5496",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:27.854Z"
+}

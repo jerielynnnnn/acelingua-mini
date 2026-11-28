@@ -1,0 +1,16 @@
+{
+  "key": "cfa6d765b943503f3b91a057f04dae9cf0462ffd8e0f9d28839dc1baf8b0d611",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Fratello maggiore",
+  "wordIds": [
+    949
+  ],
+  "audioPath": "/audio/google/it/cfa6d765b943503f3b91a057f04dae9cf0462ffd8e0f9d28839dc1baf8b0d611.mp3",
+  "sha256": "d86348cdccb92aee7df7f1a234635b5a6114b5a79ae566f7548c26a2f8b27144",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:10.278Z"
+}

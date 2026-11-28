@@ -1,0 +1,16 @@
+{
+  "key": "64f12691e97ec17cce4918da95dd0d5311e5c3d238d797ac2cd634276979238b",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "실례합니다",
+  "wordIds": [
+    168
+  ],
+  "audioPath": "/audio/google/ko/64f12691e97ec17cce4918da95dd0d5311e5c3d238d797ac2cd634276979238b.mp3",
+  "sha256": "ab50d85afe26585aee8f5a1b713d6a5e44948934b0025b23e88350e4d4b41fed",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:40.898Z"
+}

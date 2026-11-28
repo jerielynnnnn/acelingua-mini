@@ -1,0 +1,16 @@
+{
+  "key": "3416ebb8ba6ae454926a704e1b34f96b5d33735607222065d91bcfb1ce35f087",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "窗户",
+  "wordIds": [
+    395
+  ],
+  "audioPath": "/audio/google/zh/3416ebb8ba6ae454926a704e1b34f96b5d33735607222065d91bcfb1ce35f087.mp3",
+  "sha256": "2803f25fe1f01acb936d2940125d84c2978b7b9e51c80045e093cd4e4872c882",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:38.717Z"
+}

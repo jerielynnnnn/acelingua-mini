@@ -1,0 +1,16 @@
+{
+  "key": "715a266a462dc2fdbdcf62848fed9fa90d4ad0634a7c73fcc3b4871e8c730139",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Capisco",
+  "wordIds": [
+    1042
+  ],
+  "audioPath": "/audio/google/it/715a266a462dc2fdbdcf62848fed9fa90d4ad0634a7c73fcc3b4871e8c730139.mp3",
+  "sha256": "57d479606ad89113bee0500507326e93aad2956a4e043807da107efec31c22a2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:50.312Z"
+}

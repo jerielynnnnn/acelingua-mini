@@ -1,0 +1,16 @@
+{
+  "key": "6b4667b46a37950223fe8b01ffafc55f37fced5c3e625c5d478636804990a415",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "¿Aceptan tarjetas?",
+  "wordIds": [
+    1178
+  ],
+  "audioPath": "/audio/google/es/6b4667b46a37950223fe8b01ffafc55f37fced5c3e625c5d478636804990a415.mp3",
+  "sha256": "b424e08ccdcf0e92646c552e9b07755fbf20596862c81270927553056cb5e6dd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:39.883Z"
+}

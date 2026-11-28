@@ -1,0 +1,16 @@
+{
+  "key": "36c999e026c709a14ffa1f4c56ae7787887a4c839ee3039e739dd6286b364966",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "门",
+  "wordIds": [
+    394
+  ],
+  "audioPath": "/audio/google/zh/36c999e026c709a14ffa1f4c56ae7787887a4c839ee3039e739dd6286b364966.mp3",
+  "sha256": "ffabab79f3be9bb8ac6d7ca019a4ac22e503f55b4b68b52cdda868e8b57597ae",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:38.390Z"
+}

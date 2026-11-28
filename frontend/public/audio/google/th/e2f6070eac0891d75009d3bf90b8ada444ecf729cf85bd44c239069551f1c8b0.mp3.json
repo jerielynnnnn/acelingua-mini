@@ -1,0 +1,16 @@
+{
+  "key": "e2f6070eac0891d75009d3bf90b8ada444ecf729cf85bd44c239069551f1c8b0",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ร้านค้า",
+  "wordIds": [
+    583
+  ],
+  "audioPath": "/audio/google/th/e2f6070eac0891d75009d3bf90b8ada444ecf729cf85bd44c239069551f1c8b0.mp3",
+  "sha256": "ef88024c16049dc6f01c672dee4047e4a1d518cf19125d65614c4ee98bc614f7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:00.204Z"
+}

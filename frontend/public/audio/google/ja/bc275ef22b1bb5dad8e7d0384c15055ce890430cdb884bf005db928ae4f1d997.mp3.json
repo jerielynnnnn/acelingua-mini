@@ -1,0 +1,16 @@
+{
+  "key": "bc275ef22b1bb5dad8e7d0384c15055ce890430cdb884bf005db928ae4f1d997",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "ホテルはどこですか",
+  "wordIds": [
+    149
+  ],
+  "audioPath": "/audio/google/ja/bc275ef22b1bb5dad8e7d0384c15055ce890430cdb884bf005db928ae4f1d997.mp3",
+  "sha256": "960b72152ce4627c9d8d1bc38e0d6688624135e80864ba3a6085062dcb6930fb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:39.999Z"
+}

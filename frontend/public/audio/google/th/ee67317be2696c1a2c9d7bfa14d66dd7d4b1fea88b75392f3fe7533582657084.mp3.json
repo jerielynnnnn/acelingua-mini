@@ -1,0 +1,16 @@
+{
+  "key": "ee67317be2696c1a2c9d7bfa14d66dd7d4b1fea88b75392f3fe7533582657084",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ธนาคาร",
+  "wordIds": [
+    558
+  ],
+  "audioPath": "/audio/google/th/ee67317be2696c1a2c9d7bfa14d66dd7d4b1fea88b75392f3fe7533582657084.mp3",
+  "sha256": "7f7ec2a3ca20217d6af18c8abaf9f37292939bf524b8827a9d9762caa31589f0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:48.976Z"
+}

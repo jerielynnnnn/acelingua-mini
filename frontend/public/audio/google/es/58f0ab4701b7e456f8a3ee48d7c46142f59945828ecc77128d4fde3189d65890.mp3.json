@@ -1,0 +1,16 @@
+{
+  "key": "58f0ab4701b7e456f8a3ee48d7c46142f59945828ecc77128d4fde3189d65890",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Taxi",
+  "wordIds": [
+    1168
+  ],
+  "audioPath": "/audio/google/es/58f0ab4701b7e456f8a3ee48d7c46142f59945828ecc77128d4fde3189d65890.mp3",
+  "sha256": "11a2dbf47227ccf3b209621fab37abe91d202689e6bfcb56485de37728817e5b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:35.707Z"
+}

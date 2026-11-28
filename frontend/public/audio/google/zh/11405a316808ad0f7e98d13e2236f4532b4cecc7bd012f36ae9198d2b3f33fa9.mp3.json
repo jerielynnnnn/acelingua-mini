@@ -1,0 +1,16 @@
+{
+  "key": "11405a316808ad0f7e98d13e2236f4532b4cecc7bd012f36ae9198d2b3f33fa9",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我是老师",
+  "wordIds": [
+    329
+  ],
+  "audioPath": "/audio/google/zh/11405a316808ad0f7e98d13e2236f4532b4cecc7bd012f36ae9198d2b3f33fa9.mp3",
+  "sha256": "c64ed8e5596a5f1d4074d208d30d6d9b1da11dbaf37d4484be5480c6d48cee04",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:10.049Z"
+}

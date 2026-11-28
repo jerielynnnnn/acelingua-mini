@@ -1,0 +1,16 @@
+{
+  "key": "a9f6ffab77b4cb9657f808afcdcfdd8e77af55d1231567cf9f5c16d061ecdba4",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Quisiera esto",
+  "wordIds": [
+    1177
+  ],
+  "audioPath": "/audio/google/es/a9f6ffab77b4cb9657f808afcdcfdd8e77af55d1231567cf9f5c16d061ecdba4.mp3",
+  "sha256": "9e005d2d3ce3f54e2f653fb27a7a3a58ddf903c47b4a52ff623cc7407081a103",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:39.389Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "49c1e7001be9d14b5887f54dbabf8d5e6bbb45ddd63ed461ec7d23dc03410fd6",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "明天",
+  "wordIds": [
+    384
+  ],
+  "audioPath": "/audio/google/zh/49c1e7001be9d14b5887f54dbabf8d5e6bbb45ddd63ed461ec7d23dc03410fd6.mp3",
+  "sha256": "3498013b6c9c1e708e27e3892b0a1a8766c2b72019fc9c1c8958b91f623b27c5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:33.782Z"
+}

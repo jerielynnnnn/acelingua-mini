@@ -1,0 +1,16 @@
+{
+  "key": "f0ada1ae6d40ff01e811a69d44c1029db9c07d06d98af3c70766c51f5cef66fb",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "病院",
+  "wordIds": [
+    107
+  ],
+  "audioPath": "/audio/google/ja/f0ada1ae6d40ff01e811a69d44c1029db9c07d06d98af3c70766c51f5cef66fb.mp3",
+  "sha256": "9b9436945cba3131260d10d69519f4fd4ecf6c67584888e1b9e35978caaad345",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:34.770Z"
+}

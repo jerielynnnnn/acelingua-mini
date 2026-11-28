@@ -1,0 +1,16 @@
+{
+  "key": "d5b9e5faf40261b4ac120ddc13c2ff415466ac02c4e6ed90fdbcd5e0b04e617b",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "现金",
+  "wordIds": [
+    429
+  ],
+  "audioPath": "/audio/google/zh/d5b9e5faf40261b4ac120ddc13c2ff415466ac02c4e6ed90fdbcd5e0b04e617b.mp3",
+  "sha256": "209dc5960e85132ede53fc83cf17bb4be0cf1b3d6a03dc3d51d3e8cce6522d66",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:53.680Z"
+}

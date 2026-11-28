@@ -1,0 +1,16 @@
+{
+  "key": "2885de00c519ebe40bec5999e94eb2052a5e294aab7d71a4f3b9478f4a6e9d50",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Tren",
+  "wordIds": [
+    1167
+  ],
+  "audioPath": "/audio/google/es/2885de00c519ebe40bec5999e94eb2052a5e294aab7d71a4f3b9478f4a6e9d50.mp3",
+  "sha256": "b3e9cea54a4551d7457431c3b863be4c1fb9aa3a055c738c6be69c1796e2cbb7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:35.272Z"
+}

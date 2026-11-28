@@ -1,0 +1,16 @@
+{
+  "key": "0116e1af5c863fa67cedcd8eb574101eff7515816cb919727d537411abd8a199",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我的护照",
+  "wordIds": [
+    451
+  ],
+  "audioPath": "/audio/google/zh/0116e1af5c863fa67cedcd8eb574101eff7515816cb919727d537411abd8a199.mp3",
+  "sha256": "437a7f2de918ba77b51307e3d3f18e5dca197cf0e321af86619487907ad9cd31",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:01.260Z"
+}

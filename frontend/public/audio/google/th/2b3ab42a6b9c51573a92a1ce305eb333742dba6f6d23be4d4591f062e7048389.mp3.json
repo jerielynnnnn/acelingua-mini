@@ -1,0 +1,16 @@
+{
+  "key": "2b3ab42a6b9c51573a92a1ce305eb333742dba6f6d23be4d4591f062e7048389",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เขียน",
+  "wordIds": [
+    549
+  ],
+  "audioPath": "/audio/google/th/2b3ab42a6b9c51573a92a1ce305eb333742dba6f6d23be4d4591f062e7048389.mp3",
+  "sha256": "ada18ff793d533f15ee7992f54f20e1a29b7820cfbcbe1e163beb7bf5c3d49eb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:44.895Z"
+}

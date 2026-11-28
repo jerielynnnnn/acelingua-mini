@@ -1,0 +1,16 @@
+{
+  "key": "126a40f024fdf7d9b81c0b128acf8e5aae7c4671c76e0794227bb199c23be66c",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ich bin Lehrer",
+  "wordIds": [
+    779
+  ],
+  "audioPath": "/audio/google/de/126a40f024fdf7d9b81c0b128acf8e5aae7c4671c76e0794227bb199c23be66c.mp3",
+  "sha256": "d15cb59531df8fc785bcf0c2c1eda20a04a03476449b13c4b9af5bb1f667f550",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:07.810Z"
+}

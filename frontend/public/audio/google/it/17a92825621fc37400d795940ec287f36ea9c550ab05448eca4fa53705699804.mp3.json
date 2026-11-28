@@ -1,0 +1,16 @@
+{
+  "key": "17a92825621fc37400d795940ec287f36ea9c550ab05448eca4fa53705699804",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Piacere di conoscerti",
+  "wordIds": [
+    934
+  ],
+  "audioPath": "/audio/google/it/17a92825621fc37400d795940ec287f36ea9c550ab05448eca4fa53705699804.mp3",
+  "sha256": "6c5f4a3e19139d08ac97a13a14f293c7d9e26858956edc1131e3b84afa7e73a5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:04.034Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "0573f08294561e42498c365ede2e887336bb05935bd56a3e4dc80ed107461a48",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "저는 선생님이에요",
+  "wordIds": [
+    179
+  ],
+  "audioPath": "/audio/google/ko/0573f08294561e42498c365ede2e887336bb05935bd56a3e4dc80ed107461a48.mp3",
+  "sha256": "eeb469c7559836ac5a74822a1381ffc57e8c38f458c90aebb10d065b1dc59a37",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:41.940Z"
+}

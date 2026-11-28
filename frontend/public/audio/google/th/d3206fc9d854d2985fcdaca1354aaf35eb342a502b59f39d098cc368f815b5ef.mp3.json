@@ -1,0 +1,16 @@
+{
+  "key": "d3206fc9d854d2985fcdaca1354aaf35eb342a502b59f39d098cc368f815b5ef",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ป้ายรถเมล์",
+  "wordIds": [
+    575
+  ],
+  "audioPath": "/audio/google/th/d3206fc9d854d2985fcdaca1354aaf35eb342a502b59f39d098cc368f815b5ef.mp3",
+  "sha256": "4325f5305f897d759450889fac0c4049228eecd6306c83e6ea1cbb82638ac90b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:56.692Z"
+}

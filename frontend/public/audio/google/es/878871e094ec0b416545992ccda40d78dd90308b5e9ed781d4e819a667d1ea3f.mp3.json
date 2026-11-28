@@ -1,0 +1,16 @@
+{
+  "key": "878871e094ec0b416545992ccda40d78dd90308b5e9ed781d4e819a667d1ea3f",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Parada de autobús",
+  "wordIds": [
+    1175
+  ],
+  "audioPath": "/audio/google/es/878871e094ec0b416545992ccda40d78dd90308b5e9ed781d4e819a667d1ea3f.mp3",
+  "sha256": "13edf099c2f7bf1c84d85cbf10790fc76677e8057cda463d6c48eea2eaaf417a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:38.985Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "ffa9e958494c6faffbb24afcc45a8125df12eabb22e52f6080ee5a63598e1ce5",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Dormir",
+  "wordIds": [
+    1155
+  ],
+  "audioPath": "/audio/google/es/ffa9e958494c6faffbb24afcc45a8125df12eabb22e52f6080ee5a63598e1ce5.mp3",
+  "sha256": "49f7a29462a389fff113a2208551c0e2b5f3b046ec0d15644f45bf4c53af6064",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:29.996Z"
+}

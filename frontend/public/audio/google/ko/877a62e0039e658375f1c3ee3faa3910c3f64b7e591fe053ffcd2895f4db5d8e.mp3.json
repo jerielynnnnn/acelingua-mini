@@ -1,0 +1,16 @@
+{
+  "key": "877a62e0039e658375f1c3ee3faa3910c3f64b7e591fe053ffcd2895f4db5d8e",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "보다",
+  "wordIds": [
+    254
+  ],
+  "audioPath": "/audio/google/ko/877a62e0039e658375f1c3ee3faa3910c3f64b7e591fe053ffcd2895f4db5d8e.mp3",
+  "sha256": "e0be915c8328a61cde93f73048db0810f21dbdfb20dd45a3f4b80df088d10d77",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:52.570Z"
+}

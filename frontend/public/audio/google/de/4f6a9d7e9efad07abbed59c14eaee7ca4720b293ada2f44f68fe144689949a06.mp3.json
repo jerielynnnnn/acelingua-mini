@@ -1,0 +1,16 @@
+{
+  "key": "4f6a9d7e9efad07abbed59c14eaee7ca4720b293ada2f44f68fe144689949a06",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Mein Reisepass",
+  "wordIds": [
+    901
+  ],
+  "audioPath": "/audio/google/de/4f6a9d7e9efad07abbed59c14eaee7ca4720b293ada2f44f68fe144689949a06.mp3",
+  "sha256": "d6c858a0f2f1e79bc24d903be9d4337329c5aa04821b6bfe0e1b4da29abcf4e3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:57.726Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b235b95e3e79b4bee6a8b7564af8b28f1f3dcd86445af2c2d523f7780611301a",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Naranja",
+  "wordIds": [
+    1122
+  ],
+  "audioPath": "/audio/google/es/b235b95e3e79b4bee6a8b7564af8b28f1f3dcd86445af2c2d523f7780611301a.mp3",
+  "sha256": "4b65d4b71c0ae10833f2a29987fbb084d7469b3b68cdb8fb13ff066c6c09097d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:15.121Z"
+}

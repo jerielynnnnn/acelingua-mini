@@ -1,0 +1,16 @@
+{
+  "key": "7ba08d9720e459b192b848839d685bdd3d5d872cbdb5d5ab16e66db4f8cdb400",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Fratello minore",
+  "wordIds": [
+    951
+  ],
+  "audioPath": "/audio/google/it/7ba08d9720e459b192b848839d685bdd3d5d872cbdb5d5ab16e66db4f8cdb400.mp3",
+  "sha256": "14747c56275b3e562224d31fbe5c230520b7da7629306869d3e7161cf11848f3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:11.151Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "07700eaedd169033a32ffef7956815031821da689b05be65e4071dde0e4595ee",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "火车",
+  "wordIds": [
+    417
+  ],
+  "audioPath": "/audio/google/zh/07700eaedd169033a32ffef7956815031821da689b05be65e4071dde0e4595ee.mp3",
+  "sha256": "19d3f1dadea0609248bc0a7a2f159adbb81b3aa3d37344603ffbc9339d904ed6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:48.676Z"
+}

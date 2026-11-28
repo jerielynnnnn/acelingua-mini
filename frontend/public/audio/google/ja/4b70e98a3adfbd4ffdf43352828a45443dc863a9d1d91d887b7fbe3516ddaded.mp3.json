@@ -1,0 +1,16 @@
+{
+  "key": "4b70e98a3adfbd4ffdf43352828a45443dc863a9d1d91d887b7fbe3516ddaded",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "月曜日",
+  "wordIds": [
+    76
+  ],
+  "audioPath": "/audio/google/ja/4b70e98a3adfbd4ffdf43352828a45443dc863a9d1d91d887b7fbe3516ddaded.mp3",
+  "sha256": "d97fd54984e169f15bfe084220d4ca4fc8c761ec3b18c132f308c908d310be8b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:30.454Z"
+}

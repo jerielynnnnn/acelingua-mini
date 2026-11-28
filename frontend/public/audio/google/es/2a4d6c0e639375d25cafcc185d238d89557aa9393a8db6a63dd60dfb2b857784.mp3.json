@@ -1,0 +1,16 @@
+{
+  "key": "2a4d6c0e639375d25cafcc185d238d89557aa9393a8db6a63dd60dfb2b857784",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Ayer",
+  "wordIds": [
+    1135
+  ],
+  "audioPath": "/audio/google/es/2a4d6c0e639375d25cafcc185d238d89557aa9393a8db6a63dd60dfb2b857784.mp3",
+  "sha256": "51fa9f1d46a1e6e5ffa9061b8c3103b8cfced4301dd4e207bf0b9c8723ae9060",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:20.949Z"
+}

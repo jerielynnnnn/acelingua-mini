@@ -1,0 +1,16 @@
+{
+  "key": "b66248d985fc1d5e3ec9210a1524727ccceeebe9f878868aa3cb29ac531512a8",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Domani",
+  "wordIds": [
+    984
+  ],
+  "audioPath": "/audio/google/it/b66248d985fc1d5e3ec9210a1524727ccceeebe9f878868aa3cb29ac531512a8.mp3",
+  "sha256": "b5cffc44daca5257d15b65e6f3dbd15d5413d69883bb4435e5443e989fb01819",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:26.032Z"
+}

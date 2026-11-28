@@ -1,0 +1,16 @@
+{
+  "key": "98b692ac23d167b7e6050a35fb0255cfb57882e31fb3e9ea73ae3e450d98f9f8",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ยินดี",
+  "wordIds": [
+    470
+  ],
+  "audioPath": "/audio/google/th/98b692ac23d167b7e6050a35fb0255cfb57882e31fb3e9ea73ae3e450d98f9f8.mp3",
+  "sha256": "79f54c72ec0e03ae20a44710a23faabc710a6c4970f76f3adefd6375cf06108c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:10.017Z"
+}

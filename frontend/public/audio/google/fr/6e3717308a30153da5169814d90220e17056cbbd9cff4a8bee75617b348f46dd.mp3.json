@@ -1,0 +1,16 @@
+{
+  "key": "6e3717308a30153da5169814d90220e17056cbbd9cff4a8bee75617b348f46dd",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Huit",
+  "wordIds": [
+    643
+  ],
+  "audioPath": "/audio/google/fr/6e3717308a30153da5169814d90220e17056cbbd9cff4a8bee75617b348f46dd.mp3",
+  "sha256": "821943d5647e34e02b0b6322a02a290667cad065280bdcce52d91a05e579fe4e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:17.731Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "1e6f24693a063de3559dad1d49a65275c61f3e08367a30ca4196fca3710bef07",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "또 만나요",
+  "wordIds": [
+    161
+  ],
+  "audioPath": "/audio/google/ko/1e6f24693a063de3559dad1d49a65275c61f3e08367a30ca4196fca3710bef07.mp3",
+  "sha256": "7a1fdc40203a41c9a8beae08cc952d52e6a2d8dc7e56f36b0f571216820e6878",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:40.429Z"
+}

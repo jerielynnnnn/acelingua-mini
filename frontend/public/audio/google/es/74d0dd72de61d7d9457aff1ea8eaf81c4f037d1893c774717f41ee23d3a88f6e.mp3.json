@@ -1,0 +1,16 @@
+{
+  "key": "74d0dd72de61d7d9457aff1ea8eaf81c4f037d1893c774717f41ee23d3a88f6e",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Hermano mayor",
+  "wordIds": [
+    1099
+  ],
+  "audioPath": "/audio/google/es/74d0dd72de61d7d9457aff1ea8eaf81c4f037d1893c774717f41ee23d3a88f6e.mp3",
+  "sha256": "590eb81b2392ece017e235e8d006b0dfb217ed4d9fc07d413b24a265d87e2a7f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:04.792Z"
+}

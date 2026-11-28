@@ -1,0 +1,16 @@
+{
+  "key": "e430c12d90f0e59b388c1778e02e226e93deb88214b0ea262e56298aab72a811",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Economico",
+  "wordIds": [
+    1031
+  ],
+  "audioPath": "/audio/google/it/e430c12d90f0e59b388c1778e02e226e93deb88214b0ea262e56298aab72a811.mp3",
+  "sha256": "1c38592d2b7aaf62e390eee9ad69a89ba05830e83f4492ca2575147029f6cb18",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:46.234Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "38d9f7504520ee82d0cb0c0f5e938ad8048b39e14dc33dc1df9de61b5c4f289f",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "แอปเปิล",
+  "wordIds": [
+    514
+  ],
+  "audioPath": "/audio/google/th/38d9f7504520ee82d0cb0c0f5e938ad8048b39e14dc33dc1df9de61b5c4f289f.mp3",
+  "sha256": "6d757148e40054247f7a0527c72b39bc53bd445de642aa549fbe5be7152520f3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:29.179Z"
+}

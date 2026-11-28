@@ -1,0 +1,16 @@
+{
+  "key": "e96dde9b10d0bf468d6a0180fc7f1079fd6792222fc8a3e2afd2297e5e348c56",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สีเขียว",
+  "wordIds": [
+    519
+  ],
+  "audioPath": "/audio/google/th/e96dde9b10d0bf468d6a0180fc7f1079fd6792222fc8a3e2afd2297e5e348c56.mp3",
+  "sha256": "f28c5632984f8d7669903cfc00f8fc791d3a3ce210ab288c02516becca231d8a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:31.464Z"
+}

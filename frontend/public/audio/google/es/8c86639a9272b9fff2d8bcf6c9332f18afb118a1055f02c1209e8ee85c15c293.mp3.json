@@ -1,0 +1,16 @@
+{
+  "key": "8c86639a9272b9fff2d8bcf6c9332f18afb118a1055f02c1209e8ee85c15c293",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Domingo",
+  "wordIds": [
+    1132
+  ],
+  "audioPath": "/audio/google/es/8c86639a9272b9fff2d8bcf6c9332f18afb118a1055f02c1209e8ee85c15c293.mp3",
+  "sha256": "7b2fcb73c57b90482126e1410700b58f04acc49956e2a388e324b921ea21f17c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:19.645Z"
+}

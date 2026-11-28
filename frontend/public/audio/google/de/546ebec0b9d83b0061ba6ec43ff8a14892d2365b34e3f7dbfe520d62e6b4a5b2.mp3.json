@@ -1,0 +1,16 @@
+{
+  "key": "546ebec0b9d83b0061ba6ec43ff8a14892d2365b34e3f7dbfe520d62e6b4a5b2",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Freund",
+  "wordIds": [
+    802
+  ],
+  "audioPath": "/audio/google/de/546ebec0b9d83b0061ba6ec43ff8a14892d2365b34e3f7dbfe520d62e6b4a5b2.mp3",
+  "sha256": "ea386681b31d726abe2465d9fc497868fdcfa10906a6f0ab2ef02006c7b86704",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:17.135Z"
+}

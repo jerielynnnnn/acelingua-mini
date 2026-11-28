@@ -1,0 +1,16 @@
+{
+  "key": "feead4b9bc8cca1fc267df4f18bb56e8595b8f63bb5a16e40621c92f08230b59",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "早",
+  "wordIds": [
+    308
+  ],
+  "audioPath": "/audio/google/zh/feead4b9bc8cca1fc267df4f18bb56e8595b8f63bb5a16e40621c92f08230b59.mp3",
+  "sha256": "de1a4cd34a2314eeb9ca70bf97429e22bf818479aa7e5fad3375440225ebe28d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:06.355Z"
+}

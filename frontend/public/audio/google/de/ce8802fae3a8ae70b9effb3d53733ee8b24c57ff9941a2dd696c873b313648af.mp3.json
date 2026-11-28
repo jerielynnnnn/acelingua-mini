@@ -1,0 +1,16 @@
+{
+  "key": "ce8802fae3a8ae70b9effb3d53733ee8b24c57ff9941a2dd696c873b313648af",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Fenster",
+  "wordIds": [
+    845
+  ],
+  "audioPath": "/audio/google/de/ce8802fae3a8ae70b9effb3d53733ee8b24c57ff9941a2dd696c873b313648af.mp3",
+  "sha256": "b1ca087274e765d860344fc13846e15bb27c55569cafe99430f89cb7765b9aff",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:36.090Z"
+}

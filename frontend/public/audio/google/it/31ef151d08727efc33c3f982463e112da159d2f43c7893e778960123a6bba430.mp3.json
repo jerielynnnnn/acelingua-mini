@@ -1,0 +1,16 @@
+{
+  "key": "31ef151d08727efc33c3f982463e112da159d2f43c7893e778960123a6bba430",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Il mio passaporto",
+  "wordIds": [
+    1051
+  ],
+  "audioPath": "/audio/google/it/31ef151d08727efc33c3f982463e112da159d2f43c7893e778960123a6bba430.mp3",
+  "sha256": "4b5707ad3398a2942fcd0096568698649b9b41f64dd49201d4552370b437da31",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:52.203Z"
+}

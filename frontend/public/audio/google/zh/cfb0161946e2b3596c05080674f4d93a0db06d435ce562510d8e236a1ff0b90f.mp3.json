@@ -1,0 +1,16 @@
+{
+  "key": "cfb0161946e2b3596c05080674f4d93a0db06d435ce562510d8e236a1ff0b90f",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "什么时候",
+  "wordIds": [
+    438
+  ],
+  "audioPath": "/audio/google/zh/cfb0161946e2b3596c05080674f4d93a0db06d435ce562510d8e236a1ff0b90f.mp3",
+  "sha256": "d247f2b5aea25f53226541239d5f1c8f555a1ce7b5108229e6773d5181e9baf1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:57.725Z"
+}

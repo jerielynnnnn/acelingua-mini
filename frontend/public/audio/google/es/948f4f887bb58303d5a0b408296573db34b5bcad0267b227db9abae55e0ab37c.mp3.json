@@ -1,0 +1,16 @@
+{
+  "key": "948f4f887bb58303d5a0b408296573db34b5bcad0267b227db9abae55e0ab37c",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Diez",
+  "wordIds": [
+    1095
+  ],
+  "audioPath": "/audio/google/es/948f4f887bb58303d5a0b408296573db34b5bcad0267b227db9abae55e0ab37c.mp3",
+  "sha256": "874209f88a081688e981ca905e4e2ba4f6b6a7a4df89ca4c99bde9b64571b880",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:02.982Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "c4b631ac2b54a611fdcb3af34b88f7f43e4de2c52e2954d138573e0c079bab29",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "哥哥",
+  "wordIds": [
+    349
+  ],
+  "audioPath": "/audio/google/zh/c4b631ac2b54a611fdcb3af34b88f7f43e4de2c52e2954d138573e0c079bab29.mp3",
+  "sha256": "1a7b271de99355887ad0109dce2fe76ad64111f580c3a73e0bb6cf4daf8c57ed",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:18.066Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "cacd65fcbff88b68c913fdb574467bd698934a1be4a585a067e96fd46117a5d5",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Ventana",
+  "wordIds": [
+    1145
+  ],
+  "audioPath": "/audio/google/es/cacd65fcbff88b68c913fdb574467bd698934a1be4a585a067e96fd46117a5d5.mp3",
+  "sha256": "0c01b8fe599122de0af70b206720c4d679cb0617a13f0cfbb8c242d788e03f4e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:25.374Z"
+}

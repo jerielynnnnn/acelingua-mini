@@ -1,0 +1,16 @@
+{
+  "key": "5c74112436e0e53c6d1524269899bf7d5666e483a7e749bdd9c5a12dbfc16301",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Lieto di conoscerla",
+  "wordIds": [
+    915
+  ],
+  "audioPath": "/audio/google/it/5c74112436e0e53c6d1524269899bf7d5666e483a7e749bdd9c5a12dbfc16301.mp3",
+  "sha256": "82d30258ee927ba1d54e7b4719aefcbefc8398c1785f9f2c5330d308ba604018",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:00.433Z"
+}

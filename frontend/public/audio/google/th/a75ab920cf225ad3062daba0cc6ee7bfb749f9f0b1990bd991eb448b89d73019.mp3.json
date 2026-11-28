@@ -1,0 +1,16 @@
+{
+  "key": "a75ab920cf225ad3062daba0cc6ee7bfb749f9f0b1990bd991eb448b89d73019",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สนามบิน",
+  "wordIds": [
+    574
+  ],
+  "audioPath": "/audio/google/th/a75ab920cf225ad3062daba0cc6ee7bfb749f9f0b1990bd991eb448b89d73019.mp3",
+  "sha256": "ccd117bee978da86a15687fc03dd55959072dda8d5932a469fa7f9a124c52db0",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:56.306Z"
+}

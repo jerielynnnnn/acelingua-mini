@@ -1,0 +1,16 @@
+{
+  "key": "76951420deb99d73e4008703502cb8360a0d4646b568571b525d871c6bd04e96",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "弟弟",
+  "wordIds": [
+    351
+  ],
+  "audioPath": "/audio/google/zh/76951420deb99d73e4008703502cb8360a0d4646b568571b525d871c6bd04e96.mp3",
+  "sha256": "7bac508a5675b2886b42a6a5a6a13c782f3a100bac177daef3312d2a4bdbc2a1",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:18.991Z"
+}

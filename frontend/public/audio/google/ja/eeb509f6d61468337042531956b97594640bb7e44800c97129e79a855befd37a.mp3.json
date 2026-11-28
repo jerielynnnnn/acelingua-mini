@@ -1,0 +1,16 @@
+{
+  "key": "eeb509f6d61468337042531956b97594640bb7e44800c97129e79a855befd37a",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "近く",
+  "wordIds": [
+    115
+  ],
+  "audioPath": "/audio/google/ja/eeb509f6d61468337042531956b97594640bb7e44800c97129e79a855befd37a.mp3",
+  "sha256": "074e3c5175394e50e098e9d8600f861a34e5a0a42c7e743feb81573335ede541",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.090Z"
+}

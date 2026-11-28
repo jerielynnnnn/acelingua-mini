@@ -1,0 +1,16 @@
+{
+  "key": "83c339fc4f0286ccf56d6c03eab677098c15ab619e0b9d978e3d02c0650b3fb3",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Sieben",
+  "wordIds": [
+    792
+  ],
+  "audioPath": "/audio/google/de/83c339fc4f0286ccf56d6c03eab677098c15ab619e0b9d978e3d02c0650b3fb3.mp3",
+  "sha256": "f56839f70d98661f1127aa1a5500adf969a0104956e0a50c2f86dd04eca93b0c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:12.623Z"
+}

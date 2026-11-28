@@ -1,0 +1,16 @@
+{
+  "key": "78d4960df2988b14e0e9a9dabc636c90d9a6cc899504377d4bedd109907c6217",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ich möchte das",
+  "wordIds": [
+    877
+  ],
+  "audioPath": "/audio/google/de/78d4960df2988b14e0e9a9dabc636c90d9a6cc899504377d4bedd109907c6217.mp3",
+  "sha256": "762e8ebb5c3593e993e15b3a979ff96b83a96923e392878eef6f2228a9f15758",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:49.992Z"
+}

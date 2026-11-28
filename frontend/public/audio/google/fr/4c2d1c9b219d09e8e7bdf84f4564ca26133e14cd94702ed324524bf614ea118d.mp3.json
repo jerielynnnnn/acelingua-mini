@@ -1,0 +1,16 @@
+{
+  "key": "4c2d1c9b219d09e8e7bdf84f4564ca26133e14cd94702ed324524bf614ea118d",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Mère",
+  "wordIds": [
+    646
+  ],
+  "audioPath": "/audio/google/fr/4c2d1c9b219d09e8e7bdf84f4564ca26133e14cd94702ed324524bf614ea118d.mp3",
+  "sha256": "ff4a999333fdcd77e693e0a30aaf47bd0c3de45f7478aadf90eb8f5ef87e357a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:19.126Z"
+}

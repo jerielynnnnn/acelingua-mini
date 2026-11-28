@@ -1,0 +1,16 @@
+{
+  "key": "9cce060fb248b62348c08f7e71b5bd6b87e5dcb15f13749b518f60d56adf3827",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "飛行機",
+  "wordIds": [
+    121
+  ],
+  "audioPath": "/audio/google/ja/9cce060fb248b62348c08f7e71b5bd6b87e5dcb15f13749b518f60d56adf3827.mp3",
+  "sha256": "deba1026f32496345a1e64dc4719548b4e2163432ddd0e1132377b15208cc03b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:36.880Z"
+}

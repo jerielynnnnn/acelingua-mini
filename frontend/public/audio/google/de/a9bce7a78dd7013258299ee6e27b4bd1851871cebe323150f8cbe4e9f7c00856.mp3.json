@@ -1,0 +1,16 @@
+{
+  "key": "a9bce7a78dd7013258299ee6e27b4bd1851871cebe323150f8cbe4e9f7c00856",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ich bin Anfänger",
+  "wordIds": [
+    783
+  ],
+  "audioPath": "/audio/google/de/a9bce7a78dd7013258299ee6e27b4bd1851871cebe323150f8cbe4e9f7c00856.mp3",
+  "sha256": "51474dc0b613541fc29ab321aa07a6009f82ec09b0bc36b7fe21b2be80fd5cdb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:09.144Z"
+}

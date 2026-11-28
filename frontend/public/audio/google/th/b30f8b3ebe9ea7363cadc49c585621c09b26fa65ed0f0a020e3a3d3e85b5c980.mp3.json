@@ -1,0 +1,16 @@
+{
+  "key": "b30f8b3ebe9ea7363cadc49c585621c09b26fa65ed0f0a020e3a3d3e85b5c980",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ทำไม",
+  "wordIds": [
+    590
+  ],
+  "audioPath": "/audio/google/th/b30f8b3ebe9ea7363cadc49c585621c09b26fa65ed0f0a020e3a3d3e85b5c980.mp3",
+  "sha256": "621379798a9b4916aa8981988e5ea476fbefd46712208c189228ccf2b2ad7a55",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:03.327Z"
+}

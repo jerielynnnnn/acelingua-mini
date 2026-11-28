@@ -1,0 +1,16 @@
+{
+  "key": "8c64175d8e0ba6322de6fef6b190d9f75fbb26461a0f114aa1a7dd398f7d379a",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Viernes",
+  "wordIds": [
+    1130
+  ],
+  "audioPath": "/audio/google/es/8c64175d8e0ba6322de6fef6b190d9f75fbb26461a0f114aa1a7dd398f7d379a.mp3",
+  "sha256": "79fbca653354d07bcdf3895ff5d085c0d7c0166435799a2cdd86c906810ccd22",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:18.662Z"
+}

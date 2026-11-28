@@ -1,0 +1,16 @@
+{
+  "key": "3a063258e18899a989c0e53d639e0ed98d2b5babf857849e7c0ac2900342fe81",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Essen",
+  "wordIds": [
+    846
+  ],
+  "audioPath": "/audio/google/de/3a063258e18899a989c0e53d639e0ed98d2b5babf857849e7c0ac2900342fe81.mp3",
+  "sha256": "bd14b7b5c6c1a144288b1659954d44ef57a50c5955f5d57e22d976635fe48024",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:36.462Z"
+}

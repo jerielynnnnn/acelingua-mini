@@ -1,0 +1,16 @@
+{
+  "key": "336e0aacc9286f3f8b65673831da4e6246a249eac2896c7be7c92f034ad0d1c0",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "妹妹",
+  "wordIds": [
+    350
+  ],
+  "audioPath": "/audio/google/zh/336e0aacc9286f3f8b65673831da4e6246a249eac2896c7be7c92f034ad0d1c0.mp3",
+  "sha256": "cdccae8b50db865e5e87a94b202317703546ba2f739d4844a0a2fb2486491eb6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:18.528Z"
+}

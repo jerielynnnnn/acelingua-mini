@@ -1,0 +1,16 @@
+{
+  "key": "6281a602707df1c6746ae96d922e6cd39ecc4762957e46c35d837af4ddfe3278",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Autobus",
+  "wordIds": [
+    1016
+  ],
+  "audioPath": "/audio/google/it/6281a602707df1c6746ae96d922e6cd39ecc4762957e46c35d837af4ddfe3278.mp3",
+  "sha256": "15c3b78576f1a919d311dd1784b847927696eae8d3437cd844d907bf4dcbac3e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:40.417Z"
+}

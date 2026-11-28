@@ -1,0 +1,16 @@
+{
+  "key": "e8927ad1386b75187ce84987f8b489e1c10001ba1c3489b61019e309496458c6",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Répétez, s'il vous plaît",
+  "wordIds": [
+    744
+  ],
+  "audioPath": "/audio/google/fr/e8927ad1386b75187ce84987f8b489e1c10001ba1c3489b61019e309496458c6.mp3",
+  "sha256": "40ea4ee218fa68e2328850fdb010ab568b8dbd2748c4c2baa33165a667f2c5ac",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:01.934Z"
+}

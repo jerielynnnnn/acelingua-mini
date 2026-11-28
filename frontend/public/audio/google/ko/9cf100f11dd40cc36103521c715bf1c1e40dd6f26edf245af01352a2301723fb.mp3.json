@@ -1,0 +1,16 @@
+{
+  "key": "9cf100f11dd40cc36103521c715bf1c1e40dd6f26edf245af01352a2301723fb",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "밥",
+  "wordIds": [
+    211
+  ],
+  "audioPath": "/audio/google/ko/9cf100f11dd40cc36103521c715bf1c1e40dd6f26edf245af01352a2301723fb.mp3",
+  "sha256": "d9b0d19d7de9f9ac7e2399c8561580ef195273de24dede2a0c8ef84bdee177ef",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:46.519Z"
+}

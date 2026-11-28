@@ -1,0 +1,16 @@
+{
+  "key": "afa04876bcdc0046e4ace0254ef90ec7404b75ff8143be6bdf4894264f96a397",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Manzana",
+  "wordIds": [
+    1114
+  ],
+  "audioPath": "/audio/google/es/afa04876bcdc0046e4ace0254ef90ec7404b75ff8143be6bdf4894264f96a397.mp3",
+  "sha256": "d7ca5f46ce0e9fc04d6e224e2a5aff46c68acd4a8614bc37c4a7151fdeece594",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:11.408Z"
+}

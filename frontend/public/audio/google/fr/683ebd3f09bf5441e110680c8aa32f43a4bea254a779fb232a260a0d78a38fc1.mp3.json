@@ -1,0 +1,16 @@
+{
+  "key": "683ebd3f09bf5441e110680c8aa32f43a4bea254a779fb232a260a0d78a38fc1",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Où est-ce ?",
+  "wordIds": [
+    737
+  ],
+  "audioPath": "/audio/google/fr/683ebd3f09bf5441e110680c8aa32f43a4bea254a779fb232a260a0d78a38fc1.mp3",
+  "sha256": "aff37e4f16728762ba62d2951b7b167f714a503bc89483f41a60757765df5c8d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:59.125Z"
+}

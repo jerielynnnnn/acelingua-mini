@@ -1,0 +1,16 @@
+{
+  "key": "5ab0a1dd1cd0d3813a1bcdf03c419f50025c30eee71afdde7df09e88868d2862",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Andare",
+  "wordIds": [
+    1002
+  ],
+  "audioPath": "/audio/google/it/5ab0a1dd1cd0d3813a1bcdf03c419f50025c30eee71afdde7df09e88868d2862.mp3",
+  "sha256": "451e0cc6c1f1a7774d6b1ec0e1e91f61822bb67f0ad5036f55dbbcab2ba55827",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:34.064Z"
+}

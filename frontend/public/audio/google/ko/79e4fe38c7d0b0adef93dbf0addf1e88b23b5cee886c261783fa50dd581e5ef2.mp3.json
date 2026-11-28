@@ -1,0 +1,16 @@
+{
+  "key": "79e4fe38c7d0b0adef93dbf0addf1e88b23b5cee886c261783fa50dd581e5ef2",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "현금",
+  "wordIds": [
+    279
+  ],
+  "audioPath": "/audio/google/ko/79e4fe38c7d0b0adef93dbf0addf1e88b23b5cee886c261783fa50dd581e5ef2.mp3",
+  "sha256": "ab25b3c3cfe58d430759c41ade2b8ee80b5d5dcb5371542b7b2bdbc256432c6a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:56.984Z"
+}

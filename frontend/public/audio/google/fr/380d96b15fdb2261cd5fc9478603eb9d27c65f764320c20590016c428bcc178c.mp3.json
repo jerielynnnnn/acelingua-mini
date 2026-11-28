@@ -1,0 +1,16 @@
+{
+  "key": "380d96b15fdb2261cd5fc9478603eb9d27c65f764320c20590016c428bcc178c",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Dix",
+  "wordIds": [
+    645
+  ],
+  "audioPath": "/audio/google/fr/380d96b15fdb2261cd5fc9478603eb9d27c65f764320c20590016c428bcc178c.mp3",
+  "sha256": "3a37d8cf866c586e446bc5df4679555b18bc79ffa2d20a7dc99384b98eb0a27c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:18.652Z"
+}

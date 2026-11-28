@@ -1,0 +1,16 @@
+{
+  "key": "3d1e505870311b757eeb3bdce9d34c44092a2c41ae327222bc4c325761a68657",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "蔬菜",
+  "wordIds": [
+    365
+  ],
+  "audioPath": "/audio/google/zh/3d1e505870311b757eeb3bdce9d34c44092a2c41ae327222bc4c325761a68657.mp3",
+  "sha256": "9051be1fbcd5b39a92f50ac11674977bdd7bc55f53fc39e85804db5decacaf46",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:25.273Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "998276f7724ce660370899060e9c7dcd9907660cd9c8a154bc1589b6a294806e",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ใบเสร็จ",
+  "wordIds": [
+    582
+  ],
+  "audioPath": "/audio/google/th/998276f7724ce660370899060e9c7dcd9907660cd9c8a154bc1589b6a294806e.mp3",
+  "sha256": "8620d726bf79e11e2ca9a9e48ef7c9886139d85d45dca863b4b69fed5033f2a7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:59.832Z"
+}

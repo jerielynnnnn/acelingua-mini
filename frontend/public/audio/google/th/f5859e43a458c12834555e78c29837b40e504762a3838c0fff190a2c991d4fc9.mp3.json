@@ -1,0 +1,16 @@
+{
+  "key": "f5859e43a458c12834555e78c29837b40e504762a3838c0fff190a2c991d4fc9",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กรุณาพูดอีกครั้ง",
+  "wordIds": [
+    594
+  ],
+  "audioPath": "/audio/google/th/f5859e43a458c12834555e78c29837b40e504762a3838c0fff190a2c991d4fc9.mp3",
+  "sha256": "13255d9724695a03361fc9454d52ee04e9adb86c4de3fd24436b0b820401c36d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:05.182Z"
+}

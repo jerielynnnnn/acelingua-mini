@@ -1,0 +1,16 @@
+{
+  "key": "ef5ed8367e114426909a0adc8337c00c04d02cd068316abc61142174a96af064",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Dienstag",
+  "wordIds": [
+    827
+  ],
+  "audioPath": "/audio/google/de/ef5ed8367e114426909a0adc8337c00c04d02cd068316abc61142174a96af064.mp3",
+  "sha256": "809ed0ea6e9ce4009f20f9130f7c68826b58d256ee588a6f62a6f442732cd80c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:28.411Z"
+}

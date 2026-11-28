@@ -1,0 +1,16 @@
+{
+  "key": "d757194b2edf85a9bdfb1255edee4a5d5b50d430082660f35035d42cab398921",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Riz",
+  "wordIds": [
+    661
+  ],
+  "audioPath": "/audio/google/fr/d757194b2edf85a9bdfb1255edee4a5d5b50d430082660f35035d42cab398921.mp3",
+  "sha256": "a7abf41ad4e625fc4ae3139cfb11818771fb8ff1f5159891ed8f94ead5c5be0b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:25.811Z"
+}

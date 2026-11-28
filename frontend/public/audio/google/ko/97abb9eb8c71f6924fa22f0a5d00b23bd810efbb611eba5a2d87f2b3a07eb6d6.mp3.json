@@ -1,0 +1,16 @@
+{
+  "key": "97abb9eb8c71f6924fa22f0a5d00b23bd810efbb611eba5a2d87f2b3a07eb6d6",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "비행기",
+  "wordIds": [
+    271
+  ],
+  "audioPath": "/audio/google/ko/97abb9eb8c71f6924fa22f0a5d00b23bd810efbb611eba5a2d87f2b3a07eb6d6.mp3",
+  "sha256": "93dc16fbd5c201c2290ea8cb17a72ad66524a402c398f5d4bc35c21b52418706",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:53.307Z"
+}

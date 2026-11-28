@@ -1,0 +1,16 @@
+{
+  "key": "abf9b91325f55ad0f6785094baafc65fadb3f1d9576f8fc0927ceab107c64171",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เพื่อน",
+  "wordIds": [
+    502
+  ],
+  "audioPath": "/audio/google/th/abf9b91325f55ad0f6785094baafc65fadb3f1d9576f8fc0927ceab107c64171.mp3",
+  "sha256": "b17a1486a8ff65139ac7eaa6cc7f44791b51642af4b955f1d7353341ba73cd0a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:23.745Z"
+}

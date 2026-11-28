@@ -1,0 +1,16 @@
+{
+  "key": "b086ace4d47f498cfa0df8bf20dddd6fe0862d3c346141c461cb583a5b1f4d5d",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "餐厅",
+  "wordIds": [
+    409
+  ],
+  "audioPath": "/audio/google/zh/b086ace4d47f498cfa0df8bf20dddd6fe0862d3c346141c461cb583a5b1f4d5d.mp3",
+  "sha256": "8dad064fe99b3cee501cb7ce5ffe5e01acabeacc89f7dba8e09812d1dc9bc596",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:45.124Z"
+}

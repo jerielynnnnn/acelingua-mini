@@ -1,0 +1,16 @@
+{
+  "key": "37fcf955efde8624093d9411882515f63408376df5a3e6d6422469e47b9392e8",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Billet",
+  "wordIds": [
+    723
+  ],
+  "audioPath": "/audio/google/fr/37fcf955efde8624093d9411882515f63408376df5a3e6d6422469e47b9392e8.mp3",
+  "sha256": "bd3d9b38358907e6cbb1e6776d036eff8ff26382a60bf18737b4ecf5ba8f2334",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:53.777Z"
+}

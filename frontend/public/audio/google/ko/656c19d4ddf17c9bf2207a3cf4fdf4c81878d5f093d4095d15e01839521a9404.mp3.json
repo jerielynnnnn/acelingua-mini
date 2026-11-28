@@ -1,0 +1,16 @@
+{
+  "key": "656c19d4ddf17c9bf2207a3cf4fdf4c81878d5f093d4095d15e01839521a9404",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "이름이 뭐예요",
+  "wordIds": [
+    177
+  ],
+  "audioPath": "/audio/google/ko/656c19d4ddf17c9bf2207a3cf4fdf4c81878d5f093d4095d15e01839521a9404.mp3",
+  "sha256": "164d12918129848737129d7731eb71f96b5f3479e73d0fb85984ca5dadd946bd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:41.927Z"
+}

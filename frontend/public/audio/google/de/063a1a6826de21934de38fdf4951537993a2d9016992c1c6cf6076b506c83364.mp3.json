@@ -1,0 +1,16 @@
+{
+  "key": "063a1a6826de21934de38fdf4951537993a2d9016992c1c6cf6076b506c83364",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Rosa",
+  "wordIds": [
+    823
+  ],
+  "audioPath": "/audio/google/de/063a1a6826de21934de38fdf4951537993a2d9016992c1c6cf6076b506c83364.mp3",
+  "sha256": "fc977313d57348addf6411dfdabbb8960c679b02c270362b2fad43e04dd0b6eb",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:26.651Z"
+}

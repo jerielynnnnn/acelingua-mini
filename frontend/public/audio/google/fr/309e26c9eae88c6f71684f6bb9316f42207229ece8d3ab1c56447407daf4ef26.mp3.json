@@ -1,0 +1,16 @@
+{
+  "key": "309e26c9eae88c6f71684f6bb9316f42207229ece8d3ab1c56447407daf4ef26",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Grand frère",
+  "wordIds": [
+    649
+  ],
+  "audioPath": "/audio/google/fr/309e26c9eae88c6f71684f6bb9316f42207229ece8d3ab1c56447407daf4ef26.mp3",
+  "sha256": "cb22d0733a0c0ece380b8e29b17906648a5c36a6832347cf870b3ba6e91afa0d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:20.438Z"
+}

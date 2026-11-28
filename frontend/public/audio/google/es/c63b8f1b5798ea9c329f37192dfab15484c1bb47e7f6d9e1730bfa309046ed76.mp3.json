@@ -1,0 +1,16 @@
+{
+  "key": "c63b8f1b5798ea9c329f37192dfab15484c1bb47e7f6d9e1730bfa309046ed76",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Dos",
+  "wordIds": [
+    1087
+  ],
+  "audioPath": "/audio/google/es/c63b8f1b5798ea9c329f37192dfab15484c1bb47e7f6d9e1730bfa309046ed76.mp3",
+  "sha256": "d16d9202c5aaabd766e29ece9b806fe0cb960be916f49a6aa806e935b22ddada",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:59.336Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "83a884924df5fd039faed1f6cad83ff55f4ee145e6cb1b56f2e1f27b1fcd9409",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Heft",
+  "wordIds": [
+    838
+  ],
+  "audioPath": "/audio/google/de/83a884924df5fd039faed1f6cad83ff55f4ee145e6cb1b56f2e1f27b1fcd9409.mp3",
+  "sha256": "b08d142085123ebc8c0c70d8ad81e2aad0ff9d0caeac23e1948a67478b7dd246",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:32.899Z"
+}

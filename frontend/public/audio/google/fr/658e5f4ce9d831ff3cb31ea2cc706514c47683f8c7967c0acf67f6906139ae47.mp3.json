@@ -1,0 +1,16 @@
+{
+  "key": "658e5f4ce9d831ff3cb31ea2cc706514c47683f8c7967c0acf67f6906139ae47",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Petit frère",
+  "wordIds": [
+    651
+  ],
+  "audioPath": "/audio/google/fr/658e5f4ce9d831ff3cb31ea2cc706514c47683f8c7967c0acf67f6906139ae47.mp3",
+  "sha256": "fad8587c6dce8d9241a64f8247fa588b8bf21c3abc045dfb370e108617e9eb27",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:21.412Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "d20a57036438668a465ccac2d016b7717dc1d7c51eb69f98c267c59618b8581d",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Martedì",
+  "wordIds": [
+    977
+  ],
+  "audioPath": "/audio/google/it/d20a57036438668a465ccac2d016b7717dc1d7c51eb69f98c267c59618b8581d.mp3",
+  "sha256": "8d8092a82289b959e833897afa3ee917913cc91c78605571ff51e68cbace9695",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:22.928Z"
+}

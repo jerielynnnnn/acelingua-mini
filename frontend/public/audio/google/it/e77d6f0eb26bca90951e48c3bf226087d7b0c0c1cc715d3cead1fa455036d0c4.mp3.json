@@ -1,0 +1,16 @@
+{
+  "key": "e77d6f0eb26bca90951e48c3bf226087d7b0c0c1cc715d3cead1fa455036d0c4",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Bambino",
+  "wordIds": [
+    953
+  ],
+  "audioPath": "/audio/google/it/e77d6f0eb26bca90951e48c3bf226087d7b0c0c1cc715d3cead1fa455036d0c4.mp3",
+  "sha256": "2019070f01a62a642fbfdb0bc91636f92a432ea052be2e5ec1a7ac366633c7fe",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:12.037Z"
+}

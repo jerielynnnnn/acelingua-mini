@@ -1,0 +1,16 @@
+{
+  "key": "89bf5b7e436cb8cc287cb464bb3cc8f3603f18022dc4f90f43e5ba9088578fb9",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "パン",
+  "wordIds": [
+    60
+  ],
+  "audioPath": "/audio/google/ja/89bf5b7e436cb8cc287cb464bb3cc8f3603f18022dc4f90f43e5ba9088578fb9.mp3",
+  "sha256": "4d797c083488ddfaa7da421ea60d69dd8b7cd64c0730169a45fda954d108a776",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.412Z"
+}

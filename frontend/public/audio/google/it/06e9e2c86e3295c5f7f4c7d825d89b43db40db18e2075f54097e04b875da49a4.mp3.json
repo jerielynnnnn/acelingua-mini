@@ -1,0 +1,16 @@
+{
+  "key": "06e9e2c86e3295c5f7f4c7d825d89b43db40db18e2075f54097e04b875da49a4",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Nessun problema",
+  "wordIds": [
+    921
+  ],
+  "audioPath": "/audio/google/it/06e9e2c86e3295c5f7f4c7d825d89b43db40db18e2075f54097e04b875da49a4.mp3",
+  "sha256": "c138a6c7c9625946f6b7ec6032b5b63e06b126a143bbec064455629697a29b02",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:00.858Z"
+}

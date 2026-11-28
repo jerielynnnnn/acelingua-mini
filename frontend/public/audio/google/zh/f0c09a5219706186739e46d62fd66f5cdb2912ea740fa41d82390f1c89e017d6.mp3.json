@@ -1,0 +1,16 @@
+{
+  "key": "f0c09a5219706186739e46d62fd66f5cdb2912ea740fa41d82390f1c89e017d6",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "出租车",
+  "wordIds": [
+    418
+  ],
+  "audioPath": "/audio/google/zh/f0c09a5219706186739e46d62fd66f5cdb2912ea740fa41d82390f1c89e017d6.mp3",
+  "sha256": "df0b728e271797295b61583c641ad3e77ea89d6f53e0a4c59e0c610ce47e83fe",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:49.187Z"
+}

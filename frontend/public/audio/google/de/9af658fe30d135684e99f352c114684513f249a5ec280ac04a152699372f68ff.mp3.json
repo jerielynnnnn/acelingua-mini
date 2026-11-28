@@ -1,0 +1,16 @@
+{
+  "key": "9af658fe30d135684e99f352c114684513f249a5ec280ac04a152699372f68ff",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ich komme von den Philippinen",
+  "wordIds": [
+    780
+  ],
+  "audioPath": "/audio/google/de/9af658fe30d135684e99f352c114684513f249a5ec280ac04a152699372f68ff.mp3",
+  "sha256": "a3cc63936611a41d33c75ba8894a49b9afef4d5e90e6b8d8bba9cf268d08c471",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:08.311Z"
+}

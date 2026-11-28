@@ -1,0 +1,16 @@
+{
+  "key": "1203c6cdac1651b133947edc93b14ca0686d74f9d3fb978452710c0eb939e202",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "자동차",
+  "wordIds": [
+    270
+  ],
+  "audioPath": "/audio/google/ko/1203c6cdac1651b133947edc93b14ca0686d74f9d3fb978452710c0eb939e202.mp3",
+  "sha256": "dbfe32941c93e4881f87f6846b313d592d55b2d17d9e505ea98a4adfafea9aea",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:52.827Z"
+}

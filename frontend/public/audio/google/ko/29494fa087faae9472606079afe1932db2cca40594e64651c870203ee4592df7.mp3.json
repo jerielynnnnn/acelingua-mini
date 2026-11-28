@@ -1,0 +1,16 @@
+{
+  "key": "29494fa087faae9472606079afe1932db2cca40594e64651c870203ee4592df7",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "영업 종료",
+  "wordIds": [
+    285
+  ],
+  "audioPath": "/audio/google/ko/29494fa087faae9472606079afe1932db2cca40594e64651c870203ee4592df7.mp3",
+  "sha256": "100f6c5b571ec00434c90a778ef4a3924bb80ca534b785a35a53820365a91411",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:57:59.806Z"
+}

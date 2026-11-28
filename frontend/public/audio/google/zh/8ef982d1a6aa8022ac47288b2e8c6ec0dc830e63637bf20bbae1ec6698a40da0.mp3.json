@@ -1,0 +1,16 @@
+{
+  "key": "8ef982d1a6aa8022ac47288b2e8c6ec0dc830e63637bf20bbae1ec6698a40da0",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "怎么",
+  "wordIds": [
+    441
+  ],
+  "audioPath": "/audio/google/zh/8ef982d1a6aa8022ac47288b2e8c6ec0dc830e63637bf20bbae1ec6698a40da0.mp3",
+  "sha256": "931bc75c422559b0ef33fce9ff42ff62a3da7f8ecfa101d9ca3d22d33b608930",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:58.993Z"
+}

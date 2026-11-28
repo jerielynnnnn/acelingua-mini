@@ -1,0 +1,16 @@
+{
+  "key": "858abc027b930efd556f4b807ba886e07b4edfc923967eff2cb0901c0101d422",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "โรงพยาบาล",
+  "wordIds": [
+    557
+  ],
+  "audioPath": "/audio/google/th/858abc027b930efd556f4b807ba886e07b4edfc923967eff2cb0901c0101d422.mp3",
+  "sha256": "76f0531e1ca1c82e07294587c11d1305302dc482acff4f53ba27f09968ea8725",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:48.481Z"
+}

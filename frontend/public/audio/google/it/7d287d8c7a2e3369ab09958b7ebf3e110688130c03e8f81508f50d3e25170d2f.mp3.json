@@ -1,0 +1,16 @@
+{
+  "key": "7d287d8c7a2e3369ab09958b7ebf3e110688130c03e8f81508f50d3e25170d2f",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Aeroporto",
+  "wordIds": [
+    1024
+  ],
+  "audioPath": "/audio/google/it/7d287d8c7a2e3369ab09958b7ebf3e110688130c03e8f81508f50d3e25170d2f.mp3",
+  "sha256": "965c9e21547640b2f8eea801697c2e8aef01a6a506ab052f357247f191a9b2a2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:43.975Z"
+}

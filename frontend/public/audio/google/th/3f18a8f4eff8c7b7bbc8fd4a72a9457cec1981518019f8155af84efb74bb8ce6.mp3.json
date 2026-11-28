@@ -1,0 +1,16 @@
+{
+  "key": "3f18a8f4eff8c7b7bbc8fd4a72a9457cec1981518019f8155af84efb74bb8ce6",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เป็นนักเรียน",
+  "wordIds": [
+    478
+  ],
+  "audioPath": "/audio/google/th/3f18a8f4eff8c7b7bbc8fd4a72a9457cec1981518019f8155af84efb74bb8ce6.mp3",
+  "sha256": "20662f2b179489cd49435a35ecd525d9d16175d84dfc0c8aab4f59f5795d0677",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:13.480Z"
+}

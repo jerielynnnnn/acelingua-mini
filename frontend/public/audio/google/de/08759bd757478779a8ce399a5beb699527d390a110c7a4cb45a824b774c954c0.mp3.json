@@ -1,0 +1,16 @@
+{
+  "key": "08759bd757478779a8ce399a5beb699527d390a110c7a4cb45a824b774c954c0",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Flughafen",
+  "wordIds": [
+    874
+  ],
+  "audioPath": "/audio/google/de/08759bd757478779a8ce399a5beb699527d390a110c7a4cb45a824b774c954c0.mp3",
+  "sha256": "155d0ea6eb437bbfdeefb0c6f62b052eab8842a415eea91333248b7766c2fbfc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:49.122Z"
+}

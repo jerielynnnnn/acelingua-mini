@@ -1,0 +1,16 @@
+{
+  "key": "e72adc2017a771d4d28b0bd92c2b1263f5af8be11e1e2c51050473ea4afc49cc",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Gauche",
+  "wordIds": [
+    712
+  ],
+  "audioPath": "/audio/google/fr/e72adc2017a771d4d28b0bd92c2b1263f5af8be11e1e2c51050473ea4afc49cc.mp3",
+  "sha256": "923e587065a256f766bd902b439073df0a3d13a8744acd12edf12b617caa4f95",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:48.757Z"
+}

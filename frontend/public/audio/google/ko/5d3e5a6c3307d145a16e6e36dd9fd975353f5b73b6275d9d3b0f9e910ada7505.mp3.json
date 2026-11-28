@@ -1,0 +1,16 @@
+{
+  "key": "5d3e5a6c3307d145a16e6e36dd9fd975353f5b73b6275d9d3b0f9e910ada7505",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "은행",
+  "wordIds": [
+    258
+  ],
+  "audioPath": "/audio/google/ko/5d3e5a6c3307d145a16e6e36dd9fd975353f5b73b6275d9d3b0f9e910ada7505.mp3",
+  "sha256": "1bf9b6f7a43275e874bd404bee144ec7176c697868b76bcc962907fbd2ca3020",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:53.190Z"
+}

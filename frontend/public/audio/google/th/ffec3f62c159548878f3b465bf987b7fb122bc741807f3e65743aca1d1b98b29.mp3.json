@@ -1,0 +1,16 @@
+{
+  "key": "ffec3f62c159548878f3b465bf987b7fb122bc741807f3e65743aca1d1b98b29",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ปิด",
+  "wordIds": [
+    585
+  ],
+  "audioPath": "/audio/google/th/ffec3f62c159548878f3b465bf987b7fb122bc741807f3e65743aca1d1b98b29.mp3",
+  "sha256": "8a8ff025be5635fd7a5c99a83f0268922267d3c0d74ff92f96f0d91191122a90",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:01.088Z"
+}

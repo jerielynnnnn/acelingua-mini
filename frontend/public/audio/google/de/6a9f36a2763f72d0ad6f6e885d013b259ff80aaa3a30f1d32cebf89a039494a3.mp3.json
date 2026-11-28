@@ -1,0 +1,16 @@
+{
+  "key": "6a9f36a2763f72d0ad6f6e885d013b259ff80aaa3a30f1d32cebf89a039494a3",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Kaffee",
+  "wordIds": [
+    808
+  ],
+  "audioPath": "/audio/google/de/6a9f36a2763f72d0ad6f6e885d013b259ff80aaa3a30f1d32cebf89a039494a3.mp3",
+  "sha256": "88a9dcfbb71651c83b07c77bff331f5e3b152033b809dd4299af2f6b8cf7e1c7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:19.786Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "8bb178e98307b9d44c7ebe1ca49d708edb10039e6d02ba89c79f9af2cc462aa3",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Due",
+  "wordIds": [
+    937
+  ],
+  "audioPath": "/audio/google/it/8bb178e98307b9d44c7ebe1ca49d708edb10039e6d02ba89c79f9af2cc462aa3.mp3",
+  "sha256": "1a4917b5b4ee21222509931decac3983a95f3c2387359839f277f3697fae7fd4",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:04.859Z"
+}

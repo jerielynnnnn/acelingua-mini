@@ -1,0 +1,16 @@
+{
+  "key": "d0f923867932d7ab681643fa7e82f41bbdc7535debf32ecc5cd9ac5c2940c41a",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Magasin",
+  "wordIds": [
+    733
+  ],
+  "audioPath": "/audio/google/fr/d0f923867932d7ab681643fa7e82f41bbdc7535debf32ecc5cd9ac5c2940c41a.mp3",
+  "sha256": "0d08997cd8ce727f2b94b9dce96cb9a613a93664b7aaa5d68c09fa5a9d6118fe",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:57.871Z"
+}

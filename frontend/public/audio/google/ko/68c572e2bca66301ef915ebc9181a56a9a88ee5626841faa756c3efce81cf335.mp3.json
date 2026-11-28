@@ -1,0 +1,16 @@
+{
+  "key": "68c572e2bca66301ef915ebc9181a56a9a88ee5626841faa756c3efce81cf335",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "다시 말해 주세요",
+  "wordIds": [
+    294
+  ],
+  "audioPath": "/audio/google/ko/68c572e2bca66301ef915ebc9181a56a9a88ee5626841faa756c3efce81cf335.mp3",
+  "sha256": "80bc7dbdf848f6c8b777d3f4aa4c77092ba48b8d35b122139820242a6e487a3b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:03.724Z"
+}

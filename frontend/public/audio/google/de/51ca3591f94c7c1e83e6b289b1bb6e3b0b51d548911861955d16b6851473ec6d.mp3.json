@@ -1,0 +1,16 @@
+{
+  "key": "51ca3591f94c7c1e83e6b289b1bb6e3b0b51d548911861955d16b6851473ec6d",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Tür",
+  "wordIds": [
+    844
+  ],
+  "audioPath": "/audio/google/de/51ca3591f94c7c1e83e6b289b1bb6e3b0b51d548911861955d16b6851473ec6d.mp3",
+  "sha256": "e252ef522f8809acdfbb261663292e3849c3599e786dbf39d748f6d253269e96",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:35.564Z"
+}

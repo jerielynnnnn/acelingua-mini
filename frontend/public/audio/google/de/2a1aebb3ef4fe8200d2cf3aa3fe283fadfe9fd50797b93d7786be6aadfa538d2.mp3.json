@@ -1,0 +1,16 @@
+{
+  "key": "2a1aebb3ef4fe8200d2cf3aa3fe283fadfe9fd50797b93d7786be6aadfa538d2",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Trinken",
+  "wordIds": [
+    847
+  ],
+  "audioPath": "/audio/google/de/2a1aebb3ef4fe8200d2cf3aa3fe283fadfe9fd50797b93d7786be6aadfa538d2.mp3",
+  "sha256": "36d109b9a1ac7b6ed9428034b40889af01f2d31bbfdefb9c3dd45c149cf2851b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:36.944Z"
+}

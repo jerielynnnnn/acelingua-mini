@@ -1,0 +1,16 @@
+{
+  "key": "d3a01f93c18f7dd6e38153c6313aca42149879ae886ee4943a151730bc02f260",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Deux",
+  "wordIds": [
+    637
+  ],
+  "audioPath": "/audio/google/fr/d3a01f93c18f7dd6e38153c6313aca42149879ae886ee4943a151730bc02f260.mp3",
+  "sha256": "3d1ba7da27d78fa58e703ca58502c427278548b433af5c56ce3dfa53127f06f5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:15.035Z"
+}

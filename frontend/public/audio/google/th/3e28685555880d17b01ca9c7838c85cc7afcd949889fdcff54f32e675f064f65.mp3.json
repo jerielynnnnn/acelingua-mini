@@ -1,0 +1,16 @@
+{
+  "key": "3e28685555880d17b01ca9c7838c85cc7afcd949889fdcff54f32e675f064f65",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ผัก",
+  "wordIds": [
+    515
+  ],
+  "audioPath": "/audio/google/th/3e28685555880d17b01ca9c7838c85cc7afcd949889fdcff54f32e675f064f65.mp3",
+  "sha256": "2da671996126ebea123e30ee555782488c02fd5e193c009c1eef817361d9a1dc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:29.565Z"
+}

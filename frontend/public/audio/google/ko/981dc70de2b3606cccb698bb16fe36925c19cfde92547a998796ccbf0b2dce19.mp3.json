@@ -1,0 +1,16 @@
+{
+  "key": "981dc70de2b3606cccb698bb16fe36925c19cfde92547a998796ccbf0b2dce19",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "친구",
+  "wordIds": [
+    202
+  ],
+  "audioPath": "/audio/google/ko/981dc70de2b3606cccb698bb16fe36925c19cfde92547a998796ccbf0b2dce19.mp3",
+  "sha256": "582ae96ee1182dfaf44c267453c26c0688fdb70e78074395b1a3a4b16fbbb84d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:45.428Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "45d0a6fbafbe8df26b9da7bcc6b2a62163fb896c7b76248fc3f7c97396ed0489",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Contanti",
+  "wordIds": [
+    1029
+  ],
+  "audioPath": "/audio/google/it/45d0a6fbafbe8df26b9da7bcc6b2a62163fb896c7b76248fc3f7c97396ed0489.mp3",
+  "sha256": "a79d0da76ccc7ddbd82190196b05918a43e2d6c6bcdcfffda6750c5176b397b9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:45.396Z"
+}

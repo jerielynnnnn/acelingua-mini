@@ -1,0 +1,16 @@
+{
+  "key": "35dce154a08475b42a4b38786608ca57498a4fc89c26c7a0e063feeba6e82841",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Gare",
+  "wordIds": [
+    711
+  ],
+  "audioPath": "/audio/google/fr/35dce154a08475b42a4b38786608ca57498a4fc89c26c7a0e063feeba6e82841.mp3",
+  "sha256": "ba2dbaa69924864ee05b6a45b71dfd6229e2c9937993bcb5ba76a04b50bd30d8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:48.335Z"
+}

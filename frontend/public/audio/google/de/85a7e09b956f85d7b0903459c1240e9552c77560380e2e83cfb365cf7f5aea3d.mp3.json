@@ -1,0 +1,16 @@
+{
+  "key": "85a7e09b956f85d7b0903459c1240e9552c77560380e2e83cfb365cf7f5aea3d",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Fahrrad",
+  "wordIds": [
+    869
+  ],
+  "audioPath": "/audio/google/de/85a7e09b956f85d7b0903459c1240e9552c77560380e2e83cfb365cf7f5aea3d.mp3",
+  "sha256": "6b6d170f9f0d7ce6b8a85de769b80a1158685fac7058d12d94026b7a945a1116",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:46.829Z"
+}

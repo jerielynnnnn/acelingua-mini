@@ -1,0 +1,16 @@
+{
+  "key": "b04ac039dece2ff728902a120a35241d78a9ab6776eb4bb0194487600fa61444",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Banca",
+  "wordIds": [
+    1008
+  ],
+  "audioPath": "/audio/google/it/b04ac039dece2ff728902a120a35241d78a9ab6776eb4bb0194487600fa61444.mp3",
+  "sha256": "c7d1d2dee7add1bd230a94ac764a1b64deea9e64c25eea8560f272be4c81086e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:36.769Z"
+}

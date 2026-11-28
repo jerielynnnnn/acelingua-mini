@@ -1,0 +1,16 @@
+{
+  "key": "ed7c3744b10c61ff9935b84eb7105e39b0ff179654d5d4c982247556770472b8",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "학교",
+  "wordIds": [
+    256
+  ],
+  "audioPath": "/audio/google/ko/ed7c3744b10c61ff9935b84eb7105e39b0ff179654d5d4c982247556770472b8.mp3",
+  "sha256": "8143413b1bcf49141ef815e9af2a59743182656d8346671ad97698104d2c219d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:52.909Z"
+}

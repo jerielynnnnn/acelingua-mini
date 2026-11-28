@@ -1,0 +1,16 @@
+{
+  "key": "7aef675c59a735948585854345a6a56695a41384642030e04e4b6f1a5ca5b9a4",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "附近",
+  "wordIds": [
+    415
+  ],
+  "audioPath": "/audio/google/zh/7aef675c59a735948585854345a6a56695a41384642030e04e4b6f1a5ca5b9a4.mp3",
+  "sha256": "ed8edc6220544eb1b97062a1c2bb9d9977813738828730806e19f4f5a5404910",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:47.701Z"
+}

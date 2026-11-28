@@ -1,0 +1,16 @@
+{
+  "key": "6226ac96b40db5da5c12dbae7f07c1eb80b6cd2d5a39452bec8325f11b5617f3",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "カードは使えますか",
+  "wordIds": [
+    128
+  ],
+  "audioPath": "/audio/google/ja/6226ac96b40db5da5c12dbae7f07c1eb80b6cd2d5a39452bec8325f11b5617f3.mp3",
+  "sha256": "826b46f178950f7413e2315fb39c80fb3bb1082c65759a286332a57b2033b092",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:37.418Z"
+}

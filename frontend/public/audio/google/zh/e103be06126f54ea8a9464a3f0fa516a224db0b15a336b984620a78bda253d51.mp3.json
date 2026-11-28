@@ -1,0 +1,16 @@
+{
+  "key": "e103be06126f54ea8a9464a3f0fa516a224db0b15a336b984620a78bda253d51",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "已打烊",
+  "wordIds": [
+    435
+  ],
+  "audioPath": "/audio/google/zh/e103be06126f54ea8a9464a3f0fa516a224db0b15a336b984620a78bda253d51.mp3",
+  "sha256": "96196dc1542404ec21c2c80c221415a51cf4c14f8310f6b6d2eef1855d9d0d0f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:56.385Z"
+}

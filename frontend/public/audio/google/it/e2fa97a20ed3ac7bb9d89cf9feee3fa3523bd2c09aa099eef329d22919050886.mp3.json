@@ -1,0 +1,16 @@
+{
+  "key": "e2fa97a20ed3ac7bb9d89cf9feee3fa3523bd2c09aa099eef329d22919050886",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Tè",
+  "wordIds": [
+    957
+  ],
+  "audioPath": "/audio/google/it/e2fa97a20ed3ac7bb9d89cf9feee3fa3523bd2c09aa099eef329d22919050886.mp3",
+  "sha256": "a30131f756b586d2653fd4e9b7e8fad55a991d99188ef74027dc2fc4c7386af8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:13.814Z"
+}

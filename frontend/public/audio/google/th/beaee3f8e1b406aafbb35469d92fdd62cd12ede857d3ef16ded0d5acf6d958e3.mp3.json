@@ -1,0 +1,16 @@
+{
+  "key": "beaee3f8e1b406aafbb35469d92fdd62cd12ede857d3ef16ded0d5acf6d958e3",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "น้ำ",
+  "wordIds": [
+    506
+  ],
+  "audioPath": "/audio/google/th/beaee3f8e1b406aafbb35469d92fdd62cd12ede857d3ef16ded0d5acf6d958e3.mp3",
+  "sha256": "a8f1ad8126d8d6d94a7274443e2f79581737ce64ccf33116ccad8f387bf9afdc",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:25.512Z"
+}

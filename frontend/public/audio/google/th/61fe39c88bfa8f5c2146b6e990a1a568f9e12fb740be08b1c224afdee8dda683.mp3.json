@@ -1,0 +1,16 @@
+{
+  "key": "61fe39c88bfa8f5c2146b6e990a1a568f9e12fb740be08b1c224afdee8dda683",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "รับบัตรไหม",
+  "wordIds": [
+    578
+  ],
+  "audioPath": "/audio/google/th/61fe39c88bfa8f5c2146b6e990a1a568f9e12fb740be08b1c224afdee8dda683.mp3",
+  "sha256": "a00f10fb9448b87e2833bbdbb97ff63d2283e1f7e0c3a4dcb8c89b746adeacce",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:58.035Z"
+}

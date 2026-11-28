@@ -1,0 +1,16 @@
+{
+  "key": "08776297390426e261362c35fc2224f7f182bfabb210c9ade4cfb52405744850",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sempre dritto",
+  "wordIds": [
+    1014
+  ],
+  "audioPath": "/audio/google/it/08776297390426e261362c35fc2224f7f182bfabb210c9ade4cfb52405744850.mp3",
+  "sha256": "7209ba40519b8e115a81d0e85a226402e5e003181981cd830cd7c5902c58bd7b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:39.571Z"
+}

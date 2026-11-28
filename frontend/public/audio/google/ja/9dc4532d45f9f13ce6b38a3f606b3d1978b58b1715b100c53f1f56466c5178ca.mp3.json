@@ -1,0 +1,16 @@
+{
+  "key": "9dc4532d45f9f13ce6b38a3f606b3d1978b58b1715b100c53f1f56466c5178ca",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "なぜ",
+  "wordIds": [
+    140
+  ],
+  "audioPath": "/audio/google/ja/9dc4532d45f9f13ce6b38a3f606b3d1978b58b1715b100c53f1f56466c5178ca.mp3",
+  "sha256": "ca49e100b3a74a3a6208ee817bf052fc4cc158929defeb4a4e3d7c397dd5e264",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:39.034Z"
+}

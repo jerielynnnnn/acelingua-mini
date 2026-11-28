@@ -1,0 +1,16 @@
+{
+  "key": "a2eafcd44cf8303d35877c67f723ef33386bd7c0a005ec4d8d76cc130bff0a3a",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Pain",
+  "wordIds": [
+    660
+  ],
+  "audioPath": "/audio/google/fr/a2eafcd44cf8303d35877c67f723ef33386bd7c0a005ec4d8d76cc130bff0a3a.mp3",
+  "sha256": "504c605658e3dae30e9ae56983a27f693c1cfeaa3df3ebc3fed762fdc75e25e5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:25.393Z"
+}

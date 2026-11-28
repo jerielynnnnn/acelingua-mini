@@ -1,0 +1,16 @@
+{
+  "key": "c72e7be7c7e0c380cb1ac076ea10dff851c27291a30765d340e0f119dde2f6a5",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Latte",
+  "wordIds": [
+    959
+  ],
+  "audioPath": "/audio/google/it/c72e7be7c7e0c380cb1ac076ea10dff851c27291a30765d340e0f119dde2f6a5.mp3",
+  "sha256": "58f67a764c814df2086bd9746183c3f1903eb35d4d27ee053f66243a8c8dfbfd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:14.771Z"
+}

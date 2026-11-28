@@ -1,0 +1,16 @@
+{
+  "key": "7b7a199b5d90bb524a254e4b47468d7660d0f988068263cc20339c04d09ff23c",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กรุณาพูดช้า ๆ",
+  "wordIds": [
+    595
+  ],
+  "audioPath": "/audio/google/th/7b7a199b5d90bb524a254e4b47468d7660d0f988068263cc20339c04d09ff23c.mp3",
+  "sha256": "808a5b819b1fabe7b4df4b0bc7303b8d07e747494562484a17fc77784ba27ae6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:05.678Z"
+}

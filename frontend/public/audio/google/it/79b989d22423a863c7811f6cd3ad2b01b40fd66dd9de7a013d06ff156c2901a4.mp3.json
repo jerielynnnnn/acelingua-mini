@@ -1,0 +1,16 @@
+{
+  "key": "79b989d22423a863c7811f6cd3ad2b01b40fd66dd9de7a013d06ff156c2901a4",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Bicicletta",
+  "wordIds": [
+    1019
+  ],
+  "audioPath": "/audio/google/it/79b989d22423a863c7811f6cd3ad2b01b40fd66dd9de7a013d06ff156c2901a4.mp3",
+  "sha256": "ee5e4e2b10d4a8b944848451014f09472bb602c37a8690bc2bc6f4fb229500f3",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:41.698Z"
+}

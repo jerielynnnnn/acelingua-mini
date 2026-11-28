@@ -1,0 +1,16 @@
+{
+  "key": "40f5d52bbae67e8026f4d217dc9340f2212174653c6decc1ca458d47154a9b39",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "水",
+  "wordIds": [
+    56
+  ],
+  "audioPath": "/audio/google/ja/40f5d52bbae67e8026f4d217dc9340f2212174653c6decc1ca458d47154a9b39.mp3",
+  "sha256": "985e106d5405d6d775fce2d2911985ce2c0ca7c548b039848c3d223a47a8a568",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:28.004Z"
+}

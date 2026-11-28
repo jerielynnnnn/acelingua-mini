@@ -1,0 +1,16 @@
+{
+  "key": "eddd25fb0cdeb3c3baec1c35052e61c7f7bec534d5abccbb3b2ac7e84f91c279",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Zehn",
+  "wordIds": [
+    795
+  ],
+  "audioPath": "/audio/google/de/eddd25fb0cdeb3c3baec1c35052e61c7f7bec534d5abccbb3b2ac7e84f91c279.mp3",
+  "sha256": "1ea0c126a87bdd9b309f1f665102063cc90cdd7d240bcf42df0769ce06c1650a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:13.989Z"
+}

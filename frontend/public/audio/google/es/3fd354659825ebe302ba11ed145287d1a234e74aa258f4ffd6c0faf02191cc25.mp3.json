@@ -1,0 +1,16 @@
+{
+  "key": "3fd354659825ebe302ba11ed145287d1a234e74aa258f4ffd6c0faf02191cc25",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Marrón",
+  "wordIds": [
+    1125
+  ],
+  "audioPath": "/audio/google/es/3fd354659825ebe302ba11ed145287d1a234e74aa258f4ffd6c0faf02191cc25.mp3",
+  "sha256": "b52b06fbf7b69562b69069b8736478419089e8455ee9a43a86296457d74a7b96",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:16.612Z"
+}

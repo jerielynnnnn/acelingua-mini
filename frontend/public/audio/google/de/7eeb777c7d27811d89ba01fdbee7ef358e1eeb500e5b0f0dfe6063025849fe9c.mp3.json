@@ -1,0 +1,16 @@
+{
+  "key": "7eeb777c7d27811d89ba01fdbee7ef358e1eeb500e5b0f0dfe6063025849fe9c",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Wie?",
+  "wordIds": [
+    891
+  ],
+  "audioPath": "/audio/google/de/7eeb777c7d27811d89ba01fdbee7ef358e1eeb500e5b0f0dfe6063025849fe9c.mp3",
+  "sha256": "9546301c665211bfc65c8bee687724110a35e9184b86af9868429a16a2729bea",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:55.420Z"
+}

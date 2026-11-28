@@ -1,0 +1,16 @@
+{
+  "key": "84a6854ece8bb537640dfe504a4228fe30d7bcedfe064ab5ccbaeb9d2299c6d7",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Ravi de vous rencontrer",
+  "wordIds": [
+    615
+  ],
+  "audioPath": "/audio/google/fr/84a6854ece8bb537640dfe504a4228fe30d7bcedfe064ab5ccbaeb9d2299c6d7.mp3",
+  "sha256": "2ded6cd320252f125220cc6af702e6963b31921ed7a6a00b99697a033c9d0942",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:11.038Z"
+}

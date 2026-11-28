@@ -1,0 +1,16 @@
+{
+  "key": "084f2341c6a80330ce71ad13dad02a15e7943cfec18b6cbe1a3988ecb29bf572",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "我是初学者",
+  "wordIds": [
+    333
+  ],
+  "audioPath": "/audio/google/zh/084f2341c6a80330ce71ad13dad02a15e7943cfec18b6cbe1a3988ecb29bf572.mp3",
+  "sha256": "5fe0718eeaf3c529fa63cff17359bdf1917321d9dd459c10cc7d3111757937d9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:11.400Z"
+}

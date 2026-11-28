@@ -1,0 +1,16 @@
+{
+  "key": "4375b47e681f3a2638acb3bb76d02997355427e8d41f6089da4e8d8f7a0bf1ec",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "手伝っていただけますか",
+  "wordIds": [
+    155
+  ],
+  "audioPath": "/audio/google/ja/4375b47e681f3a2638acb3bb76d02997355427e8d41f6089da4e8d8f7a0bf1ec.mp3",
+  "sha256": "4e469df3aa30e0e71f333caff4b96c583123e555bef445a1dd5c60504d042e79",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:40.556Z"
+}

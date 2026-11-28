@@ -1,0 +1,16 @@
+{
+  "key": "e240002f05909a51924b2f779c34def65686ad9637c852b1c7c6bfac4e47610c",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Cinco",
+  "wordIds": [
+    1090
+  ],
+  "audioPath": "/audio/google/es/e240002f05909a51924b2f779c34def65686ad9637c852b1c7c6bfac4e47610c.mp3",
+  "sha256": "f948f82b9bcb7c9b11eafe34004fc0fb86a45a1ab07c71aba15ee28481b01b8e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:00.640Z"
+}

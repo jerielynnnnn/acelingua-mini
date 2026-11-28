@@ -1,0 +1,16 @@
+{
+  "key": "238ce631c591bcd08ddb7eb8c47ae0379d1b6838e160e952af568c4408bd044f",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "식당",
+  "wordIds": [
+    259
+  ],
+  "audioPath": "/audio/google/ko/238ce631c591bcd08ddb7eb8c47ae0379d1b6838e160e952af568c4408bd044f.mp3",
+  "sha256": "673b716855689962e60a84ac317d5ff49df9a30761b68b46eb5b4cd21b764a30",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:53.237Z"
+}

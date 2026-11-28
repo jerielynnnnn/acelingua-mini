@@ -1,0 +1,16 @@
+{
+  "key": "c747936afeada7850ef545d979bae5b4db9dbdaf773613779cc8cc754f190add",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Gemüse",
+  "wordIds": [
+    815
+  ],
+  "audioPath": "/audio/google/de/c747936afeada7850ef545d979bae5b4db9dbdaf773613779cc8cc754f190add.mp3",
+  "sha256": "e29bcbe46116903f24df66a527a83098a9bbe029d4ca4b5654c9096082fc902b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:23.060Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "fec616f24dc313260adecda48a9c64f953979940c704fdaae8002bbf9fe9e6da",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Droite",
+  "wordIds": [
+    713
+  ],
+  "audioPath": "/audio/google/fr/fec616f24dc313260adecda48a9c64f953979940c704fdaae8002bbf9fe9e6da.mp3",
+  "sha256": "0799f9a717da7fe557f1ed0dd0fb8121606f185e979380bb6060e23badf273dd",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:49.278Z"
+}

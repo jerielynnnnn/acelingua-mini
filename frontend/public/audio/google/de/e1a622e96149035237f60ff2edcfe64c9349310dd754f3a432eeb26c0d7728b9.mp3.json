@@ -1,0 +1,16 @@
+{
+  "key": "e1a622e96149035237f60ff2edcfe64c9349310dd754f3a432eeb26c0d7728b9",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Eins",
+  "wordIds": [
+    786
+  ],
+  "audioPath": "/audio/google/de/e1a622e96149035237f60ff2edcfe64c9349310dd754f3a432eeb26c0d7728b9.mp3",
+  "sha256": "792beecf633e2eb4329fa098aa5a78c8bbb4f75d7dccadb2b6838228247c01f2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:10.050Z"
+}

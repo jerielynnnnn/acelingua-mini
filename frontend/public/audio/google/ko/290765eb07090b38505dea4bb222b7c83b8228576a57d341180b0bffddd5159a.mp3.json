@@ -1,0 +1,16 @@
+{
+  "key": "290765eb07090b38505dea4bb222b7c83b8228576a57d341180b0bffddd5159a",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "먹다",
+  "wordIds": [
+    246
+  ],
+  "audioPath": "/audio/google/ko/290765eb07090b38505dea4bb222b7c83b8228576a57d341180b0bffddd5159a.mp3",
+  "sha256": "a95000c2d39aed47914fa9891ffdfcc9b9879b49c04fbe38ed640abde7e5ca28",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:51.653Z"
+}

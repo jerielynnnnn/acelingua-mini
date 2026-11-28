@@ -1,0 +1,16 @@
+{
+  "key": "5bdb378142bb43af7a8041e5920a99598fe9ad72f22ea111104bb961b7ffcf99",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "吃",
+  "wordIds": [
+    396
+  ],
+  "audioPath": "/audio/google/zh/5bdb378142bb43af7a8041e5920a99598fe9ad72f22ea111104bb961b7ffcf99.mp3",
+  "sha256": "4a6deab9636f310f70bf56cf1a47aa897c7b9015a4c47273ce661f4f42d29302",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:39.222Z"
+}

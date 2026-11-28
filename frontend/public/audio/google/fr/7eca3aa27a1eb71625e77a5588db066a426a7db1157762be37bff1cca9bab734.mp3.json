@@ -1,0 +1,16 @@
+{
+  "key": "7eca3aa27a1eb71625e77a5588db066a426a7db1157762be37bff1cca9bab734",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Je suis désolé",
+  "wordIds": [
+    619
+  ],
+  "audioPath": "/audio/google/fr/7eca3aa27a1eb71625e77a5588db066a426a7db1157762be37bff1cca9bab734.mp3",
+  "sha256": "f29b8eae324b9acc18fe35a52daf14ecf4f6b5dbb503f3a90c5fc91721ff742f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:11.462Z"
+}

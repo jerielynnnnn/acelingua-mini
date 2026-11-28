@@ -1,0 +1,16 @@
+{
+  "key": "b7a1cf0a40097af2b92dfe0e77e836f54226f104856b29bbabc5170614a43895",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Aller",
+  "wordIds": [
+    702
+  ],
+  "audioPath": "/audio/google/fr/b7a1cf0a40097af2b92dfe0e77e836f54226f104856b29bbabc5170614a43895.mp3",
+  "sha256": "bcaeb7e3a60cce15a711d6d3b21e4265cc55bf5903e827045a1528ac3f343e04",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:44.277Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "234029997033280cf94af8fbfdcc2838bdcea63f88524a194440d0f02eb6305c",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Quattro",
+  "wordIds": [
+    939
+  ],
+  "audioPath": "/audio/google/it/234029997033280cf94af8fbfdcc2838bdcea63f88524a194440d0f02eb6305c.mp3",
+  "sha256": "f7388735d37bdc4a35e4681d34dd3adea5749d97e6b547103d41885c34a8b4d6",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:05.837Z"
+}

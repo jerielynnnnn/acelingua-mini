@@ -1,0 +1,16 @@
+{
+  "key": "316d8cfb6da4e5ec7462b4d296d2011caeeed2821d6d4bb67ee98a4201473526",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Bus",
+  "wordIds": [
+    716
+  ],
+  "audioPath": "/audio/google/fr/316d8cfb6da4e5ec7462b4d296d2011caeeed2821d6d4bb67ee98a4201473526.mp3",
+  "sha256": "325a17b48332abbdc8e01c3987ff32c8a4d0b8e327a7f3c7dadba82285956105",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:50.647Z"
+}

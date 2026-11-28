@@ -1,0 +1,16 @@
+{
+  "key": "9acd3814cfda10ed5f559e3b70ed4a665b0feca5c2383ddd8f22eb32ea6ec52c",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "육",
+  "wordIds": [
+    191
+  ],
+  "audioPath": "/audio/google/ko/9acd3814cfda10ed5f559e3b70ed4a665b0feca5c2383ddd8f22eb32ea6ec52c.mp3",
+  "sha256": "7d735e0b16badbd0310e9be00d8bdae665d25681542a88ef65bf4b55e66d9f09",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:43.780Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "fb621635abebe21f599a51efc05a4a1966e99245c6edea52bb814b062714d57a",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "去",
+  "wordIds": [
+    402
+  ],
+  "audioPath": "/audio/google/zh/fb621635abebe21f599a51efc05a4a1966e99245c6edea52bb814b062714d57a.mp3",
+  "sha256": "ac17d4bc8da4d23948632b0bc523fcdebf6f63edc66f793ec528bba8cb480f52",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:41.835Z"
+}

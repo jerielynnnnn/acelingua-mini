@@ -1,0 +1,16 @@
+{
+  "key": "7c6357919e5be30b0d2d42cb172db33906b20d4ea4c100fe725d0b07e13ecace",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Krankenhaus",
+  "wordIds": [
+    857
+  ],
+  "audioPath": "/audio/google/de/7c6357919e5be30b0d2d42cb172db33906b20d4ea4c100fe725d0b07e13ecace.mp3",
+  "sha256": "c97929f84cfbca454d89d112fe1ec385fe06c2fa7d900bf2493f6f05925cd2cf",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:41.488Z"
+}

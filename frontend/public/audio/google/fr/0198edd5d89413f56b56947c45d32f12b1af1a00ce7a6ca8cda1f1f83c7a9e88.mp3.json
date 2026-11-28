@@ -1,0 +1,16 @@
+{
+  "key": "0198edd5d89413f56b56947c45d32f12b1af1a00ce7a6ca8cda1f1f83c7a9e88",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Orange",
+  "wordIds": [
+    672
+  ],
+  "audioPath": "/audio/google/fr/0198edd5d89413f56b56947c45d32f12b1af1a00ce7a6ca8cda1f1f83c7a9e88.mp3",
+  "sha256": "8e9220ee08f9cfb444d4314c1f32a639403d4536bbc5909e777ebfc49c926497",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:30.924Z"
+}

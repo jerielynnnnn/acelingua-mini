@@ -1,0 +1,16 @@
+{
+  "key": "0a04f6e0f6480d438c399c5bc6248ede2523d59649f8e75184af74a82452ab51",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Arroz",
+  "wordIds": [
+    1111
+  ],
+  "audioPath": "/audio/google/es/0a04f6e0f6480d438c399c5bc6248ede2523d59649f8e75184af74a82452ab51.mp3",
+  "sha256": "8cc08ae45eda98afec396d8ef300e021532c770357a7e5e562096d1ec825e1b7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:10.100Z"
+}

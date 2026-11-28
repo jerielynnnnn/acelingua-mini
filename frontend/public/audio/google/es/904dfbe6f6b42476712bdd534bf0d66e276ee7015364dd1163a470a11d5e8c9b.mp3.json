@@ -1,0 +1,16 @@
+{
+  "key": "904dfbe6f6b42476712bdd534bf0d66e276ee7015364dd1163a470a11d5e8c9b",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Sábado",
+  "wordIds": [
+    1131
+  ],
+  "audioPath": "/audio/google/es/904dfbe6f6b42476712bdd534bf0d66e276ee7015364dd1163a470a11d5e8c9b.mp3",
+  "sha256": "009b71763fc58fb0cbe45a3317d320374c546e2d11d7cf4ea4f8802bfcad51b8",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:19.187Z"
+}

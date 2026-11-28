@@ -1,0 +1,16 @@
+{
+  "key": "b106ddd6b26923ee3b431447fbfe105cd9418320f920084fc2a6732ce74caa6f",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เครื่องบิน",
+  "wordIds": [
+    571
+  ],
+  "audioPath": "/audio/google/th/b106ddd6b26923ee3b431447fbfe105cd9418320f920084fc2a6732ce74caa6f.mp3",
+  "sha256": "951f998e5b60ebce1885f7f59e78834f18be236ad73d534346e823d15f5bcb87",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:54.781Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "8935b44a09c6f3d9b571b7ca5641cc945ad0aa9c510531697ad25b48d2f03b64",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "学校",
+  "wordIds": [
+    106
+  ],
+  "audioPath": "/audio/google/ja/8935b44a09c6f3d9b571b7ca5641cc945ad0aa9c510531697ad25b48d2f03b64.mp3",
+  "sha256": "343eec468ec44e92e9560a3415008f9a75f03e55e926e65066bbaddae79e5666",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:34.776Z"
+}

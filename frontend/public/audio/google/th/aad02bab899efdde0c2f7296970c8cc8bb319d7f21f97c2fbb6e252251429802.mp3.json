@@ -1,0 +1,16 @@
+{
+  "key": "aad02bab899efdde0c2f7296970c8cc8bb319d7f21f97c2fbb6e252251429802",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "แม่",
+  "wordIds": [
+    496
+  ],
+  "audioPath": "/audio/google/th/aad02bab899efdde0c2f7296970c8cc8bb319d7f21f97c2fbb6e252251429802.mp3",
+  "sha256": "238a384553eb7de5b2c19c93758e4f12d442640d0d22d2c33fd97c4d352c517b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:21.089Z"
+}

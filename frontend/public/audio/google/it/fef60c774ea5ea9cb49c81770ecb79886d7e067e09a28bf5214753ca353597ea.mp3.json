@@ -1,0 +1,16 @@
+{
+  "key": "fef60c774ea5ea9cb49c81770ecb79886d7e067e09a28bf5214753ca353597ea",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Mangiare",
+  "wordIds": [
+    996
+  ],
+  "audioPath": "/audio/google/it/fef60c774ea5ea9cb49c81770ecb79886d7e067e09a28bf5214753ca353597ea.mp3",
+  "sha256": "a913b7c99f418becf5aaecaf9b85d5995ec2d4ce35233cae330b869ac38d051c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:31.377Z"
+}

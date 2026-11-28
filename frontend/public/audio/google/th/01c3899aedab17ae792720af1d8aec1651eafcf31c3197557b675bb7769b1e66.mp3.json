@@ -1,0 +1,16 @@
+{
+  "key": "01c3899aedab17ae792720af1d8aec1651eafcf31c3197557b675bb7769b1e66",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "รถยนต์",
+  "wordIds": [
+    570
+  ],
+  "audioPath": "/audio/google/th/01c3899aedab17ae792720af1d8aec1651eafcf31c3197557b675bb7769b1e66.mp3",
+  "sha256": "b509321ee4f1721675cf5ba44fd8ae569fc4a298c9059027f196fbbec9a919be",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:54.334Z"
+}

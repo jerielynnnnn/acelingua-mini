@@ -1,0 +1,16 @@
+{
+  "key": "2824d88c39b68044e47bbbfecfeb919c4d03f2ba128f0458349b973ea4b0f902",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "汽车",
+  "wordIds": [
+    420
+  ],
+  "audioPath": "/audio/google/zh/2824d88c39b68044e47bbbfecfeb919c4d03f2ba128f0458349b973ea4b0f902.mp3",
+  "sha256": "d0ac4d37ecd5d1a32d562ceb68948f3c324a13acc10f51af250c63390ee5d6b5",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:49.978Z"
+}

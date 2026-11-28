@@ -1,0 +1,16 @@
+{
+  "key": "864edcdbcc0613894a0da5e831fdfb008904a8096b3a33c0b0461bf0ba4dea00",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "เมื่อวาน",
+  "wordIds": [
+    535
+  ],
+  "audioPath": "/audio/google/th/864edcdbcc0613894a0da5e831fdfb008904a8096b3a33c0b0461bf0ba4dea00.mp3",
+  "sha256": "043accd5836c348ef6a8b6edefbc7e5dafb48de6488d91e871d07ef83550487c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:38.562Z"
+}

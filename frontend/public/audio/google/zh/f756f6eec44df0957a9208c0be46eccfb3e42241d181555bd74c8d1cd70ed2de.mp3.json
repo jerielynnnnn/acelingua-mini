@@ -1,0 +1,16 @@
+{
+  "key": "f756f6eec44df0957a9208c0be46eccfb3e42241d181555bd74c8d1cd70ed2de",
+  "languageCode": "zh",
+  "voice": {
+    "name": "cmn-CN-Chirp3-HD-Leda",
+    "languageCode": "cmn-CN"
+  },
+  "text": "医院",
+  "wordIds": [
+    407
+  ],
+  "audioPath": "/audio/google/zh/f756f6eec44df0957a9208c0be46eccfb3e42241d181555bd74c8d1cd70ed2de.mp3",
+  "sha256": "780f484fc7f61e9bbab2abe62fe37568ed5cc825eef6df8765d372365afdd682",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:58:44.211Z"
+}

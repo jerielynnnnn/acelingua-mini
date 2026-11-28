@@ -1,0 +1,16 @@
+{
+  "key": "81e0027da01443fe550109a2a3565ca7c5b92d8d7a27d05ea3476207112eb7f7",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Lunes",
+  "wordIds": [
+    1126
+  ],
+  "audioPath": "/audio/google/es/81e0027da01443fe550109a2a3565ca7c5b92d8d7a27d05ea3476207112eb7f7.mp3",
+  "sha256": "80160e63becfb1e9ff7756a00abbe89b989461080ac542f8a58bcf98352793ad",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:16.836Z"
+}

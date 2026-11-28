@@ -1,0 +1,16 @@
+{
+  "key": "c3de7e5ea0d43af03137b0479db3068de48d3aa9b2006121ad181776a018aaed",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Acceptez-vous les cartes ?",
+  "wordIds": [
+    728
+  ],
+  "audioPath": "/audio/google/fr/c3de7e5ea0d43af03137b0479db3068de48d3aa9b2006121ad181776a018aaed.mp3",
+  "sha256": "64fb52c323ac87793b8190dcfd4945cc6e36e985b3f3c326ccec183a73feda94",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:55.626Z"
+}

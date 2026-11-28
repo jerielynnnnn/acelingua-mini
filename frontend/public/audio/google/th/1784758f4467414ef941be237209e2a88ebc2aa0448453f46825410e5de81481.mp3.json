@@ -1,0 +1,16 @@
+{
+  "key": "1784758f4467414ef941be237209e2a88ebc2aa0448453f46825410e5de81481",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "สบายดีไหม",
+  "wordIds": [
+    485
+  ],
+  "audioPath": "/audio/google/th/1784758f4467414ef941be237209e2a88ebc2aa0448453f46825410e5de81481.mp3",
+  "sha256": "452dbbdb14a6c87814c0ecbaa64c0795bc53c971c4779c54519dd21e16e2e12f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:16.082Z"
+}

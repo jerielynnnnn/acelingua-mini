@@ -1,0 +1,16 @@
+{
+  "key": "f7c63c5dd1208f2ead4dd4b6a3c69855ed80151a02cfb94e9d766b81fafaa4d0",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Sorella minore",
+  "wordIds": [
+    950
+  ],
+  "audioPath": "/audio/google/it/f7c63c5dd1208f2ead4dd4b6a3c69855ed80151a02cfb94e9d766b81fafaa4d0.mp3",
+  "sha256": "05c572500f680fb1ec4fb678529fb0553e31db5663342753919eeda04dff75ff",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:10.965Z"
+}

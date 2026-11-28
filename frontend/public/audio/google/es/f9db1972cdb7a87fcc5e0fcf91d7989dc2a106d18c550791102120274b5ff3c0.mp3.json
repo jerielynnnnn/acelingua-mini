@@ -1,0 +1,16 @@
+{
+  "key": "f9db1972cdb7a87fcc5e0fcf91d7989dc2a106d18c550791102120274b5ff3c0",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Hoy",
+  "wordIds": [
+    1133
+  ],
+  "audioPath": "/audio/google/es/f9db1972cdb7a87fcc5e0fcf91d7989dc2a106d18c550791102120274b5ff3c0.mp3",
+  "sha256": "dc49b509daf0e444b06d953298acf9bd6e9cc57e02dfc3ea9495bec8a29c7479",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:20.039Z"
+}

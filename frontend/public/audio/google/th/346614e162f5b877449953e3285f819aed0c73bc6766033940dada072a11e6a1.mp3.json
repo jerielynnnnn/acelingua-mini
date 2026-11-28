@@ -1,0 +1,16 @@
+{
+  "key": "346614e162f5b877449953e3285f819aed0c73bc6766033940dada072a11e6a1",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กรุณา",
+  "wordIds": [
+    467
+  ],
+  "audioPath": "/audio/google/th/346614e162f5b877449953e3285f819aed0c73bc6766033940dada072a11e6a1.mp3",
+  "sha256": "7e08bbb6681702b7d6bb476197d1cc4c1994a6e77b6b1910bff3b6c7a7b2508c",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:08.495Z"
+}

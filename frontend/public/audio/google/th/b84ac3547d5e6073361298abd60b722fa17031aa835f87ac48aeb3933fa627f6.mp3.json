@@ -1,0 +1,16 @@
+{
+  "key": "b84ac3547d5e6073361298abd60b722fa17031aa835f87ac48aeb3933fa627f6",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "รถเมล์",
+  "wordIds": [
+    566
+  ],
+  "audioPath": "/audio/google/th/b84ac3547d5e6073361298abd60b722fa17031aa835f87ac48aeb3933fa627f6.mp3",
+  "sha256": "a86935d754b03450689e7bff1b12e17167201a90a0c9093ef0af04e9d96d8375",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:52.506Z"
+}

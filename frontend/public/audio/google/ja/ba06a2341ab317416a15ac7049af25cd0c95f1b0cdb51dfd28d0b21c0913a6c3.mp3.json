@@ -1,0 +1,16 @@
+{
+  "key": "ba06a2341ab317416a15ac7049af25cd0c95f1b0cdb51dfd28d0b21c0913a6c3",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "じゃあね",
+  "wordIds": [
+    7
+  ],
+  "audioPath": "/audio/google/ja/ba06a2341ab317416a15ac7049af25cd0c95f1b0cdb51dfd28d0b21c0913a6c3.mp3",
+  "sha256": "1ae29191d07727053edfbf87de3f23f3acb9122882ffee0e36efbf7b56a45b2f",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:49:26.846Z"
+}

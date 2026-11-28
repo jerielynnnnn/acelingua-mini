@@ -1,0 +1,16 @@
+{
+  "key": "eec945b64ba9a3ec91e8a804a2a34699be08ea70472e057b5ae1c5ddd885c1e2",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "私は教師です",
+  "wordIds": [
+    29
+  ],
+  "audioPath": "/audio/google/ja/eec945b64ba9a3ec91e8a804a2a34699be08ea70472e057b5ae1c5ddd885c1e2.mp3",
+  "sha256": "8eef9de20bcb58dec68cbb1cef5ab1774cc2d3134dbdedec512e478d0bf13dda",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:24.644Z"
+}

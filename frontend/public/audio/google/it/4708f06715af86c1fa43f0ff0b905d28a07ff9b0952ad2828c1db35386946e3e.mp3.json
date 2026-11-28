@@ -1,0 +1,16 @@
+{
+  "key": "4708f06715af86c1fa43f0ff0b905d28a07ff9b0952ad2828c1db35386946e3e",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Finestra",
+  "wordIds": [
+    995
+  ],
+  "audioPath": "/audio/google/it/4708f06715af86c1fa43f0ff0b905d28a07ff9b0952ad2828c1db35386946e3e.mp3",
+  "sha256": "0adc07bdbd6e0ab8ab0dcb0d06a70c39b471512df5b29b4e4b5357d914d1da4b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:30.964Z"
+}

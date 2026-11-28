@@ -1,0 +1,16 @@
+{
+  "key": "340ba1e030b748b2dcc55b44d98dd52b4f9d954b2e4a9996d333afb2e6d71643",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "妹",
+  "wordIds": [
+    50
+  ],
+  "audioPath": "/audio/google/ja/340ba1e030b748b2dcc55b44d98dd52b4f9d954b2e4a9996d333afb2e6d71643.mp3",
+  "sha256": "bb73c61451899665b981cb32f47c0a9927dccc2f432af5d418ad6c61f185a140",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:27.195Z"
+}

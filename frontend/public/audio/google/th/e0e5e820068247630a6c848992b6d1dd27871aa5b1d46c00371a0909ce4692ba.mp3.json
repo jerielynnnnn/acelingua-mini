@@ -1,0 +1,16 @@
+{
+  "key": "e0e5e820068247630a6c848992b6d1dd27871aa5b1d46c00371a0909ce4692ba",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ขวา",
+  "wordIds": [
+    563
+  ],
+  "audioPath": "/audio/google/th/e0e5e820068247630a6c848992b6d1dd27871aa5b1d46c00371a0909ce4692ba.mp3",
+  "sha256": "b2b9f510ae6114cd075c5481faba03d9d46d38c27ac15f872506feacfad4f266",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:51.131Z"
+}

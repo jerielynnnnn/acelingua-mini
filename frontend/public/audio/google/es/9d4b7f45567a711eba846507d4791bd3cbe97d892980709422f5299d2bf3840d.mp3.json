@@ -1,0 +1,16 @@
+{
+  "key": "9d4b7f45567a711eba846507d4791bd3cbe97d892980709422f5299d2bf3840d",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Izquierda",
+  "wordIds": [
+    1162
+  ],
+  "audioPath": "/audio/google/es/9d4b7f45567a711eba846507d4791bd3cbe97d892980709422f5299d2bf3840d.mp3",
+  "sha256": "638559e7c6671301147bad93d7f06a396acdaa5467ae9f3cb49935475ca26139",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:33.084Z"
+}

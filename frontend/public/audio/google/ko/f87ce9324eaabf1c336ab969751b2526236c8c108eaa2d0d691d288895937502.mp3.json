@@ -1,0 +1,16 @@
+{
+  "key": "f87ce9324eaabf1c336ab969751b2526236c8c108eaa2d0d691d288895937502",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "저는 영어를 해요",
+  "wordIds": [
+    181
+  ],
+  "audioPath": "/audio/google/ko/f87ce9324eaabf1c336ab969751b2526236c8c108eaa2d0d691d288895937502.mp3",
+  "sha256": "263a4db3c634725ccfce514d2a279a706490cd12387615c047f347cfc581f266",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:42.461Z"
+}

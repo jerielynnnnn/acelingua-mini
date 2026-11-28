@@ -1,0 +1,16 @@
+{
+  "key": "f75cac8d47660772b84025599e4ced31af7b2ccc84c5455c18e7455f09956aea",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "ไป",
+  "wordIds": [
+    552
+  ],
+  "audioPath": "/audio/google/th/f75cac8d47660772b84025599e4ced31af7b2ccc84c5455c18e7455f09956aea.mp3",
+  "sha256": "8dd78ad5ea4865e9c4c446c011cb5e883964b99e1b02f44427525de40bcd193d",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:46.286Z"
+}

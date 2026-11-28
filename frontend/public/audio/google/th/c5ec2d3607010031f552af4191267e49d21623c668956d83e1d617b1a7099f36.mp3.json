@@ -1,0 +1,16 @@
+{
+  "key": "c5ec2d3607010031f552af4191267e49d21623c668956d83e1d617b1a7099f36",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "นอน",
+  "wordIds": [
+    555
+  ],
+  "audioPath": "/audio/google/th/c5ec2d3607010031f552af4191267e49d21623c668956d83e1d617b1a7099f36.mp3",
+  "sha256": "02244efb1163cda1816954453aa7f73d44ebf4b7f9424eea62dbb193aa36c234",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:47.874Z"
+}

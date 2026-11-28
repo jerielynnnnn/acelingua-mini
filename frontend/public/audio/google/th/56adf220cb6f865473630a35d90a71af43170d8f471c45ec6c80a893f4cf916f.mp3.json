@@ -1,0 +1,16 @@
+{
+  "key": "56adf220cb6f865473630a35d90a71af43170d8f471c45ec6c80a893f4cf916f",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "แล้วพบกันใหม่",
+  "wordIds": [
+    461
+  ],
+  "audioPath": "/audio/google/th/56adf220cb6f865473630a35d90a71af43170d8f471c45ec6c80a893f4cf916f.mp3",
+  "sha256": "a9ba4b6100cd9f95c57e6c4f5d146ae08b8d831ff7341cebb304b5f4a64fab71",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:05.840Z"
+}

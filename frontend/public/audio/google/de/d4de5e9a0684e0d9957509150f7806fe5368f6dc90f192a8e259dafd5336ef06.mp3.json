@@ -1,0 +1,16 @@
+{
+  "key": "d4de5e9a0684e0d9957509150f7806fe5368f6dc90f192a8e259dafd5336ef06",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Kugelschreiber",
+  "wordIds": [
+    837
+  ],
+  "audioPath": "/audio/google/de/d4de5e9a0684e0d9957509150f7806fe5368f6dc90f192a8e259dafd5336ef06.mp3",
+  "sha256": "ff7788043c51b39fa7ea43e6d65588222de947ab0a3f3399bccb527d2f3c2dc2",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:32.480Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "3e6fe3b29477d287beb8d870020dedd08e5b673219dca6c4d417d3034a393a0e",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Oggi",
+  "wordIds": [
+    983
+  ],
+  "audioPath": "/audio/google/it/3e6fe3b29477d287beb8d870020dedd08e5b673219dca6c4d417d3034a393a0e.mp3",
+  "sha256": "90d1fb14cce4c15291733d737abad56b83f35b1d3e28f285038bf8cc40a13a67",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:25.525Z"
+}

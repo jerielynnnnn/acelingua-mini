@@ -1,0 +1,16 @@
+{
+  "key": "7f99303812a141225f7e61f71082b5d59d5b2b7f1ea6a75de8a6f7533116da15",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "兄",
+  "wordIds": [
+    49
+  ],
+  "audioPath": "/audio/google/ja/7f99303812a141225f7e61f71082b5d59d5b2b7f1ea6a75de8a6f7533116da15.mp3",
+  "sha256": "e310f95722cd01d17c1cbcf7d5223d58151fc70f8eca1821923278ae483b44c9",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:26.805Z"
+}

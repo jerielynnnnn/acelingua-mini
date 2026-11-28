@@ -1,0 +1,16 @@
+{
+  "key": "278b53c02b332947ac351e75f5aea3bdc655ef47281fa2e63760bf7e8632bc39",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Œuf",
+  "wordIds": [
+    662
+  ],
+  "audioPath": "/audio/google/fr/278b53c02b332947ac351e75f5aea3bdc655ef47281fa2e63760bf7e8632bc39.mp3",
+  "sha256": "7f69f686c99d9c0aefdac3c94e2a916f4efa32e6d727a90ad47eb01d00052e2e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:26.306Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "50e6142fd713d1c846ebdf5585f2a586534aa79a81907bf586e8ca4354f257fd",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "กรุณารอสักครู่",
+  "wordIds": [
+    475
+  ],
+  "audioPath": "/audio/google/th/50e6142fd713d1c846ebdf5585f2a586534aa79a81907bf586e8ca4354f257fd.mp3",
+  "sha256": "9fbf0ba4629f8f4a66d338e05fe071274a17bdf753abd179af2730e2ba48d793",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:12.109Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b2047eefbe45714742bc2eb24ff906dbd8a551fe8627f9705df014a3ada2911f",
+  "languageCode": "es",
+  "voice": {
+    "name": "es-ES-Chirp3-HD-Leda",
+    "languageCode": "es-ES"
+  },
+  "text": "Barato",
+  "wordIds": [
+    1181
+  ],
+  "audioPath": "/audio/google/es/b2047eefbe45714742bc2eb24ff906dbd8a551fe8627f9705df014a3ada2911f.mp3",
+  "sha256": "d13c53b91eeba82c99e27bec40c153f79c6c7ebebf79ba12fbd022e597e4d244",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:03:41.186Z"
+}

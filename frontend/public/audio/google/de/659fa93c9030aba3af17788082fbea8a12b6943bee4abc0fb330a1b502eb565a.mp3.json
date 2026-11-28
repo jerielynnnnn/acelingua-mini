@@ -1,0 +1,16 @@
+{
+  "key": "659fa93c9030aba3af17788082fbea8a12b6943bee4abc0fb330a1b502eb565a",
+  "languageCode": "de",
+  "voice": {
+    "name": "de-DE-Chirp3-HD-Leda",
+    "languageCode": "de-DE"
+  },
+  "text": "Ältere Schwester",
+  "wordIds": [
+    798
+  ],
+  "audioPath": "/audio/google/de/659fa93c9030aba3af17788082fbea8a12b6943bee4abc0fb330a1b502eb565a.mp3",
+  "sha256": "5b538ae25ea42a436483026ad5ed76babb499ddc6072fd2655661ef38e7f002b",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:01:15.425Z"
+}

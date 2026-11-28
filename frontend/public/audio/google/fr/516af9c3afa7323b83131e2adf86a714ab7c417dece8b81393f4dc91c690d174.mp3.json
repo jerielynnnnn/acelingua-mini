@@ -1,0 +1,16 @@
+{
+  "key": "516af9c3afa7323b83131e2adf86a714ab7c417dece8b81393f4dc91c690d174",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Samedi",
+  "wordIds": [
+    681
+  ],
+  "audioPath": "/audio/google/fr/516af9c3afa7323b83131e2adf86a714ab7c417dece8b81393f4dc91c690d174.mp3",
+  "sha256": "59cff09cf19f7ddf5900100a0c56709d33c305a5e8d9a603fb23ddc297cedf7a",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:34.865Z"
+}

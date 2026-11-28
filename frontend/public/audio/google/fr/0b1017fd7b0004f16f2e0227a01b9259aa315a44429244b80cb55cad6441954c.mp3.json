@@ -1,0 +1,16 @@
+{
+  "key": "0b1017fd7b0004f16f2e0227a01b9259aa315a44429244b80cb55cad6441954c",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Train",
+  "wordIds": [
+    717
+  ],
+  "audioPath": "/audio/google/fr/0b1017fd7b0004f16f2e0227a01b9259aa315a44429244b80cb55cad6441954c.mp3",
+  "sha256": "6ed2ac0fb183743b930b5e67cb9503c7a4b80d39c84347ceea419e1f13ed1def",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:51.350Z"
+}

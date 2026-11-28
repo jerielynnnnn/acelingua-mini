@@ -1,0 +1,16 @@
+{
+  "key": "2e60bcd25ce39ae99a9c45c20fa5672ea87ab32f5c20f3bcfd7a0b32c8af4b12",
+  "languageCode": "ja",
+  "voice": {
+    "name": "ja-JP-Chirp3-HD-Leda",
+    "languageCode": "ja-JP"
+  },
+  "text": "空港",
+  "wordIds": [
+    124
+  ],
+  "audioPath": "/audio/google/ja/2e60bcd25ce39ae99a9c45c20fa5672ea87ab32f5c20f3bcfd7a0b32c8af4b12.mp3",
+  "sha256": "16dfa34662642144b7b00c0fb4ec1a93a72c7d1b5f33a8bd5ae72c41961fd30e",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:37.244Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "5a48ac16fe7df8d976e06b71c2c83352f84cffd1795a6d17afccacca0f2abd04",
+  "languageCode": "th",
+  "voice": {
+    "name": "th-TH-Chirp3-HD-Leda",
+    "languageCode": "th-TH"
+  },
+  "text": "น้องชาย",
+  "wordIds": [
+    501
+  ],
+  "audioPath": "/audio/google/th/5a48ac16fe7df8d976e06b71c2c83352f84cffd1795a6d17afccacca0f2abd04.mp3",
+  "sha256": "55ba5e8e22f29c78a9db296c14f1f1d90fb40f9186adadfb73ba497475fa54af",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:59:23.278Z"
+}

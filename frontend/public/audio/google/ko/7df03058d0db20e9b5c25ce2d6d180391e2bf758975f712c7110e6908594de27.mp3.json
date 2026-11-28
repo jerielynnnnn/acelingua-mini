@@ -1,0 +1,16 @@
+{
+  "key": "7df03058d0db20e9b5c25ce2d6d180391e2bf758975f712c7110e6908594de27",
+  "languageCode": "ko",
+  "voice": {
+    "name": "ko-KR-Chirp3-HD-Leda",
+    "languageCode": "ko-KR"
+  },
+  "text": "펜",
+  "wordIds": [
+    237
+  ],
+  "audioPath": "/audio/google/ko/7df03058d0db20e9b5c25ce2d6d180391e2bf758975f712c7110e6908594de27.mp3",
+  "sha256": "25a3e7105191e019eca682e1aff3f580edc35c7f0698c2d77a13d22d6dcc8d80",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T07:51:50.332Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "f1962534bc2d60d792c86f45358d2bd00031e9e6ad87c7a5017fb6ba2d72f26a",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Hôpital",
+  "wordIds": [
+    707
+  ],
+  "audioPath": "/audio/google/fr/f1962534bc2d60d792c86f45358d2bd00031e9e6ad87c7a5017fb6ba2d72f26a.mp3",
+  "sha256": "c110a7f49bade5b7b1c2b007578f532844a6fc2a0dbc74c1e168c310aad1ac20",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:46.550Z"
+}

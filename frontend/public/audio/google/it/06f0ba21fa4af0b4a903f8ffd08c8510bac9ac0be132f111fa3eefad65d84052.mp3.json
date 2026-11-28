@@ -1,0 +1,16 @@
+{
+  "key": "06f0ba21fa4af0b4a903f8ffd08c8510bac9ac0be132f111fa3eefad65d84052",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Uovo",
+  "wordIds": [
+    962
+  ],
+  "audioPath": "/audio/google/it/06f0ba21fa4af0b4a903f8ffd08c8510bac9ac0be132f111fa3eefad65d84052.mp3",
+  "sha256": "7d07f4969a9c92a8b850eccabfbfe15904135a8dab2164172608e8c40b9fbd74",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:16.057Z"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "37ac0ba31858085329c241e746e783d7ad30e9f174a7089e1df5c8ac7fe2f4a4",
+  "languageCode": "it",
+  "voice": {
+    "name": "it-IT-Chirp3-HD-Leda",
+    "languageCode": "it-IT"
+  },
+  "text": "Negozio",
+  "wordIds": [
+    1033
+  ],
+  "audioPath": "/audio/google/it/37ac0ba31858085329c241e746e783d7ad30e9f174a7089e1df5c8ac7fe2f4a4.mp3",
+  "sha256": "2348001c3f1cdaa4a3a577cf33ed5388a2fb0f38623bec2196ece9e26f5c6ea7",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:02:47.141Z"
+}

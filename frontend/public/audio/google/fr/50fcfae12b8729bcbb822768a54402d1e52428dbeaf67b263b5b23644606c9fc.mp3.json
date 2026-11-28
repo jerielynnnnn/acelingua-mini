@@ -1,0 +1,16 @@
+{
+  "key": "50fcfae12b8729bcbb822768a54402d1e52428dbeaf67b263b5b23644606c9fc",
+  "languageCode": "fr",
+  "voice": {
+    "name": "fr-FR-Chirp3-HD-Leda",
+    "languageCode": "fr-FR"
+  },
+  "text": "Vélo",
+  "wordIds": [
+    719
+  ],
+  "audioPath": "/audio/google/fr/50fcfae12b8729bcbb822768a54402d1e52428dbeaf67b263b5b23644606c9fc.mp3",
+  "sha256": "467221e1d822f19af377269e96501f1f21626766dab9b92c87a5905b9dcbbc83",
+  "provider": "Google Cloud Text-to-Speech",
+  "generatedAt": "2026-11-28T08:00:51.955Z"
+}
