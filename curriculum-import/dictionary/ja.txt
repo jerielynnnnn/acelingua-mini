@@ -1,0 +1,15 @@
+こんにちは~Konnichiwa;おはようございます~Ohayō gozaimasu;おはよう~Ohayō;こんばんは~Konbanwa;さようなら~Sayōnara;またね~Mata ne;じゃあね~Jā ne;おやすみなさい~Oyasuminasai;はじめまして~Hajimemashite;よろしくお願いします~Yoroshiku onegai shimasu
+ありがとうございます~Arigatō gozaimasu;お願いします~Onegai shimasu;すみません~Sumimasen;ごめんなさい~Gomennasai;どういたしまして~Dō itashimashite;問題ありません~Mondai arimasen;はい~Hai;いいえ~Iie;大丈夫です~Daijōbu desu;少々お待ちください~Shōshō omachi kudasai
+私の名前は…です~Watashi no namae wa … desu;お名前は何ですか~Onamae wa nan desu ka;私は学生です~Watashi wa gakusei desu;私は教師です~Watashi wa kyōshi desu;フィリピン出身です~Firipin shusshin desu;英語を話します~Eigo o hanashimasu;日本語を勉強しています~Nihongo o benkyō shite imasu;初心者です~Shoshinsha desu;はじめまして~Hajimemashite;お元気ですか~Ogenki desu ka
+一~Ichi;二~Ni;三~San;四~Yon;五~Go;六~Roku;七~Nana;八~Hachi;九~Kyū;十~Jū
+母~Haha;父~Chichi;姉~Ane;兄~Ani;妹~Imōto;弟~Otōto;友達~Tomodachi;子供~Kodomo;人~Hito;家族~Kazoku
+水~Mizu;お茶~Ocha;コーヒー~Kōhī;牛乳~Gyūnyū;パン~Pan;ご飯~Gohan;卵~Tamago;魚~Sakana;りんご~Ringo;野菜~Yasai
+赤~Aka;青~Ao;黄色~Kiiro;緑~Midori;黒~Kuro;白~Shiro;オレンジ色~Orenji-iro;ピンク~Pinku;紫~Murasaki;茶色~Chairo
+月曜日~Getsuyōbi;火曜日~Kayōbi;水曜日~Suiyōbi;木曜日~Mokuyōbi;金曜日~Kinyōbi;土曜日~Doyōbi;日曜日~Nichiyōbi;今日~Kyō;明日~Ashita;昨日~Kinō
+本~Hon;ペン~Pen;ノート~Nōto;かばん~Kaban;電話~Denwa;テーブル~Tēburu;椅子~Isu;鍵~Kagi;ドア~Doa;窓~Mado
+食べる~Taberu;飲む~Nomu;読む~Yomu;書く~Kaku;聞く~Kiku;話す~Hanasu;行く~Iku;来る~Kuru;見る~Miru;寝る~Neru
+学校~Gakkō;病院~Byōin;銀行~Ginkō;レストラン~Resutoran;トイレ~Toire;駅~Eki;左~Hidari;右~Migi;まっすぐ~Massugu;近く~Chikaku
+バス~Basu;電車~Densha;タクシー~Takushī;自転車~Jitensha;車~Kuruma;飛行機~Hikōki;船~Fune;切符~Kippu;空港~Kūkō;バス停~Basutei
+いくらですか~Ikura desu ka;これをください~Kore o kudasai;カードは使えますか~Kādo wa tsukaemasu ka;現金~Genkin;高い~Takai;安い~Yasui;レシート~Reshīto;店~Mise;営業中~Eigyōchū;営業していません~Eigyō shite imasen
+これは何ですか~Kore wa nan desu ka;どこですか~Doko desu ka;いつ~Itsu;誰~Dare;なぜ~Naze;どうやって~Dō yatte;分かります~Wakarimasu;分かりません~Wakarimasen;もう一度お願いします~Mō ichido onegai shimasu;ゆっくり話してください~Yukkuri hanashite kudasai
+助けて~Tasukete;道に迷いました~Michi ni mayoimashita;医者が必要です~Isha ga hitsuyō desu;ホテルはどこですか~Hoteru wa doko desu ka;予約しています~Yoyaku shite imasu;私のパスポート~Watashi no pasupōto;私の荷物~Watashi no nimotsu;切符を一枚ください~Kippu o ichimai kudasai;出口はどこですか~Deguchi wa doko desu ka;手伝っていただけますか~Tetsudatte itadakemasu ka

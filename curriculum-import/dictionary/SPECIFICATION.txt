@@ -1,0 +1,638 @@
+# CODEX IMPLEMENTATION PROMPT — ACELINGUA MINI DICTIONARY LEARNING SYSTEM
+
+You are working on my existing **ACELINGUA Mini** project, a simplified but fully functional language-learning web application for my ITEC 116 Systems Integration Final Project.
+
+Your task is to **implement the complete dictionary-based learning experience** using my existing NestJS backend, MySQL database, and React frontend.
+
+**IMPORTANT: Work directly on my existing project. Do not create a new project, replace the entire application unnecessarily, or remove working functionality.**
+
+## 1. PROJECT ENVIRONMENT
+
+**Project root:**
+`C:\Users\user\acelingua-mini`
+
+**Backend:**
+- NestJS
+- TypeScript
+- TypeORM
+- MySQL 8
+- JWT authentication
+- Role-based access (student/admin)
+- Running at `http://localhost:3001`
+
+**Frontend:**
+- React + TypeScript
+- Vite
+- Existing ACELINGUA-inspired pink/lavender design
+- Running at `http://localhost:5173`
+- Located at `C:\Users\user\acelingua-mini\frontend`
+
+**Database:** `acelingua_mini`
+
+**Original inspiration:** `C:\Users\user\acelingua-v1`
+
+Use the original ACELINGUA design and learning approach as inspiration, but keep ACELINGUA Mini lightweight and manageable.
+
+Do not copy Supabase authentication or unnecessarily migrate the original ACELINGUA-v1 database.
+
+## 2. CURRENT WORKING FEATURES
+
+The following features already exist and must remain functional:
+
+- Student registration and login
+- Administrator login
+- JWT authentication
+- Eight language courses
+- Student enrollments
+- Course and lesson CRUD
+- Units API
+- Quiz submissions and grading
+- Student progress tracking
+- Quiz attempt history
+- Administrator dashboard
+- Sidebar and header
+- Existing language cards and flags
+
+**Existing database data:**
+- 8 courses
+- 24 units
+- 120 imported lessons
+- 360 existing quiz questions
+- 10 Japanese vocabulary entries in `lesson_words`
+
+The imported courses and lessons already exist. Do not insert duplicates or delete existing student records.
+
+## 3. VERIFIED WORKING API
+
+This endpoint has been tested successfully in Postman:
+
+`GET http://localhost:3001/lessons/17/words`
+
+It returns `200 OK` with ten Japanese greetings.
+
+Example record:
+
+```json
+{
+  "id": 1,
+  "lessonId": 17,
+  "wordOrder": 1,
+  "nativeText": "こんにちは",
+  "romanization": "Konnichiwa",
+  "englishMeaning": "Hello",
+  "usageNote": "A common daytime greeting.",
+  "audioPath": null
+}
+```
+
+The endpoint requires a valid JWT.
+
+**Other existing endpoints:**
+
+- `GET /courses`
+- `GET /units?courseId=1`
+- `GET /units/:id`
+- `GET /lessons?courseId=1`
+- `GET /lessons/:id`
+- `GET /quizzes/lesson/:lessonId`
+- `POST /quizzes/lesson/:lessonId/submit`
+- `GET /quizzes/my-attempts`
+- `GET /enrollments`
+- `POST /enrollments`
+
+Inspect the actual controllers and DTOs before changing their behavior.
+
+## 4. NEW LEARNING STRUCTURE
+
+Redesign the lesson experience into a dictionary-based approach.
+
+The learning hierarchy must be:
+
+**Language Course → Unit → Lesson Category → Vocabulary Learning → Final Quiz → Results and Progress**
+
+Support the following eight languages:
+
+1. Japanese (`ja`)
+2. Korean (`ko`)
+3. Mandarin (`zh`)
+4. Thai (`th`)
+5. French (`fr`)
+6. German (`de`)
+7. Italian (`it`)
+8. Spanish (`es`)
+
+Each language should have:
+
+- 3 learning units
+- 5 lessons per unit
+- 15 lessons total
+- 10 vocabulary entries per lesson
+- 5 quiz questions per lesson
+
+The completed curriculum target is:
+
+- 8 courses
+- 24 units
+- 120 lessons
+- 1,200 vocabulary entries
+- 600 active quiz questions
+
+These are target counts. Do not claim they are completed until actually generated, imported, and verified.
+
+### Unit 1 — Essential Words
+
+Lesson categories:
+
+1. Greetings
+2. Polite Expressions
+3. Introducing Yourself
+4. Numbers
+5. People and Family
+
+### Unit 2 — Everyday Vocabulary
+
+6. Food and Drinks
+7. Colors
+8. Days and Time
+9. Common Objects
+10. Common Actions
+
+### Unit 3 — Practical Conversations
+
+11. Places and Directions
+12. Transportation
+13. Shopping
+14. Questions and Responses
+15. Travel and Useful Phrases
+
+Rename/reorganize existing imported lessons to match these categories, preserving their current numeric IDs, course relationships, and saved quiz attempts.
+
+Do not delete or recreate the existing lessons.
+
+## 5. DATABASE REQUIREMENTS
+
+The database already contains this table:
+
+`lesson_words`
+
+Columns:
+
+- `id`
+- `lessonId`
+- `wordOrder`
+- `nativeText`
+- `romanization`
+- `englishMeaning`
+- `usageNote`
+- `audioPath`
+- `createdAt`
+
+The table contains the ten Japanese greetings for Lesson ID `17`.
+
+Existing `LessonWord` entity:
+
+`src/lessons/lesson-word.entity.ts`
+
+Existing API implementation:
+
+- `src/lessons/lessons.controller.ts`
+- `src/lessons/lessons.service.ts`
+- `src/lessons/lessons.module.ts`
+
+Reuse these files. Inspect their current contents first.
+
+The `LessonWord.audioPath` column must use an explicit TypeORM `varchar` type because a previous implementation failed with:
+
+`DataTypeNotSupportedError: Data type "Object" in "LessonWord.audioPath" is not supported by mysql`
+
+Preserve explicit TypeORM column types for nullable values.
+
+**Do not enable TypeORM automatic synchronization.**
+
+Keep:
+
+` synchronize: false `
+
+All database schema changes must use explicit, non-destructive migrations.
+
+Before changing the database, create a backup or provide and run a safe backup procedure.
+
+Preserve:
+- Existing student accounts
+- Administrator accounts
+- Enrollments
+- Quiz attempts
+- Course IDs
+- Lesson IDs
+- Existing vocabulary
+
+Do not expose credentials or JWT secrets in source code, logs, or output.
+
+## 6. FRONTEND — REDESIGNED COURSE PAGE
+
+Inspect these existing files:
+
+- `frontend/src/App.tsx`
+- `frontend/src/App.css`
+- `frontend/src/pages/CourseLessons.tsx`
+- `frontend/src/pages/StudentPages.tsx`
+- `frontend/src/components/CourseUnitNavigation.tsx`
+- `frontend/src/components/LessonQuiz.tsx`
+- `frontend/src/api/client.ts`
+- Existing frontend type definitions
+
+Keep the existing ACELINGUA Mini visual design.
+
+Use:
+- Soft lavender and pink backgrounds
+- Rounded lesson cards
+- Clean typography
+- Ace mascot where appropriate
+- Existing sidebar and header
+- Responsive layout
+
+Do not redesign the login page or administrator dashboard unnecessarily.
+
+### Course navigation
+
+When a student opens Japanese or another language:
+
+Show three learning units.
+
+Each unit displays:
+- Unit number
+- Unit title
+- Short description
+- Five lessons
+- Completed lessons count
+- Progress percentage
+- Expand/collapse control
+
+Avoid duplicate lesson lists. Integrate the unit navigation into the existing course page instead of displaying another independent lesson list.
+
+When a student selects a lesson, open the dictionary lesson interface.
+
+## 7. FRONTEND — VOCABULARY DICTIONARY
+
+Create a clean, interactive dictionary lesson component.
+
+Suggested new file:
+
+`frontend/src/components/LessonDictionary.tsx`
+
+The component must fetch vocabulary from:
+
+`GET /lessons/:lessonId/words`
+
+Use the existing authenticated API client.
+
+For each vocabulary entry, display:
+
+- Original language expression
+- Romanization or pronunciation guide
+- English meaning
+- Usage note
+- Listen button
+- Current word number
+
+Example:
+
+**Japanese — Greetings**
+
+Native expression: こんにちは
+
+Romanization: Konnichiwa
+
+English meaning: Hello
+
+Usage: A common daytime greeting.
+
+Controls:
+
+- Previous
+- Next
+- Show/Hide Romanization
+- Listen
+- Review Words
+- Start Quiz (after vocabulary review)
+
+### Word navigation
+
+Students should be able to:
+- Study words individually
+- Go backward and forward
+- Return to previous vocabulary cards
+- Show or hide romanization
+- Replay pronunciation
+- See study progress, such as 3/10 words reviewed
+
+Avoid confusing students with quizzes while they are still learning the expressions.
+
+### Romanization
+
+Support standard reading conventions:
+
+- Japanese: Hepburn romanization
+- Korean: Revised Romanization
+- Mandarin: Pinyin with tone marks
+- Thai: Consistent romanization with pronunciation guidance
+- French, German, Italian, Spanish: Appropriate learner-friendly pronunciation or IPA guidance where beneficial
+
+Do not display English meaning as romanization.
+
+All reading guides must be reviewed for language accuracy.
+
+## 8. AUDIO PRONUNCIATION
+
+Implement a working **Listen** button.
+
+Preferred playback behavior:
+
+1. If `audioPath` exists and points to a valid, trusted local audio file, play that recording.
+2. Otherwise, use the browser Web Speech API `speechSynthesis` when a suitable target-language voice is available.
+3. If no compatible voice is available, display a clear message rather than playing the expression in an inappropriate voice.
+
+Use target-language locale mappings:
+
+```typescript
+const languageLocales = {
+  ja: 'ja-JP',
+  ko: 'ko-KR',
+  zh: 'zh-CN',
+  th: 'th-TH',
+  fr: 'fr-FR',
+  de: 'de-DE',
+  it: 'it-IT',
+  es: 'es-ES',
+};
+```
+
+The Listen button must pronounce `nativeText`, not `englishMeaning` or `romanization`.
+
+Do not fabricate audio files or pretend audio works if the voice isn't installed.
+
+Handle:
+- Loading available voices
+- Repeated playback
+- Canceling previous speech
+- Unmount cleanup
+- Browser speech errors
+- Unsupported browsers
+- Missing recordings
+
+Audio playback must be initiated by user interaction.
+
+## 9. FINAL QUIZ — FIVE QUESTIONS
+
+Each lesson must have exactly five active quiz questions based on its ten vocabulary entries.
+
+Question types:
+
+1. Meaning recognition
+2. Select the correct expression
+3. Romanization recognition
+4. Situational usage
+5. Sentence completion or phrase identification
+
+Initially, all five can use multiple-choice responses to remain compatible with the existing quiz backend.
+
+The learning flow should be:
+
+**Study Vocabulary → Review Vocabulary → Start Quiz → Submit Answers → View Score**
+
+Do not show the quiz before vocabulary learning is completed unless the student is reviewing an already completed lesson.
+
+Each quiz must:
+- Have five questions
+- Present four answer choices where possible
+- Accept one answer per question
+- Prevent empty submissions
+- Calculate scores correctly
+- Save attempts to MySQL
+- Display correct/incorrect feedback after submission
+- Preserve progress across logins
+
+Retain the existing pass threshold of 70%. With five questions, four correct answers are required to pass.
+
+### Security requirements
+
+Student-facing quiz GET endpoints must never return:
+- `correctIndex`
+- Correct answer keys
+- Administrator-only question fields
+
+Quiz grading must remain on the NestJS backend.
+
+Never calculate authoritative quiz results only in React.
+
+## 10. QUIZ DATA MIGRATION
+
+The existing database has 360 quiz questions (three per imported lesson), plus possible older records.
+
+We need five new active questions per lesson.
+
+**Important: Existing quiz attempts may reference old lessons, and old quizzes may have already been completed. Preserve historical data.**
+
+Inspect the current `quiz_questions`, `quiz_attempts`, and related entities before modifying any quiz data.
+
+Implement a safe, repeatable migration:
+
+- Generate five appropriate questions for each dictionary lesson.
+- Link every question to the correct lesson ID.
+- Validate all correct answers.
+- Avoid duplicate questions on repeated imports.
+- Preserve historical quiz attempts.
+- Introduce an explicit active-question mechanism if necessary.
+- Do not immediately delete old quiz questions.
+- Exclude inactive legacy questions from the student quiz and authoritative grading consistently.
+- Update administrator views appropriately.
+
+Do not simply add five new questions to the existing three, causing eight questions per lesson.
+
+## 11. GENERATE THE REAL DICTIONARY CONTENT
+
+Create original and meaningful dictionary vocabulary for all eight languages.
+
+**Target: 10 entries for each of the 120 lessons.**
+
+Each entry must contain:
+
+- Native target-language expression
+- Correct romanization/reading guide
+- Accurate English meaning
+- Short usage note
+- Proper lesson/category assignment
+
+Do not generate repeated filler words to reach the count.
+
+Use appropriate expressions for each category and language.
+
+For Japanese, preserve the existing ten greetings attached to Lesson ID 17 and build on the existing content.
+
+For languages using non-Latin writing systems, preserve the native script.
+
+For Mandarin, retain tone marks in Pinyin.
+
+For Thai, use readable and consistent transliteration.
+
+For French, German, Italian, and Spanish, provide useful pronunciation guidance without pretending that ordinary Latin spelling is a phonetic transcription.
+
+Validate lesson/category consistency and duplicate entries.
+
+If the complete dataset cannot be generated with reasonable linguistic accuracy, clearly identify incomplete lessons and keep them unpublished rather than filling them with incorrect or unreliable vocabulary.
+
+Generate reproducible data files and an importer, rather than manually typing SQL for every word.
+
+## 12. LEARNING PROGRESS
+
+Keep the existing enrollment and quiz-attempt systems.
+
+Calculate lesson completion from passed quiz attempts.
+
+Calculate course progress as:
+
+`completed eligible lessons / total eligible lessons × 100`
+
+Use distinct completed lesson IDs so repeated passing attempts don't inflate progress.
+
+Recalculate stale percentages after the curriculum changes, without deleting attempt history.
+
+Progress must correctly reflect newly available dictionary lessons.
+
+## 13. REQUIRED BACKEND IMPLEMENTATION
+
+Inspect and update the necessary NestJS code for:
+
+- Dictionary vocabulary retrieval
+- Correct course and unit relationships
+- Published lesson restrictions
+- Active quiz-question retrieval
+- Server-side quiz grading
+- Enrollment authorization
+- Student progress recalculation
+- Administrator content management
+
+Do not weaken JWT or admin guards.
+
+Keep all original working CRUD endpoints.
+
+Add new endpoints only where necessary.
+
+## 14. REQUIRED FRONTEND IMPLEMENTATION
+
+Implement the actual working React experience, not just a static mockup.
+
+Required screens and interactions:
+
+- Language selection
+- Unit selection
+- Lesson selection
+- Vocabulary study
+- Romanization toggle
+- Target-language audio playback
+- Word navigation
+- Review words
+- Five-question quiz
+- Quiz results
+- Saved progress
+
+Ensure the student interface does not display duplicate course or lesson navigation sections.
+
+Use accessible buttons, meaningful error messages, and responsive styling.
+
+## 15. DEVELOPMENT RULES
+
+Follow these rules carefully:
+
+1. Inspect the current codebase and database structure before editing.
+2. Preserve working authentication, enrollment, and administrator features.
+3. Do not delete or reset the database.
+4. Do not recreate existing courses, units, or lessons.
+5. Keep existing primary keys and foreign-key relationships.
+6. Use explicit migrations.
+7. Keep `synchronize: false`.
+8. Use the existing API client and JWT authentication.
+9. Handle API failures without crashing React.
+10. Keep the ACELINGUA Mini design consistent.
+11. Use complete, working code rather than placeholder components.
+12. Run TypeScript compilation and correct errors.
+13. Verify NestJS starts without database metadata errors.
+14. Test the curriculum through real API requests.
+15. Do not mark functionality complete unless it has actually been verified.
+16. Avoid unrelated packages and unnecessary architectural changes.
+17. Never expose `.env` values, passwords, or authentication tokens.
+18. Keep existing working functionality intact.
+
+## 16. BUILD AND VERIFICATION
+
+After implementing changes, run:
+
+**Backend:**
+
+```powershell
+cd C:\Users\user\acelingua-mini
+npm run build
+```
+
+**Frontend:**
+
+```powershell
+cd C:\Users\user\acelingua-mini\frontend
+npx tsc --noEmit
+npm run build
+```
+
+Then verify these operations:
+
+- Student can log in.
+- Student can view eight languages.
+- Student can open three units per language.
+- Student can open five lessons per unit.
+- Dictionary API returns the correct vocabulary for each lesson.
+- Romanization toggle works.
+- Listening works where compatible speech support exists.
+- Five active quiz questions load.
+- Answers can be submitted.
+- Score and passing status are calculated correctly.
+- Attempts are saved to MySQL.
+- Progress updates correctly.
+- Administrator-only operations remain protected.
+- Existing historical data remains intact.
+
+Use actual test results, not assumed results.
+
+## 17. EXPECTED FINAL OUTPUT
+
+When you finish, report:
+
+- Files created
+- Files modified
+- Database migrations applied
+- Curriculum records generated and imported
+- Number of verified dictionary entries
+- Number of active quiz questions
+- APIs implemented or modified
+- Backend build result
+- Frontend build result
+- Tests passed
+- Outstanding issues, if any
+
+Provide exact file paths for all significant changes.
+
+If implementation requires multiple stages, work in this order:
+
+**Stage 1:** Inspect project and implement the dictionary learning interface using the working Japanese vocabulary API.
+
+**Stage 2:** Implement romanization controls and audio playback.
+
+**Stage 3:** Implement five-question active quizzes and preserve historical attempts.
+
+**Stage 4:** Generate and import the complete eight-language dictionary curriculum.
+
+**Stage 5:** Recalculate progress and integrate the final dashboard.
+
+**Stage 6:** Complete end-to-end testing and prepare the system for the ITEC 116 final demonstration.
+
+Proceed with implementation directly in the existing project. Do not stop after generating a plan or mockup.
+
+**PRIMARY GOAL:** Deliver a functional ACELINGUA Mini where students genuinely learn ten vocabulary words or phrases through interactive dictionary lessons, listen to their pronunciation, and complete five-question assessments that save their progress in MySQL.

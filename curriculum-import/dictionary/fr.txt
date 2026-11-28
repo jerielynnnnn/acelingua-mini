@@ -1,0 +1,15 @@
+Bonjour~/bɔ̃.ʒuʁ/;Bonne matinée~/bɔn ma.ti.ne/;Salut~/sa.ly/;Bonsoir~/bɔ̃.swaʁ/;Au revoir~/o ʁə.vwaʁ/;À bientôt~/a bjɛ̃.to/;À plus tard~/a ply taʁ/;Bonne nuit~/bɔn nɥi/;Enchanté~/ɑ̃.ʃɑ̃.te/;Ravi de vous rencontrer~/ʁa.vi də vu ʁɑ̃.kɔ̃.tʁe/
+Merci~/mɛʁ.si/;S'il vous plaît~/sil vu plɛ/;Excusez-moi~/ɛks.ky.ze mwa/;Je suis désolé~/ʒə sɥi de.zɔ.le/;De rien~/də ʁjɛ̃/;Pas de problème~/pa də pʁɔ.blɛm/;Oui~/wi/;Non~/nɔ̃/;Ce n'est pas grave~/sə nɛ pa ɡʁav/;Un instant, s'il vous plaît~/œ̃.n‿ɛ̃s.tɑ̃ sil vu plɛ/
+Je m'appelle…~/ʒə ma.pɛl/;Comment vous appelez-vous ?~/kɔ.mɑ̃ vu.z‿a.ple vu/;Je suis étudiant~/ʒə sɥi.z‿e.ty.djɑ̃/;Je suis professeur~/ʒə sɥi pʁɔ.fɛ.sœʁ/;Je viens des Philippines~/ʒə vjɛ̃ de fi.li.pin/;Je parle anglais~/ʒə paʁl ɑ̃.ɡlɛ/;J'apprends le français~/ʒa.pʁɑ̃ lə fʁɑ̃.sɛ/;Je suis débutant~/ʒə sɥi de.by.tɑ̃/;Enchanté de faire votre connaissance~/ɑ̃.ʃɑ̃.te də fɛʁ vɔtʁ kɔ.nɛ.sɑ̃s/;Comment allez-vous ?~/kɔ.mɑ̃.t‿a.le vu/
+Un~/œ̃/;Deux~/dø/;Trois~/tʁwa/;Quatre~/katʁ/;Cinq~/sɛ̃k/;Six~/sis/;Sept~/sɛt/;Huit~/ɥit/;Neuf~/nœf/;Dix~/dis/
+Mère~/mɛʁ/;Père~/pɛʁ/;Grande sœur~/ɡʁɑ̃d sœʁ/;Grand frère~/ɡʁɑ̃ fʁɛʁ/;Petite sœur~/pə.tit sœʁ/;Petit frère~/pə.ti fʁɛʁ/;Ami~/a.mi/;Enfant~/ɑ̃.fɑ̃/;Personne~/pɛʁ.sɔn/;Famille~/fa.mij/
+Eau~/o/;Thé~/te/;Café~/ka.fe/;Lait~/lɛ/;Pain~/pɛ̃/;Riz~/ʁi/;Œuf~/œf/;Poisson~/pwa.sɔ̃/;Pomme~/pɔm/;Légumes~/le.ɡym/
+Rouge~/ʁuʒ/;Bleu~/blø/;Jaune~/ʒon/;Vert~/vɛʁ/;Noir~/nwaʁ/;Blanc~/blɑ̃/;Orange~/ɔ.ʁɑ̃ʒ/;Rose~/ʁoz/;Violet~/vjɔ.lɛ/;Marron~/ma.ʁɔ̃/
+Lundi~/lœ̃.di/;Mardi~/maʁ.di/;Mercredi~/mɛʁ.kʁə.di/;Jeudi~/ʒø.di/;Vendredi~/vɑ̃.dʁə.di/;Samedi~/sam.di/;Dimanche~/di.mɑ̃ʃ/;Aujourd'hui~/o.ʒuʁ.dɥi/;Demain~/də.mɛ̃/;Hier~/jɛʁ/
+Livre~/livʁ/;Stylo~/sti.lo/;Cahier~/ka.je/;Sac~/sak/;Téléphone~/te.le.fɔn/;Table~/tabl/;Chaise~/ʃɛz/;Clé~/kle/;Porte~/pɔʁt/;Fenêtre~/fə.nɛtʁ/
+Manger~/mɑ̃.ʒe/;Boire~/bwaʁ/;Lire~/liʁ/;Écrire~/e.kʁiʁ/;Écouter~/e.ku.te/;Parler~/paʁ.le/;Aller~/a.le/;Venir~/və.niʁ/;Voir~/vwaʁ/;Dormir~/dɔʁ.miʁ/
+École~/e.kɔl/;Hôpital~/o.pi.tal/;Banque~/bɑ̃k/;Restaurant~/ʁɛs.to.ʁɑ̃/;Toilettes~/twa.lɛt/;Gare~/ɡaʁ/;Gauche~/ɡoʃ/;Droite~/dʁwat/;Tout droit~/tu dʁwa/;Près~/pʁɛ/
+Bus~/bys/;Train~/tʁɛ̃/;Taxi~/tak.si/;Vélo~/ve.lo/;Voiture~/vwa.tyʁ/;Avion~/a.vjɔ̃/;Bateau~/ba.to/;Billet~/bi.jɛ/;Aéroport~/a.e.ʁɔ.pɔʁ/;Arrêt de bus~/a.ʁɛ də bys/
+Combien ça coûte ?~/kɔ̃.bjɛ̃ sa kut/;Je voudrais ceci~/ʒə vu.dʁɛ sə.si/;Acceptez-vous les cartes ?~/ak.sɛp.te vu le kaʁt/;Espèces~/ɛs.pɛs/;Cher~/ʃɛʁ/;Bon marché~/bɔ̃ maʁ.ʃe/;Reçu~/ʁə.sy/;Magasin~/ma.ɡa.zɛ̃/;Ouvert~/u.vɛʁ/;Fermé~/fɛʁ.me/
+Qu'est-ce que c'est ?~/kɛs kə sɛ/;Où est-ce ?~/u ɛs/;Quand ?~/kɑ̃/;Qui ?~/ki/;Pourquoi ?~/puʁ.kwa/;Comment ?~/kɔ.mɑ̃/;Je comprends~/ʒə kɔ̃.pʁɑ̃/;Je ne comprends pas~/ʒə nə kɔ̃.pʁɑ̃ pa/;Répétez, s'il vous plaît~/ʁe.pe.te sil vu plɛ/;Parlez lentement, s'il vous plaît~/paʁ.le lɑ̃t.mɑ̃ sil vu plɛ/
+Au secours !~/o sə.kuʁ/;Je suis perdu~/ʒə sɥi pɛʁ.dy/;J'ai besoin d'un médecin~/ʒe bə.zwɛ̃ dœ̃ med.sɛ̃/;Où est l'hôtel ?~/u ɛ lo.tɛl/;J'ai une réservation~/ʒe yn ʁe.zɛʁ.va.sjɔ̃/;Mon passeport~/mɔ̃ pas.pɔʁ/;Mes bagages~/me ba.ɡaʒ/;Un billet, s'il vous plaît~/œ̃ bi.jɛ sil vu plɛ/;Où est la sortie ?~/u ɛ la sɔʁ.ti/;Pouvez-vous m'aider ?~/pu.ve vu mɛ.de/

@@ -1,0 +1,15 @@
+你好~Nǐ hǎo;早上好~Zǎoshang hǎo;早~Zǎo;晚上好~Wǎnshang hǎo;再见~Zàijiàn;回头见~Huítóu jiàn;待会儿见~Dāihuìr jiàn;晚安~Wǎn'ān;很高兴认识你~Hěn gāoxìng rènshi nǐ;幸会~Xìnghuì
+谢谢~Xièxie;请~Qǐng;打扰一下~Dǎrǎo yíxià;对不起~Duìbuqǐ;不客气~Bú kèqi;没问题~Méi wèntí;是的~Shì de;不是~Bú shì;没关系~Méi guānxi;请稍等~Qǐng shāo děng
+我叫…~Wǒ jiào …;你叫什么名字~Nǐ jiào shénme míngzi;我是学生~Wǒ shì xuésheng;我是老师~Wǒ shì lǎoshī;我来自菲律宾~Wǒ láizì Fēilǜbīn;我会说英语~Wǒ huì shuō Yīngyǔ;我在学中文~Wǒ zài xué Zhōngwén;我是初学者~Wǒ shì chūxuézhě;很高兴认识你~Hěn gāoxìng rènshi nǐ;你好吗~Nǐ hǎo ma
+一~Yī;二~Èr;三~Sān;四~Sì;五~Wǔ;六~Liù;七~Qī;八~Bā;九~Jiǔ;十~Shí
+妈妈~Māma;爸爸~Bàba;姐姐~Jiějie;哥哥~Gēge;妹妹~Mèimei;弟弟~Dìdi;朋友~Péngyou;孩子~Háizi;人~Rén;家人~Jiārén
+水~Shuǐ;茶~Chá;咖啡~Kāfēi;牛奶~Niúnǎi;面包~Miànbāo;米饭~Mǐfàn;鸡蛋~Jīdàn;鱼~Yú;苹果~Píngguǒ;蔬菜~Shūcài
+红色~Hóngsè;蓝色~Lánsè;黄色~Huángsè;绿色~Lǜsè;黑色~Hēisè;白色~Báisè;橙色~Chéngsè;粉红色~Fěnhóngsè;紫色~Zǐsè;棕色~Zōngsè
+星期一~Xīngqīyī;星期二~Xīngqī'èr;星期三~Xīngqīsān;星期四~Xīngqīsì;星期五~Xīngqīwǔ;星期六~Xīngqīliù;星期日~Xīngqīrì;今天~Jīntiān;明天~Míngtiān;昨天~Zuótiān
+书~Shū;笔~Bǐ;笔记本~Bǐjìběn;包~Bāo;电话~Diànhuà;桌子~Zhuōzi;椅子~Yǐzi;钥匙~Yàoshi;门~Mén;窗户~Chuānghu
+吃~Chī;喝~Hē;读~Dú;写~Xiě;听~Tīng;说~Shuō;去~Qù;来~Lái;看~Kàn;睡觉~Shuìjiào
+学校~Xuéxiào;医院~Yīyuàn;银行~Yínháng;餐厅~Cāntīng;洗手间~Xǐshǒujiān;车站~Chēzhàn;左~Zuǒ;右~Yòu;一直走~Yìzhí zǒu;附近~Fùjìn
+公共汽车~Gōnggòng qìchē;火车~Huǒchē;出租车~Chūzūchē;自行车~Zìxíngchē;汽车~Qìchē;飞机~Fēijī;船~Chuán;票~Piào;机场~Jīchǎng;公共汽车站~Gōnggòng qìchē zhàn
+多少钱~Duōshao qián;我要这个~Wǒ yào zhège;可以刷卡吗~Kěyǐ shuākǎ ma;现金~Xiànjīn;贵~Guì;便宜~Piányi;收据~Shōujù;商店~Shāngdiàn;营业中~Yíngyè zhōng;已打烊~Yǐ dǎyàng
+这是什么~Zhè shì shénme;在哪里~Zài nǎlǐ;什么时候~Shénme shíhou;谁~Shéi;为什么~Wèishénme;怎么~Zěnme;我明白了~Wǒ míngbai le;我不明白~Wǒ bù míngbai;请再说一遍~Qǐng zài shuō yí biàn;请说慢一点~Qǐng shuō màn yìdiǎn
+救命~Jiùmìng;我迷路了~Wǒ mílù le;我需要医生~Wǒ xūyào yīshēng;酒店在哪里~Jiǔdiàn zài nǎlǐ;我有预订~Wǒ yǒu yùdìng;我的护照~Wǒ de hùzhào;我的行李~Wǒ de xíngli;请给我一张票~Qǐng gěi wǒ yì zhāng piào;出口在哪里~Chūkǒu zài nǎlǐ;你能帮我吗~Nǐ néng bāng wǒ ma

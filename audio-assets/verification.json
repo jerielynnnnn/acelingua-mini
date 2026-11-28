@@ -1,0 +1,64 @@
+{
+  "verifiedAt": "2026-11-28T08:11:06.391Z",
+  "vocabularyRecords": 1200,
+  "uniqueFiles": 1196,
+  "coverage": {
+    "ja": {
+      "total": 150,
+      "available": 150,
+      "reused": 32,
+      "generated": 118,
+      "missing": 0
+    },
+    "ko": {
+      "total": 150,
+      "available": 150,
+      "reused": 21,
+      "generated": 129,
+      "missing": 0
+    },
+    "zh": {
+      "total": 150,
+      "available": 150,
+      "reused": 23,
+      "generated": 127,
+      "missing": 0
+    },
+    "th": {
+      "total": 150,
+      "available": 150,
+      "reused": 1,
+      "generated": 149,
+      "missing": 0
+    },
+    "fr": {
+      "total": 150,
+      "available": 150,
+      "reused": 29,
+      "generated": 121,
+      "missing": 0
+    },
+    "de": {
+      "total": 150,
+      "available": 150,
+      "reused": 28,
+      "generated": 122,
+      "missing": 0
+    },
+    "it": {
+      "total": 150,
+      "available": 150,
+      "reused": 29,
+      "generated": 121,
+      "missing": 0
+    },
+    "es": {
+      "total": 150,
+      "available": 150,
+      "reused": 28,
+      "generated": 122,
+      "missing": 0
+    }
+  },
+  "missing": []
+}

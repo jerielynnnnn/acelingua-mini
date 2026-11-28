@@ -1,0 +1,15 @@
+안녕하세요~Annyeonghaseyo;좋은 아침이에요~Joeun achimieyo;안녕~Annyeong;좋은 저녁이에요~Joeun jeonyeogieyo;안녕히 계세요~Annyeonghi gyeseyo;또 만나요~Tto mannayo;나중에 봐요~Najunge bwayo;안녕히 주무세요~Annyeonghi jumuseyo;처음 뵙겠습니다~Cheoeum boepgetseumnida;만나서 반갑습니다~Mannaseo bangapseumnida
+감사합니다~Gamsahamnida;부탁합니다~Butakamnida;실례합니다~Sillyehamnida;죄송합니다~Joesonghamnida;천만에요~Cheonmaneyo;문제없어요~Munjeeopseoyo;네~Ne;아니요~Aniyo;괜찮아요~Gwaenchanayo;잠시만 기다려 주세요~Jamsiman gidaryeo juseyo
+제 이름은 …입니다~Je ireumeun …imnida;이름이 뭐예요~Ireumi mwoyeyo;저는 학생이에요~Jeoneun haksaengieyo;저는 선생님이에요~Jeoneun seonsaengnimieyo;저는 필리핀에서 왔어요~Jeoneun pillipineseo wasseoyo;저는 영어를 해요~Jeoneun yeongeoreul haeyo;저는 한국어를 배우고 있어요~Jeoneun hangugeoreul baeugo isseoyo;저는 초보자예요~Jeoneun chobojayeyo;만나서 반가워요~Mannaseo bangawoyo;잘 지내세요~Jal jinaeseyo
+일~Il;이~I;삼~Sam;사~Sa;오~O;육~Yuk;칠~Chil;팔~Pal;구~Gu;십~Sip
+어머니~Eomeoni;아버지~Abeoji;누나~Nuna;형~Hyeong;여동생~Yeodongsaeng;남동생~Namdongsaeng;친구~Chingu;아이~Ai;사람~Saram;가족~Gajok
+물~Mul;차~Cha;커피~Keopi;우유~Uyu;빵~Ppang;밥~Bap;달걀~Dalgyal;생선~Saengseon;사과~Sagwa;채소~Chaeso
+빨간색~Ppalgansaek;파란색~Paransaek;노란색~Noransaek;초록색~Choroksaek;검은색~Geomeunsaek;흰색~Huinsaek;주황색~Juhwangsaek;분홍색~Bunhongsaek;보라색~Borasaek;갈색~Galsaek
+월요일~Woryoil;화요일~Hwayoil;수요일~Suyoil;목요일~Mogyoil;금요일~Geumyoil;토요일~Toyoil;일요일~Iryoil;오늘~Oneul;내일~Naeil;어제~Eoje
+책~Chaek;펜~Pen;공책~Gongchaek;가방~Gabang;전화~Jeonhwa;탁자~Takja;의자~Uija;열쇠~Yeolsoe;문~Mun;창문~Changmun
+먹다~Meokda;마시다~Masida;읽다~Ikda;쓰다~Sseuda;듣다~Deutda;말하다~Malhada;가다~Gada;오다~Oda;보다~Boda;자다~Jada
+학교~Hakgyo;병원~Byeongwon;은행~Eunhaeng;식당~Sikdang;화장실~Hwajangsil;역~Yeok;왼쪽~Oenjjok;오른쪽~Oreunjjok;똑바로~Ttokbaro;근처~Geuncheo
+버스~Beoseu;기차~Gicha;택시~Taeksi;자전거~Jajeongeo;자동차~Jadongcha;비행기~Bihaenggi;배~Bae;표~Pyo;공항~Gonghang;버스 정류장~Beoseu jeongnyujang
+얼마예요~Eolmayeyo;이걸 주세요~Igeol juseyo;카드 돼요~Kadeu dwaeyo;현금~Hyeongeum;비싸요~Bissayo;싸요~Ssayo;영수증~Yeongsujeung;가게~Gage;영업 중~Yeongeop jung;영업 종료~Yeongeop jongnyo
+이게 뭐예요~Ige mwoyeyo;어디예요~Eodiyeyo;언제~Eonje;누구~Nugu;왜~Wae;어떻게~Eotteoke;이해해요~Ihaehaeyo;이해 못 해요~Ihae mot haeyo;다시 말해 주세요~Dasi malhae juseyo;천천히 말해 주세요~Cheoncheonhi malhae juseyo
+도와주세요~Dowajuseyo;길을 잃었어요~Gireul ireosseoyo;의사가 필요해요~Uisaga piryohaeyo;호텔이 어디예요~Hoteli eodiyeyo;예약했어요~Yeyakaesseoyo;제 여권~Je yeogwon;제 짐~Je jim;표 한 장 주세요~Pyo han jang juseyo;출구가 어디예요~Chulguga eodiyeyo;도와주실 수 있어요~Dowajusil su isseoyo

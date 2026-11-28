@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "lessonId": 17,
+    "wordOrder": 1,
+    "nativeText": "こんにちは",
+    "romanization": "Konnichiwa",
+    "englishMeaning": "Hello",
+    "usageNote": "A common daytime greeting.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 2,
+    "lessonId": 17,
+    "wordOrder": 2,
+    "nativeText": "おはようございます",
+    "romanization": "Ohayō gozaimasu",
+    "englishMeaning": "Good morning",
+    "usageNote": "A polite morning greeting.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 3,
+    "lessonId": 17,
+    "wordOrder": 3,
+    "nativeText": "おはよう",
+    "romanization": "Ohayō",
+    "englishMeaning": "Good morning",
+    "usageNote": "A casual greeting for friends and family.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 4,
+    "lessonId": 17,
+    "wordOrder": 4,
+    "nativeText": "こんばんは",
+    "romanization": "Konbanwa",
+    "englishMeaning": "Good evening",
+    "usageNote": "Used when greeting someone in the evening.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 5,
+    "lessonId": 17,
+    "wordOrder": 5,
+    "nativeText": "さようなら",
+    "romanization": "Sayōnara",
+    "englishMeaning": "Goodbye",
+    "usageNote": "A farewell often used for a longer separation.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 6,
+    "lessonId": 17,
+    "wordOrder": 6,
+    "nativeText": "またね",
+    "romanization": "Mata ne",
+    "englishMeaning": "See you",
+    "usageNote": "A friendly and informal farewell.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 7,
+    "lessonId": 17,
+    "wordOrder": 7,
+    "nativeText": "じゃあね",
+    "romanization": "Jā ne",
+    "englishMeaning": "See you later",
+    "usageNote": "A casual expression when leaving.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 8,
+    "lessonId": 17,
+    "wordOrder": 8,
+    "nativeText": "おやすみなさい",
+    "romanization": "Oyasuminasai",
+    "englishMeaning": "Good night",
+    "usageNote": "A polite expression before going to sleep.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 9,
+    "lessonId": 17,
+    "wordOrder": 9,
+    "nativeText": "はじめまして",
+    "romanization": "Hajimemashite",
+    "englishMeaning": "Nice to meet you",
+    "usageNote": "Used when meeting someone for the first time.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  },
+  {
+    "id": 10,
+    "lessonId": 17,
+    "wordOrder": 10,
+    "nativeText": "よろしくお願いします",
+    "romanization": "Yoroshiku onegai shimasu",
+    "englishMeaning": "I look forward to getting along with you",
+    "usageNote": "A polite expression commonly used during introductions.",
+    "audioPath": null,
+    "createdAt": "2026-11-28 01:13:57"
+  }
+]

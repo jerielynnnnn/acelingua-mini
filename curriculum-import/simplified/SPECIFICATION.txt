@@ -1,0 +1,311 @@
+# ACELINGUA MINI — SIMPLIFIED FRONTEND AND ADMIN MANAGEMENT
+
+Work inside:
+
+`C:\Users\user\acelingua-mini`
+
+Reference project:
+
+`C:\Users\user\acelingua-v1`
+
+## GOAL
+
+Simplify the existing ACELINGUA Mini frontend while keeping all working backend features.
+
+The system should have a clean, student-friendly design with top navigation, sequential lesson unlocking, romanization in quizzes, a My Library section, and a complete but simple administrator interface.
+
+Do not rebuild the project or reset the database.
+
+## 1. SIMPLIFY THE DESIGN
+
+- Remove the existing sidebar.
+- Replace it with a responsive top navigation bar.
+- Use the original ACELINGUA logo and Ace assets from the public folder.
+- Keep the existing purple, lavender, pink, and white color scheme.
+- Improve spacing, typography, buttons, cards, and responsiveness.
+- Keep the interface minimalist and easy to navigate.
+- Do not add unnecessary animations or complicated features.
+
+Student top navigation:
+
+**Logo | Dashboard | Languages | My Library | My Progress | Profile / Logout**
+
+Admin top navigation:
+
+**Logo | Dashboard | Courses | Units & Lessons | Vocabulary | Quizzes | Logout**
+
+Use a mobile dropdown menu when the screen is small.
+
+## 2. IMPROVE THE STUDENT DASHBOARD
+
+Create a simplified dashboard containing:
+
+- Welcome message with the Ace mascot.
+- Enrolled courses summary.
+- Continue Learning section.
+- Overall learning progress.
+- Recently completed lessons.
+- Browse Languages shortcut.
+
+Use simple cards instead of large empty sections.
+
+Do not display fake progress or placeholder statistics.
+
+## 3. ADD MY LIBRARY
+
+Create a My Library page showing only courses the student is currently enrolled in.
+
+For each course, display:
+
+- Language flag.
+- Course title.
+- Overall progress percentage.
+- Completed lessons.
+- Total lessons.
+- Continue Learning button.
+
+Retrieve enrollment data from the existing NestJS API.
+
+Do not hardcode enrolled courses.
+
+Students should be able to browse available courses and enroll in them through the existing backend.
+
+Prevent duplicate enrollments.
+
+## 4. IMPLEMENT SEQUENTIAL LESSON UNLOCKING
+
+Each existing course has three units.
+
+Each unit has five lessons.
+
+Each lesson contains ten vocabulary items and five quiz questions.
+
+Implement the following:
+
+1. When a student enrolls, only Lesson 1 of Unit 1 is unlocked.
+2. All other lessons initially appear locked.
+3. The student studies the ten vocabulary items.
+4. The student completes the five-question quiz.
+5. Passing requires at least 70%.
+6. After passing Lesson 1, Lesson 2 unlocks automatically.
+7. Passing Lesson 2 unlocks Lesson 3.
+8. Continue sequentially through all five lessons.
+9. After completing Unit 1, unlock Lesson 1 of Unit 2.
+10. Continue until the last lesson in Unit 3.
+
+Additional requirements:
+
+- Students may review previously passed lessons.
+- Failed quizzes do not unlock the next lesson.
+- A later passing attempt should unlock the next lesson.
+- Preserve all historical quiz attempts.
+- Use the existing quiz attempts as the source of completion data.
+- Already completed lessons must remain completed.
+- Never reset existing student progress.
+- Prevent direct API access to locked vocabulary and quizzes.
+- Enforce locking in NestJS as well as React.
+- Return a clear 403 response for locked lessons.
+- Administrators may preview content without student progression restrictions.
+
+Implement the unlocking logic centrally so frontend and backend use consistent rules.
+
+## 5. IMPROVE VOCABULARY LESSONS
+
+Keep the existing dictionary-style learning experience.
+
+Each word card should display:
+
+- Native-language expression.
+- Romanization or pronunciation guide.
+- English meaning.
+- Usage explanation.
+- Listen button.
+- Previous and Next buttons.
+
+Use the existing Google TTS-generated audio files from ACELINGUA v1 when matching audio is available.
+
+Do not automatically use robotic browser speech synthesis as a replacement for missing Google audio.
+
+Show an appropriate unavailable state when a matching audio file does not exist.
+
+## 6. ADD ROMANIZATION TO QUIZ QUESTIONS
+
+Improve the quiz experience so beginners understand the native-language expressions.
+
+Example:
+
+Question:
+
+**What does こんにちは (Konnichiwa) mean?**
+
+Choices:
+
+A. Hello
+
+B. Good morning
+
+C. Goodbye
+
+D. Thank you
+
+For questions with native-language answer choices, show romanization with each option.
+
+Requirements:
+
+- Display native script and romanization together.
+- Use accurate romanization for Japanese, Korean, Mandarin, and Thai.
+- For French, German, Italian, and Spanish, use a meaningful pronunciation guide only when available.
+- Derive romanization from the vocabulary data already stored in MySQL.
+- Do not invent inaccurate romanization automatically.
+- Do not change the original correct-answer indexes.
+- Keep answer keys hidden until after quiz submission.
+- Ensure the backend accepts the same selected answer indexes.
+- Check for ambiguous questions with multiple valid answers.
+
+Do not overwrite existing quiz results.
+
+## 7. BUILD A SIMPLE ADMIN FRONTEND
+
+Create a functional administrator interface inside the existing React application.
+
+Only users with role `admin` should access these pages.
+
+### Admin Dashboard
+
+Display real database counts for:
+
+- Language courses.
+- Units.
+- Lessons.
+- Vocabulary entries.
+- Quiz questions.
+
+### Manage Courses
+
+Allow the administrator to:
+
+- View existing courses.
+- Create a course.
+- Edit course information.
+- Publish or unpublish a course.
+- Delete a course only when safe.
+
+Fields:
+
+- Language name.
+- Language code.
+- Course title.
+- Description.
+- Publication status.
+
+Reuse the existing NestJS Courses CRUD API.
+
+### Manage Units
+
+Allow the administrator to:
+
+- View units by course.
+- Create units if supported by the current backend.
+- Edit unit titles and order.
+- Publish or unpublish units.
+
+If unit CRUD APIs do not exist, implement them safely with DTO validation and admin-only authorization.
+
+### Manage Lessons
+
+Allow the administrator to:
+
+- View lessons by unit.
+- Create lessons.
+- Edit lesson content.
+- Set lesson order.
+- Publish or unpublish lessons.
+
+### Manage Vocabulary
+
+Allow administrators to:
+
+- View vocabulary by lesson.
+- Add vocabulary words.
+- Edit existing vocabulary.
+- Set native text, romanization, meaning, usage notes, and audio path.
+- Reorder words.
+- Remove vocabulary safely when supported.
+
+### Manage Quizzes
+
+Allow administrators to:
+
+- View the five questions for each lesson.
+- Add a quiz question.
+- Edit the question and four answer choices.
+- Select the correct answer.
+- Add an explanation.
+- Delete or archive questions safely.
+
+Prevent students from accessing administrator endpoints.
+
+Reuse existing APIs whenever possible rather than creating duplicate routes.
+
+## 8. PRESERVE DATABASE AND BACKEND
+
+Keep:
+
+- NestJS
+- TypeORM
+- MySQL
+- JWT authentication
+- bcrypt password hashing
+- Existing CRUD modules
+- Existing student accounts
+- Existing course data
+- Quiz attempt history
+- Enrollment progress
+
+Keep `synchronize: false`.
+
+Do not delete, truncate, or reseed the database.
+
+Do not modify the eight existing language courses unnecessarily.
+
+Use explicit migrations for any database changes.
+
+## 9. TEST EVERYTHING
+
+After implementing:
+
+1. Build the backend.
+2. Build the frontend.
+3. Test student login.
+4. Test administrator login.
+5. Verify the new top navigation.
+6. Verify the My Library page.
+7. Verify that only Lesson 1 is initially unlocked.
+8. Pass Lesson 1 and confirm Lesson 2 unlocks.
+9. Fail a lesson and confirm the next remains locked.
+10. Confirm direct API access to locked lessons is denied.
+11. Verify romanization in quiz questions and options.
+12. Verify quiz scoring remains accurate.
+13. Test administrator course creation.
+14. Test unit, lesson, vocabulary, and quiz management.
+15. Verify role-based access.
+16. Test desktop and mobile layouts.
+17. Confirm historical student progress is preserved.
+
+Do not claim tests passed unless they were actually executed.
+
+## 10. FINAL REPORT
+
+Provide:
+
+- Complete list of files changed.
+- Backend routes added or modified.
+- Database migrations, if any.
+- Student features completed.
+- Admin features completed.
+- Test results.
+- Remaining issues.
+
+If the work is incomplete, create a `DEVELOPMENT_PROGRESS.md` file explaining the completed tasks, outstanding tasks, and the next implementation steps.
+
+Prioritize preserving the current working system and delivering a polished, functional ITEC 116 final project.

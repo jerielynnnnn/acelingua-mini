@@ -1,0 +1,350 @@
+# ACELINGUA MINI — FRONTEND ENHANCEMENT, ACE ASSETS, GOOGLE TTS AUDIO, AND ADMIN LANGUAGE MANAGEMENT
+
+## PROJECT INFORMATION
+
+I am developing ACELINGUA Mini for my ITEC 116 Systems Integration Final Project.
+
+Current project location:
+
+`C:\Users\user\acelingua-mini`
+
+Original reference project:
+
+`C:\Users\user\acelingua-v1`
+
+Current technology stack:
+
+- Frontend: React, TypeScript, Vite
+- Backend: NestJS
+- ORM: TypeORM
+- Database: MySQL
+- Authentication: JWT
+- API testing: Postman
+
+The current application already has working student authentication, administrator authentication, eight languages, vocabulary lessons, romanization, quizzes, enrollments, progress tracking, and REST APIs.
+
+**Do not rebuild the project from scratch. Preserve all existing working features.**
+
+## TASK 1 — IMPROVE THE ENTIRE FRONTEND DESIGN
+
+Redesign the existing frontend to look more polished, organized, modern, and consistent with the original ACELINGUA v1 design.
+
+Use the existing ACELINGUA branding:
+
+- Primary purple: #2A255C
+- Secondary blue: #3558AE
+- Lavender: #C7A9D4
+- Soft pink: #F9C3D7
+- Accent pink: #B64074
+
+Use Fredoka for headings and readable, appropriately sized typography for body text.
+
+Improve:
+
+1. Login and registration pages.
+2. Student dashboard.
+3. Sidebar navigation.
+4. Header and user profile area.
+5. Language selection cards.
+6. Course and unit navigation.
+7. Vocabulary learning cards.
+8. Quiz interface.
+9. Progress tracking.
+10. Administrator dashboard.
+
+Design requirements:
+
+- Clean white backgrounds with soft lavender and pink accents.
+- Larger, readable text and headings.
+- Proper spacing between components.
+- Consistent buttons, icons, and cards.
+- Rounded corners and subtle shadows.
+- Smooth but lightweight transitions.
+- Responsive desktop, tablet, and mobile layouts.
+- No overlapping navigation or broken scrolling.
+- No excessive empty spaces or unnecessary decorations.
+- Preserve the current learning workflow and route behavior.
+
+Do not add unrelated features or redesign the system into a different application.
+
+## TASK 2 — IMPROVE THE SIDEBAR
+
+Create a more polished and organized navigation sidebar.
+
+Student sidebar:
+
+- ACELINGUA logo.
+- Dashboard.
+- Languages.
+- My Progress.
+- User profile information.
+- Sign Out.
+
+Administrator sidebar:
+
+- Admin Dashboard.
+- Manage Languages.
+- Manage Courses.
+- Manage Units and Lessons.
+- Manage Vocabulary.
+- Manage Quiz Questions.
+- Sign Out.
+
+Important:
+
+- Only show navigation items with real working pages.
+- Implement any required admin pages using the existing backend APIs.
+- Preserve JWT role-based navigation.
+- Do not allow students to access administrator management actions.
+- Use appropriate Lucide icons for navigation.
+- Make the active navigation item clearly visible.
+- Make the sidebar collapsible on smaller screens.
+- Ensure desktop and mobile layouts work correctly.
+
+## TASK 3 — USE ONLY THE ORIGINAL ACE MASCOT ASSETS
+
+Inspect the original ACELINGUA assets in:
+
+`C:\Users\user\acelingua-v1\public`
+
+Also inspect the current project's public folder:
+
+`C:\Users\user\acelingua-mini\frontend\public`
+
+Find and reuse:
+
+- The original ACELINGUA logo.
+- Ace's original cat-head logo.
+- The `ace-express` folder, if present.
+- Existing Ace expression PNG files.
+- Other relevant original mascot assets.
+
+Asset rules:
+
+1. Use the existing Ace cat-head logo for the application logo and branding.
+2. Use actual Ace expression images from the original project for welcome messages, learning prompts, success states, and quiz feedback.
+3. Do not generate replacement mascots.
+4. Do not use unrelated cat illustrations, emoji cats, or random animal graphics.
+5. Do not stretch or distort the Ace images.
+6. Preserve image transparency.
+7. Copy only relevant assets into the current frontend public folder.
+8. Use valid public asset paths.
+9. Provide accessible alternative text.
+10. If an expression asset does not exist, use an existing neutral Ace asset rather than inventing a file.
+
+Keep the design minimalist and consistent with the original ACELINGUA identity.
+
+## TASK 4 — IMPROVE VOCABULARY LEARNING
+
+Each language course currently contains:
+
+- Three learning units.
+- Five lessons per unit.
+- Ten words or expressions per lesson.
+- Five quiz questions per lesson.
+
+Keep this structure.
+
+Improve the dictionary lesson page to show:
+
+- Course name.
+- Unit name.
+- Lesson title.
+- Learning objective.
+- Vocabulary progress.
+- Large native-language text.
+- Accurate romanization or pronunciation guide.
+- English meaning.
+- Usage notes.
+- Listen button.
+- Previous and Next controls.
+- Show or Hide Romanization button.
+- Review Words button.
+- Start Quiz button.
+
+Display one vocabulary card at a time with clear typography and proper spacing.
+
+The quiz should become available after the student reviews the vocabulary.
+
+Do not change the backend quiz passing threshold or the current progress computation.
+
+## TASK 5 — REUSE ACELINGUA V1 GOOGLE TEXT-TO-SPEECH AUDIO
+
+This is an important requirement.
+
+The current ACELINGUA Mini frontend may use browser speech synthesis, which can sound robotic or use an unsuitable device voice.
+
+I want to reuse the Google Text-to-Speech audio resources previously created for ACELINGUA v1.
+
+First inspect:
+
+`C:\Users\user\acelingua-v1`
+
+Locate:
+
+- Existing audio files generated using Google Cloud TTS.
+- Audio-generation scripts.
+- Language-to-voice mappings.
+- Audio manifest files.
+- Stored audio paths.
+- Any relevant audio libraries and utilities.
+
+Supported languages:
+
+- Japanese — ja-JP
+- Korean — ko-KR
+- Mandarin Chinese — cmn-CN or zh-CN as supported
+- Thai — th-TH
+- French — fr-FR
+- German — de-DE
+- Italian — it-IT
+- Spanish — es-ES
+
+Implementation requirements:
+
+1. Prefer existing Google Cloud TTS-generated audio files from ACELINGUA v1.
+2. Reuse compatible audio assets without regenerating them unnecessarily.
+3. Match audio files to the correct native expression and language.
+4. Never play an audio file for a different word or language.
+5. Preserve the correct pronunciation and regional language.
+6. Use the `audioPath` field in the existing `lesson_words` table.
+7. Make the Listen button play the correct audio using HTML audio playback.
+8. Show a loading or playback state.
+9. Handle missing audio files gracefully.
+10. Stop previous audio when the student plays another word.
+11. Prevent overlapping playback.
+12. Do not use Google Translate scraping or unofficial TTS endpoints.
+13. Do not expose Google Cloud service-account credentials to React.
+14. If audio must be generated, implement a secure, documented server-side generation workflow using officially supported Google Cloud TTS functionality.
+15. Do not assume the old project contains an audio file for every word. Audit coverage first.
+
+For words without matching existing audio:
+
+- Determine whether the existing Google TTS setup can safely generate the required files.
+- If the credentials or billing setup is unavailable, report the missing files.
+- Do not silently substitute browser speech synthesis and claim it is Google TTS.
+- Provide a clear audio-unavailable state until valid audio is configured.
+
+Keep the existing ACELINGUA Mini vocabulary and database relationships intact.
+
+## TASK 6 — ADMIN CREATE LANGUAGE COURSE FEATURE
+
+Add an administrator feature allowing a logged-in administrator to create and manage language courses.
+
+In the Admin Dashboard, add:
+
+**Manage Languages → Add Language Course**
+
+The form should include:
+
+- Language name.
+- Language code.
+- Course title.
+- Course description.
+- Publish or Draft status.
+
+Example:
+
+Language: Portuguese
+
+Language Code: pt
+
+Course Title: Portuguese for Beginners
+
+Description: Learn basic Portuguese vocabulary, expressions, and everyday communication.
+
+Status: Draft
+
+Important backend requirements:
+
+1. Inspect the existing Courses controller, service, entity, and DTOs first.
+2. Reuse the current admin-protected course creation endpoint.
+3. Do not create duplicate APIs when an appropriate existing endpoint already works.
+4. Prevent duplicate language codes according to the current database design.
+5. Validate all submitted fields.
+6. Restrict creation, editing, publishing, and deleting to administrators.
+7. Allow newly created courses to remain unpublished until content is ready.
+8. Do not automatically add fake lessons, vocabulary, or quizzes.
+9. Provide clear validation messages and success feedback.
+10. Preserve existing student enrollments and historical learning records.
+11. Do not delete or overwrite the original eight languages.
+12. Handle missing flag or country images with a neutral fallback.
+13. Newly created courses should appear in administrator management immediately.
+14. Students should only see courses that are published.
+15. If the existing unique-language-code design prevents a required future course structure, explain the limitation before proposing a safe schema migration.
+
+Also allow administrators to edit language course details and manage their published status.
+
+Only enable deletion when it is safe to do so without damaging related lessons, enrollments, or quiz history.
+
+## TASK 7 — PRESERVE BACKEND FUNCTIONALITY
+
+Do not break the working endpoints:
+
+- Authentication.
+- Courses CRUD.
+- Units retrieval.
+- Lessons CRUD.
+- Vocabulary retrieval and management.
+- Enrollments.
+- Quiz questions.
+- Quiz grading.
+- Quiz attempt history.
+- Progress tracking.
+
+Keep TypeORM:
+
+`synchronize: false`
+
+Do not reset, drop, truncate, or recreate the current MySQL database.
+
+Do not rerun old curriculum import scripts.
+
+Do not change existing user passwords or JWT secrets.
+
+## TASK 8 — IMPLEMENTATION AND TESTING
+
+Inspect the existing files before modifying them.
+
+Implement changes directly in the existing project.
+
+After the modifications:
+
+1. Build the NestJS backend.
+2. Build the React frontend.
+3. Verify the student login.
+4. Verify the administrator login.
+5. Test all sidebar links.
+6. Test the original eight language cards.
+7. Open a real dictionary lesson.
+8. Verify romanization visibility.
+9. Verify the vocabulary navigation controls.
+10. Test available Google-generated pronunciation audio.
+11. Test the five-question quiz.
+12. Confirm progress is saved correctly.
+13. Test administrator course creation.
+14. Test draft versus published visibility.
+15. Verify mobile responsiveness.
+16. Check browser console errors.
+17. Confirm no previously working features are broken.
+
+Do not claim functionality is complete without testing it.
+
+## TASK 9 — REPORT THE RESULTS
+
+When finished, provide:
+
+- Files created.
+- Files modified.
+- Explanation of the changes.
+- Audio assets discovered in ACELINGUA v1.
+- Languages with verified audio coverage.
+- Missing audio assets.
+- Administrator features implemented.
+- Build results.
+- Tests passed.
+- Any remaining issues.
+
+If the implementation cannot be completed in one session, create a `DEVELOPMENT_PROGRESS.md` checkpoint and provide the next continuation prompt.
+
+Continue the implementation while preserving the existing working ACELINGUA Mini system.

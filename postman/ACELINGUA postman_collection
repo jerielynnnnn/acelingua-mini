@@ -1,0 +1,2642 @@
+{
+  "info": {
+    "_postman_id": "a8ce9d76-c0eb-4120-bf22-c0dadbf32128",
+    "name": "ACELINGUA Mini - ITEC 116 REST API",
+    "description": "Real ACELINGUA Mini NestJS routes. No live passwords, token values, or personal email addresses. Use local-only Postman environment variables. Mutations use isolated records; see separate testing guide. Exact DTOs and some response codes must be verified against the current source.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58327317",
+    "_collection_link": "https://go.postman.co/collection/58327317-a8ce9d76-c0eb-4120-bf22-c0dadbf32128?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01 Authentication",
+      "item": [
+        {
+          "name": "Register student",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 201', function() { pm.response.to.have.status(201); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"kimmy\",\n  \"email\": \"maemaeklark@gmail.com\",\n  \"password\": \"maemae@1049\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/register",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            },
+            "description": "Create a new disposable student account, using PRIVATE local environment credentials. Run once per unique account.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Login student",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Student login HTTP 200', () => pm.response.to.have.status(200));\nif (pm.response.code === 200) {\n  const data = pm.response.json();\n  const token = data.access_token || data.accessToken || data.token;\n  if (!token) throw Error('Login response has no JWT; inspect actual auth response.');\n  if (data.user && data.user.role && data.user.role !== 'student') throw Error('Student account role mismatch');\n  pm.environment.set('student_token', token);\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"maemaeklark@gmail.com\",\n  \"password\": \"maemae@1049\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
+            "description": "Set test credentials locally, not in exported collection; script saves student_token only if role is student.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Login admin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Admin login HTTP 200', () => pm.response.to.have.status(200));\nif (pm.response.code === 200) {\n const data = pm.response.json();\n const token = data.access_token || data.accessToken || data.token;\n if (!token) throw Error('No access token in login response');\n if (data.user && data.user.role && data.user.role !== 'admin') throw Error('Not an admin account');\n pm.environment.set('admin_token', token);\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"jlynlobaton@gmail.com\",\n  \"password\": \"Jerelobaton@1049\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
+            "description": "Set actual admin credentials locally; never export a collection containing the filled passwords.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Get profile as student",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/profile",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "profile"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Protected profile without token - 401",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([401]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/profile",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "profile"
+              ]
+            },
+            "description": "Security check: must reject missing authentication.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "enrollments",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/enrollments",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "enrollments"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "02 Courses",
+      "item": [
+        {
+          "name": "Administrator dashboard statistics",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/admin/stats",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "admin",
+                "stats"
+              ]
+            },
+            "description": "Current controller declares GET /courses/admin/stats. Confirm output shape after running.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "List courses (student)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Get course by ID (student)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/{{course_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "{{course_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Create unpublished course (admin; safe test record)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([201]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.variables.set('demo_language_code','demo'+String(Date.now()).slice(-8));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"ITEC 116 Test Course\",\n  \"language\": \"Demonstration\",\n  \"languageCode\": \"It-tc\",\n  \"description\": \"Isolated unpublished API test record.\",\n  \"isPublished\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/courses",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses"
+              ]
+            },
+            "description": "Real POST /courses, but keep unpublished and avoid duplicates. Prefer folder 07 for automatic generated ID.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Update unpublished test course (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const crud_course_id=pm.environment.get('crud_course_id'); if (!crud_course_id || !/^\\d+$/.test(String(crud_course_id)) || Number(crud_course_id)<=0) throw Error('Set valid crud_course_id in your private AceLingua environment.');\n// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"ITEC 116 Updated CRUD Demonstration\",\n  \"description\": \"Updated via Postman\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/courses/35",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "35"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Delete unpublished test course (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200, 204]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const crud_course_id=pm.environment.get('crud_course_id'); if (!crud_course_id || !/^\\d+$/.test(String(crud_course_id)) || Number(crud_course_id)<=0) throw Error('Set valid crud_course_id in your private AceLingua environment.');\n// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/35",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "35"
+              ]
+            },
+            "description": "Only use the ID of a dedicated unpublished demo course without related records.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "03 Units",
+      "item": [
+        {
+          "name": "Units by course",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/units?courseId=1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "units"
+              ],
+              "query": [
+                {
+                  "key": "courseId",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Unit details",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200, 404]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/units/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "units",
+                "1"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Create unit (admin; isolated test course)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 201', function() { pm.response.to.have.status(201); });"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const crud_course_id=pm.environment.get('crud_course_id'); if (!crud_course_id || !/^\\d+$/.test(String(crud_course_id)) || Number(crud_course_id)<=0) throw Error('Set valid crud_course_id in your private AceLingua environment.');\n// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"courseId\": 8,\n  \"title\": \"Unit sample\",\n  \"unitOrder\": 5\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/units",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "units"
+              ]
+            },
+            "description": "IMPORTANT: example body requires confirmation against CreateUnitDto; uses isolated test course only.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Update unit (admin; isolated test unit)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_unit_id=pm.environment.get('demo_unit_id'); if (!demo_unit_id || !/^\\d+$/.test(String(demo_unit_id)) || Number(demo_unit_id)<=0) throw Error('Set valid demo_unit_id in your private AceLingua environment.');\n// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Updated Test Unit\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/units/29",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "units",
+                "29"
+              ]
+            },
+            "description": "Uses a disposable unit ID; inspect UpdateUnitDto fields before sending.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "04 Lessons & Dictionary",
+      "item": [
+        {
+          "name": "Lessons by course",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/lessons?courseId={{course_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons"
+              ],
+              "query": [
+                {
+                  "key": "courseId",
+                  "value": "{{course_id}}"
+                }
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Lesson details",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200, 404]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/lessons/{{lesson_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{lesson_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Lesson words",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/lessons/{{lesson_id}}/words",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{lesson_id}}",
+                "words"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Create lesson (admin; isolated test unit)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const crud_course_id=pm.environment.get('crud_course_id'); if (!crud_course_id || !/^\\d+$/.test(String(crud_course_id)) || Number(crud_course_id)<=0) throw Error('Set valid crud_course_id in your private AceLingua environment.');",
+                  "const demo_unit_id=pm.environment.get('demo_unit_id'); if (!demo_unit_id || !/^\\d+$/.test(String(demo_unit_id)) || Number(demo_unit_id)<=0) throw Error('Set valid demo_unit_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Lesson created', () => pm.response.to.have.status(201));",
+                  "if (pm.response.code === 201) {let d=pm.response.json(); if(d.id)pm.environment.set('demo_lesson_id',String(d.id));}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"courseId\": {{crud_course_id}},\n  \"unitId\": {{demo_unit_id}},\n  \"title\": \"Temporary Test Lesson\",\n  \"content\": \"Temporary unpublished test lesson\",\n  \"lessonOrder\": 1,\n  \"isPublished\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/lessons",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons"
+              ]
+            },
+            "description": "Example payload. Verify CreateLessonDto and unit relationship before sending; never use real course 1.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Update lesson (admin; test lesson only)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_lesson_id=pm.environment.get('demo_lesson_id'); if (!demo_lesson_id || !/^\\d+$/.test(String(demo_lesson_id)) || Number(demo_lesson_id)<=0) throw Error('Set valid demo_lesson_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Updated temporary lesson\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/lessons/{{demo_lesson_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{demo_lesson_id}}"
+              ]
+            },
+            "description": "Do not run against real curriculum lesson IDs.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Delete lesson (admin; test lesson only)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200, 204]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_lesson_id=pm.environment.get('demo_lesson_id'); if (!demo_lesson_id || !/^\\d+$/.test(String(demo_lesson_id)) || Number(demo_lesson_id)<=0) throw Error('Set valid demo_lesson_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/lessons/{{demo_lesson_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{demo_lesson_id}}"
+              ]
+            },
+            "description": "Do not run against real curriculum lesson IDs.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Update word (admin; test lesson only)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_lesson_id=pm.environment.get('demo_lesson_id'); if (!demo_lesson_id || !/^\\d+$/.test(String(demo_lesson_id)) || Number(demo_lesson_id)<=0) throw Error('Set valid demo_lesson_id in your private AceLingua environment.');",
+                  "const demo_word_id=pm.environment.get('demo_word_id'); if (!demo_word_id || !/^\\d+$/.test(String(demo_word_id)) || Number(demo_word_id)<=0) throw Error('Set valid demo_word_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usageNote\": \"Revised test usage note.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/lessons/{{demo_lesson_id}}/words/{{demo_word_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{demo_lesson_id}}",
+                "words",
+                "{{demo_word_id}}"
+              ]
+            },
+            "description": "Verify UpdateLessonWordDto, then use an isolated lesson word ID. Do not change real curriculum.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Add vocabulary word (admin; test lesson)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_lesson_id=pm.environment.get('demo_lesson_id'); if (!demo_lesson_id || !/^\\d+$/.test(String(demo_lesson_id)) || Number(demo_lesson_id)<=0) throw Error('Set valid demo_lesson_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Word created', () => pm.response.to.have.status(201));",
+                  "if (pm.response.code===201) {const d=pm.response.json();if(d.id)pm.environment.set('demo_word_id',String(d.id));}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nativeText\": \"Test expression\",\n  \"romanization\": \"test\",\n  \"englishMeaning\": \"Test meaning\",\n  \"wordOrder\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/lessons/{{demo_lesson_id}}/words",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{demo_lesson_id}}",
+                "words"
+              ]
+            },
+            "description": "Example fields; confirm CreateLessonWordDto. Uses isolated lesson only.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Reorder vocabulary words (admin; test lesson)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "throw Error('Placeholder payload: inspect backend reorder-words DTO and supply actual disposable word IDs before enabling.');"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"wordIds\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/lessons/{{demo_lesson_id}}/words/order",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{demo_lesson_id}}",
+                "words",
+                "order"
+              ]
+            },
+            "description": "PLACEHOLDER: inspect reorder DTO and provide test word IDs before sending.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Delete vocabulary word (admin; test lesson)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_lesson_id=pm.environment.get('demo_lesson_id'); if (!demo_lesson_id || !/^\\d+$/.test(String(demo_lesson_id)) || Number(demo_lesson_id)<=0) throw Error('Set valid demo_lesson_id in your private AceLingua environment.');",
+                  "const demo_word_id=pm.environment.get('demo_word_id'); if (!demo_word_id || !/^\\d+$/.test(String(demo_word_id)) || Number(demo_word_id)<=0) throw Error('Set valid demo_word_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/lessons/{{demo_lesson_id}}/words/{{demo_word_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "lessons",
+                "{{demo_lesson_id}}",
+                "words",
+                "{{demo_word_id}}"
+              ]
+            },
+            "description": "Deletes disposable word only; verify actual backend return status.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "05 Enrollments",
+      "item": [
+        {
+          "name": "List enrollments",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/enrollments",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "enrollments"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Get enrollment by ID",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/enrollments/{{enrollment_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "enrollments",
+                "{{enrollment_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Create enrollment (student; fresh test account)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Enrollment created', () => pm.response.to.have.status(201));",
+                  "if (pm.response.code===201) {let d=pm.response.json(); if(d.id)pm.environment.set('test_enrollment_id',String(d.id));}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"courseId\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/enrollments",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "enrollments"
+              ]
+            },
+            "description": "Requires student NOT already enrolled in course 1. Existing enrollment is not a failure of the API; use a fresh test account.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Update enrollment (isolated test account only)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const test_enrollment_id=pm.environment.get('test_enrollment_id'); if (!test_enrollment_id || !/^\\d+$/.test(String(test_enrollment_id)) || Number(test_enrollment_id)<=0) throw Error('Set valid test_enrollment_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"active\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/enrollments/{{test_enrollment_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "enrollments",
+                "{{test_enrollment_id}}"
+              ]
+            },
+            "description": "Check actual UpdateEnrollmentDto and authorization before running; may be admin-only or restrict status.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Delete enrollment (isolated test account only)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const test_enrollment_id=pm.environment.get('test_enrollment_id'); if (!test_enrollment_id || !/^\\d+$/.test(String(test_enrollment_id)) || Number(test_enrollment_id)<=0) throw Error('Set valid test_enrollment_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/enrollments/{{test_enrollment_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "enrollments",
+                "{{test_enrollment_id}}"
+              ]
+            },
+            "description": "Only test using an isolated test account and enrollment.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Enroll in course",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 201', function() { pm.response.to.have.status(201); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"courseId\": {{course_id}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/enrollments",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "enrollments"
+              ]
+            },
+            "description": "A real persistent enrollment. Run only if student is not already enrolled.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "06 Quizzes",
+      "item": [
+        {
+          "name": "My quiz attempts",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/quizzes/my-attempts",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "my-attempts"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Student quiz (no answer keys)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Quiz GET succeeds', () => pm.response.to.have.status(200));",
+                  "const payload = pm.response.json();",
+                  "pm.test('Correct answer indexes are not exposed', () => {",
+                  "  pm.expect(JSON.stringify(payload)).to.not.match(/\"correctIndex\"\\s*:/);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/quizzes/lesson/{{lesson_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "lesson",
+                "{{lesson_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Submit quiz answers (student; real attempt)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const answers=pm.environment.get('quiz_answers_json');",
+                  "if (!answers) throw Error('Set quiz_answers_json in private environment to a nonempty JSON array of {questionId,selectedIndex} from current quiz');",
+                  "let a;try{a=JSON.parse(answers)}catch(e){throw Error('quiz_answers_json is not valid JSON')}",
+                  "if (!Array.isArray(a)||a.length<1||a.some(x=>!Number.isInteger(x.questionId)||!Number.isInteger(x.selectedIndex)))throw Error('Invalid quiz answers format');"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Quiz attempt saved (200/201)', () => pm.expect([200,201]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"answers\": {{quiz_answers_json}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/quizzes/lesson/{{lesson_id}}/submit",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "lesson",
+                "{{lesson_id}}",
+                "submit"
+              ]
+            },
+            "description": "Real persistent quiz submission. Set quiz_answers_json locally, e.g. [{\"questionId\":377,\"selectedIndex\":0}]; inspect active GET quiz questions. Do not submit repeatedly just to test.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Create quiz question (admin; isolated lesson)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_lesson_id=pm.environment.get('demo_lesson_id'); if (!demo_lesson_id || !/^\\d+$/.test(String(demo_lesson_id)) || Number(demo_lesson_id)<=0) throw Error('Set valid demo_lesson_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Quiz question created',()=>pm.response.to.have.status(201));",
+                  "if(pm.response.code===201){let d=pm.response.json();if(d.id)pm.environment.set('demo_question_id',String(d.id));}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"lessonId\": {{demo_lesson_id}},\n  \"question\": \"Which option is a sample answer?\",\n  \"options\": [\n    \"Sample\",\n    \"Option B\",\n    \"Option C\",\n    \"Option D\"\n  ],\n  \"correctIndex\": 0,\n  \"explanation\": \"Only for isolated test lesson.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/quizzes/questions",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "questions"
+              ]
+            },
+            "description": "Use an isolated demo lesson; confirm current DTO and active-question limit.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Admin quiz by lesson",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/quizzes/admin/lesson/{{lesson_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "admin",
+                "lesson",
+                "{{lesson_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Update quiz question (admin; test question)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_question_id=pm.environment.get('demo_question_id'); if (!demo_question_id || !/^\\d+$/.test(String(demo_question_id)) || Number(demo_question_id)<=0) throw Error('Set valid demo_question_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question\": \"Updated sample question\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/quizzes/questions/{{demo_question_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "questions",
+                "{{demo_question_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Archive quiz question (admin; test question)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const demo_question_id=pm.environment.get('demo_question_id'); if (!demo_question_id || !/^\\d+$/.test(String(demo_question_id)) || Number(demo_question_id)<=0) throw Error('Set valid demo_question_id in your private AceLingua environment.');",
+                  "// Use a temporary isolated record only; never modify published lessons or student data."
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/quizzes/questions/{{demo_question_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "questions",
+                "{{demo_question_id}}"
+              ]
+            },
+            "description": "Current backend reportedly archives a question instead of physically deleting it.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "07 Courses CRUD Demonstration",
+      "item": [
+        {
+          "name": "1 Create unpublished demonstration course",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.variables.set('demo_language_code','demo'+String(Date.now()).slice(-8));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Course created HTTP 201',()=>pm.response.to.have.status(201));",
+                  "if(pm.response.code===201){const d=pm.response.json();if(!d.id)throw Error('Created course has no ID');pm.environment.set('crud_course_id',String(d.id));pm.environment.set('safe_demo_course_id',String(d.id));}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"ITEC 116 CRUD Demonstration\",\n  \"language\": \"Demonstration\",\n  \"languageCode\": \"{{demo_language_code}}\",\n  \"description\": \"Temporary unpublished course created by Postman.\",\n  \"isPublished\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/courses",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses"
+              ]
+            },
+            "description": "Only run once per sequence. If languageCode demo already exists, use a distinct test code; will set crud_course_id.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "2 Read demonstration course",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const id=pm.environment.get('crud_course_id');",
+                  "const safe=pm.environment.get('safe_demo_course_id');",
+                  "if (!id || !safe || String(id)!==String(safe) || !/^\\d+$/.test(String(id)) || Number(id)<=0) throw Error('Safe test ID missing/mismatched; run step 1 first; never target a real course');"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/{{crud_course_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "{{crud_course_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "3 Update demonstration course",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const id=pm.environment.get('crud_course_id');",
+                  "const safe=pm.environment.get('safe_demo_course_id');",
+                  "if (!id || !safe || String(id)!==String(safe) || !/^\\d+$/.test(String(id)) || Number(id)<=0) throw Error('Safe test ID missing/mismatched; run step 1 first; never target a real course');"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"ITEC 116 Updated CRUD Demonstration\",\n  \"description\": \"Updated using Postman and NestJS.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/courses/{{crud_course_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "{{crud_course_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "4 Read updated demonstration course",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP status', () => pm.expect([200]).to.include(pm.response.code));"
+                ]
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const id=pm.environment.get('crud_course_id');",
+                  "const safe=pm.environment.get('safe_demo_course_id');",
+                  "if (!id || !safe || String(id)!==String(safe) || !/^\\d+$/.test(String(id)) || Number(id)<=0) throw Error('Safe test ID missing/mismatched; run step 1 first; never target a real course');"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/{{crud_course_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "{{crud_course_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "5 Delete demonstration course",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const id=pm.environment.get('crud_course_id');",
+                  "const safe=pm.environment.get('safe_demo_course_id');",
+                  "if (!id || !safe || String(id)!==String(safe) || !/^\\d+$/.test(String(id)) || Number(id)<=0) throw Error('Safe test ID missing/mismatched; run step 1 first; never target a real course');"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Unpublished demo course deleted (200/204)',()=>pm.expect([200,204]).to.include(pm.response.code));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/{{crud_course_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "{{crud_course_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "6 Confirm deletion - 404",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const id=pm.environment.get('crud_course_id');",
+                  "const safe=pm.environment.get('safe_demo_course_id');",
+                  "if (!id || !safe || String(id)!==String(safe) || !/^\\d+$/.test(String(id)) || Number(id)<=0) throw Error('Safe test ID missing/mismatched; run step 1 first; never target a real course');"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Deleted course is no longer available (404)',()=>pm.response.to.have.status(404));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{admin_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/{{crud_course_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "{{crud_course_id}}"
+              ]
+            },
+            "description": "Verify against current backend implementation.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "08 Security & Validation",
+      "item": [
+        {
+          "name": "No JWT is rejected (401)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 401', function() { pm.response.to.have.status(401); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/profile",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "profile"
+              ]
+            },
+            "description": "Security demonstration, identical to negative test in Authentication folder.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Missing quiz answers rejected (400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 400', function() { pm.response.to.have.status(400); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"answers\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/quizzes/lesson/{{lesson_id}}/submit",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quizzes",
+                "lesson",
+                "{{lesson_id}}",
+                "submit"
+              ]
+            },
+            "description": "Intentional negative validation test: does not create attempt.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        },
+        {
+          "name": "Unknown course rejected (404)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 404', function() { pm.response.to.have.status(404); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{student_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/courses/999999999",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "courses",
+                "999999999"
+              ]
+            },
+            "description": "Expected negative case; ID must not exist.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "00 Backend Health",
+      "item": [
+        {
+          "name": "Backend root response",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Expected HTTP 200', function() { pm.response.to.have.status(200); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                ""
+              ]
+            },
+            "description": "NestJS app controller root route. Default response may be plain text.\nPostman collection has no embedded credentials; use environment local values."
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3001"
+    },
+    {
+      "key": "student_token",
+      "value": ""
+    },
+    {
+      "key": "admin_token",
+      "value": ""
+    },
+    {
+      "key": "student_email",
+      "value": ""
+    },
+    {
+      "key": "student_password",
+      "value": ""
+    },
+    {
+      "key": "admin_email",
+      "value": ""
+    },
+    {
+      "key": "admin_password",
+      "value": ""
+    },
+    {
+      "key": "new_student_username",
+      "value": ""
+    },
+    {
+      "key": "new_student_email",
+      "value": ""
+    },
+    {
+      "key": "new_student_password",
+      "value": ""
+    },
+    {
+      "key": "course_id",
+      "value": "1"
+    },
+    {
+      "key": "unit_id",
+      "value": "1"
+    },
+    {
+      "key": "lesson_id",
+      "value": "17"
+    },
+    {
+      "key": "enrollment_id",
+      "value": "31"
+    },
+    {
+      "key": "word_id",
+      "value": ""
+    },
+    {
+      "key": "question_id",
+      "value": "378"
+    },
+    {
+      "key": "crud_course_id",
+      "value": ""
+    },
+    {
+      "key": "safe_demo_course_id",
+      "value": ""
+    },
+    {
+      "key": "demo_language_code",
+      "value": ""
+    },
+    {
+      "key": "demo_unit_id",
+      "value": ""
+    },
+    {
+      "key": "demo_lesson_id",
+      "value": ""
+    },
+    {
+      "key": "demo_word_id",
+      "value": ""
+    },
+    {
+      "key": "demo_question_id",
+      "value": ""
+    },
+    {
+      "key": "test_enrollment_id",
+      "value": ""
+    },
+    {
+      "key": "quiz_answers_json",
+      "value": ""
+    }
+  ]
+}

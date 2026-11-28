@@ -1,0 +1,9 @@
+﻿sourceKey,title,language,languageCode,nativeName,description,proficiencyBand,status,isPublished,totalLessons
+ja-beginner,Japanese Explorer’s Journey,Japanese,ja,日本語,"Learn Japanese through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15
+ko-beginner,Korean Explorer’s Journey,Korean,ko,한국어,"Learn Korean through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15
+zh-beginner,Mandarin Explorer’s Journey,Mandarin,zh,中文,"Learn Mandarin through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15
+th-beginner,Thai Explorer’s Journey,Thai,th,ไทย,"Learn Thai through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15
+fr-beginner,French Explorer’s Journey,French,fr,Français,"Learn French through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15
+de-beginner,German Explorer’s Journey,German,de,Deutsch,"Learn German through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15
+it-beginner,Italian Explorer’s Journey,Italian,it,Italiano,"Learn Italian through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15
+es-beginner,Spanish Explorer’s Journey,Spanish,es,Español,"Learn Spanish through 15 guided lessons in greetings, everyday phrases and practical travel conversations.",0,published,True,15

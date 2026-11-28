@@ -1,0 +1,50 @@
+{
+  "discovered_at": "2026-11-15T19:15:40.080Z",
+  "voices": {
+    "en": {
+      "languageCode": "en-US",
+      "male": "en-US-Chirp3-HD-Puck",
+      "female": "en-US-Chirp3-HD-Leda"
+    },
+    "ja": {
+      "languageCode": "ja-JP",
+      "male": "ja-JP-Chirp3-HD-Puck",
+      "female": "ja-JP-Chirp3-HD-Leda"
+    },
+    "zh": {
+      "languageCode": "cmn-CN",
+      "male": "cmn-CN-Chirp3-HD-Puck",
+      "female": "cmn-CN-Chirp3-HD-Leda"
+    },
+    "ko": {
+      "languageCode": "ko-KR",
+      "male": "ko-KR-Chirp3-HD-Puck",
+      "female": "ko-KR-Chirp3-HD-Leda"
+    },
+    "th": {
+      "languageCode": "th-TH",
+      "male": "th-TH-Chirp3-HD-Puck",
+      "female": "th-TH-Chirp3-HD-Leda"
+    },
+    "fr": {
+      "languageCode": "fr-FR",
+      "male": "fr-FR-Chirp3-HD-Puck",
+      "female": "fr-FR-Chirp3-HD-Leda"
+    },
+    "de": {
+      "languageCode": "de-DE",
+      "male": "de-DE-Chirp3-HD-Puck",
+      "female": "de-DE-Chirp3-HD-Leda"
+    },
+    "it": {
+      "languageCode": "it-IT",
+      "male": "it-IT-Chirp3-HD-Puck",
+      "female": "it-IT-Chirp3-HD-Leda"
+    },
+    "es": {
+      "languageCode": "es-ES",
+      "male": "es-ES-Chirp3-HD-Puck",
+      "female": "es-ES-Chirp3-HD-Leda"
+    }
+  }
+}
