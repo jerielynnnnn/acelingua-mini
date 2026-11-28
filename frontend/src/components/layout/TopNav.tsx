@@ -68,10 +68,9 @@ export default function TopNav({
               {link.label}
             </button>
           ))}
-          {admin && <button onClick={logout}>Logout</button>}
         </nav>
         <details className="profile-menu">
-          <summary>
+          <summary aria-label="Open profile menu">
             <span className="avatar">{user.username[0].toUpperCase()}</span>
             <span>{user.username}</span>
             <ChevronDown size={15} />
